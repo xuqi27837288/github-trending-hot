@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-11-30T05:43:30+00:00",
+  "fetched_at": "2026-12-01T13:44:00+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14466,
-      "forks": 1760,
-      "stars_gained": 2387,
+      "stars": 15112,
+      "forks": 1810,
+      "stars_gained": 2555,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57300,
-      "forks": 4686,
-      "stars_gained": 1958,
+      "stars": 57644,
+      "forks": 4652,
+      "stars_gained": 1889,
       "categories": [
         "ai",
         "agent"
@@ -42,9 +42,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 77658,
-      "forks": 6971,
-      "stars_gained": 4898,
+      "stars": 78651,
+      "forks": 7105,
+      "stars_gained": 4887,
       "categories": [
         "ai",
         "agent"
@@ -58,9 +58,9 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9116,
-      "forks": 1564,
-      "stars_gained": 1220,
+      "stars": 9305,
+      "forks": 1544,
+      "stars_gained": 1300,
       "categories": [
         "ai"
       ],
@@ -73,9 +73,9 @@
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32176,
-      "forks": 2864,
-      "stars_gained": 1068,
+      "stars": 32295,
+      "forks": 2851,
+      "stars_gained": 975,
       "categories": [
         "ai",
         "agent"
@@ -89,9 +89,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12751,
-      "forks": 1038,
-      "stars_gained": 3016,
+      "stars": 13262,
+      "forks": 1055,
+      "stars_gained": 2904,
       "categories": [
         "ai",
         "agent"

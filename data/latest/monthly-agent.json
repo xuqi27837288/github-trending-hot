@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-11-30T05:43:34+00:00",
+  "fetched_at": "2026-12-01T13:44:04+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 80203,
-      "forks": 5457,
-      "stars_gained": 27928,
+      "stars": 80946,
+      "forks": 5510,
+      "stars_gained": 26065,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 202439,
-      "forks": 23690,
-      "stars_gained": 18120,
+      "stars": 203060,
+      "forks": 23769,
+      "stars_gained": 17538,
       "categories": [
         "agent"
       ],
@@ -40,9 +40,9 @@
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars": 120706,
-      "forks": 10501,
-      "stars_gained": 16982,
+      "stars": 121071,
+      "forks": 10544,
+      "stars_gained": 14470,
       "categories": [
         "ai",
         "agent"
@@ -56,9 +56,9 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars": 10461,
-      "forks": 1715,
-      "stars_gained": 6697,
+      "stars": 10874,
+      "forks": 1748,
+      "stars_gained": 6570,
       "categories": [
         "ai",
         "agent"
@@ -72,9 +72,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 15727,
-      "forks": 1459,
-      "stars_gained": 5980,
+      "stars": 15997,
+      "forks": 1412,
+      "stars_gained": 6094,
       "categories": [
         "agent"
       ],
@@ -87,9 +87,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 43379,
-      "forks": 3986,
-      "stars_gained": 18389,
+      "stars": 44175,
+      "forks": 4063,
+      "stars_gained": 17361,
       "categories": [
         "ai",
         "agent"
@@ -103,9 +103,9 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 119091,
-      "forks": 7138,
-      "stars_gained": 24980,
+      "stars": 120042,
+      "forks": 7217,
+      "stars_gained": 22149,
       "categories": [
         "ai",
         "agent"
@@ -117,16 +117,16 @@
       "trend_rank": 14,
       "full_name": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "language": "Python",
-      "stars": 33369,
-      "forks": 4024,
-      "stars_gained": 9620,
+      "stars": 33811,
+      "forks": 4069,
+      "stars_gained": 8860,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "适用于Claude Code的通用SEO技能。26个子技能+ 19个子代理，涵盖技术SEO、E-E-A-T、SCHEMA、GEO/AEO、代理就绪性（ Lighthouse Agentic Browsing、WebMCP、llms.txt ）、反向链接、本地SEO、电子商务、国际SEO、Google API和PDF/Excel报告。9个实时SEO数据的可选扩展。",
+      "description_zh": "Claude Code 的通用 SEO 技能。 29 个子技能 + 20 个子代理，涵盖技术 SEO、E-E-A-T、模式、GEO/AEO、代理准备情况（Lighthouse Agentic Browsing、WebMCP、llms.txt）、反向链接、本地 SEO、电子商务、国际 SEO、Google API 和 PDF/HTML/Excel 报告。实时 SEO 数据的 11 种可选扩展。",
       "rank": 8
     },
     {
@@ -135,9 +135,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14466,
-      "forks": 1760,
-      "stars_gained": 5529,
+      "stars": 15112,
+      "forks": 1810,
+      "stars_gained": 6043,
       "categories": [
         "ai",
         "agent"
@@ -151,9 +151,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12751,
-      "forks": 1038,
-      "stars_gained": 8756,
+      "stars": 13262,
+      "forks": 1055,
+      "stars_gained": 8776,
       "categories": [
         "ai",
         "agent"
@@ -167,9 +167,9 @@
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 54683,
-      "forks": 3812,
-      "stars_gained": 9951,
+      "stars": 54919,
+      "forks": 3827,
+      "stars_gained": 9950,
       "categories": [
         "ai",
         "agent"
