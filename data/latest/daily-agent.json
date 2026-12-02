@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-01T13:43:57+00:00",
+  "fetched_at": "2026-12-02T19:42:43+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 331348,
-      "forks": 29549,
-      "stars_gained": 1020,
+      "stars": 331303,
+      "forks": 29644,
+      "stars_gained": 975,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 69196,
-      "forks": 6480,
-      "stars_gained": 617,
+      "stars": 69876,
+      "forks": 6556,
+      "stars_gained": 578,
       "categories": [
         "agent"
       ],
@@ -40,9 +40,9 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 214173,
-      "forks": 11405,
-      "stars_gained": 814,
+      "stars": 215227,
+      "forks": 11475,
+      "stars_gained": 842,
       "categories": [
         "agent"
       ],
@@ -55,9 +55,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 78651,
-      "forks": 7105,
-      "stars_gained": 754,
+      "stars": 79469,
+      "forks": 7240,
+      "stars_gained": 691,
       "categories": [
         "ai",
         "agent"
@@ -71,9 +71,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15112,
-      "forks": 1810,
-      "stars_gained": 468,
+      "stars": 15637,
+      "forks": 1855,
+      "stars_gained": 399,
       "categories": [
         "ai",
         "agent"
@@ -87,9 +87,9 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 10026,
-      "forks": 847,
-      "stars_gained": 569,
+      "stars": 10529,
+      "forks": 875,
+      "stars_gained": 395,
       "categories": [
         "ai",
         "agent"
@@ -103,9 +103,9 @@
       "url": "https://github.com/Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 17189,
-      "forks": 2360,
-      "stars_gained": 316,
+      "stars": 17544,
+      "forks": 2391,
+      "stars_gained": 303,
       "categories": [
         "agent"
       ],
@@ -118,9 +118,9 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 19964,
-      "forks": 2850,
-      "stars_gained": 796,
+      "stars": 20894,
+      "forks": 2926,
+      "stars_gained": 793,
       "categories": [
         "ai",
         "agent"

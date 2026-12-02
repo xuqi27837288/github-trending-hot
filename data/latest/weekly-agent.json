@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-01T13:44:00+00:00",
+  "fetched_at": "2026-12-02T19:42:48+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 15997,
-      "forks": 1412,
-      "stars_gained": 1258,
+      "stars": 16190,
+      "forks": 1428,
+      "stars_gained": 1222,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15112,
-      "forks": 1810,
-      "stars_gained": 2555,
+      "stars": 15637,
+      "forks": 1855,
+      "stars_gained": 2622,
       "categories": [
         "ai",
         "agent"
@@ -41,9 +41,9 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12167,
-      "forks": 798,
-      "stars_gained": 1547,
+      "stars": 12384,
+      "forks": 806,
+      "stars_gained": 1487,
       "categories": [
         "agent"
       ],
@@ -56,9 +56,9 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 5837,
-      "forks": 843,
-      "stars_gained": 2264,
+      "stars": 6198,
+      "forks": 900,
+      "stars_gained": 2504,
       "categories": [
         "agent"
       ],
@@ -71,9 +71,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57644,
-      "forks": 4652,
-      "stars_gained": 1889,
+      "stars": 57883,
+      "forks": 4673,
+      "stars_gained": 1761,
       "categories": [
         "ai",
         "agent"
@@ -87,9 +87,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 78651,
-      "forks": 7105,
-      "stars_gained": 4887,
+      "stars": 79469,
+      "forks": 7240,
+      "stars_gained": 4939,
       "categories": [
         "ai",
         "agent"
@@ -103,9 +103,9 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60056,
-      "forks": 4844,
-      "stars_gained": 1006,
+      "stars": 60192,
+      "forks": 4854,
+      "stars_gained": 969,
       "categories": [
         "agent"
       ],
@@ -118,9 +118,9 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22347,
-      "forks": 2112,
-      "stars_gained": 947,
+      "stars": 22482,
+      "forks": 2115,
+      "stars_gained": 883,
       "categories": [
         "agent"
       ],
@@ -133,9 +133,9 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34255,
-      "forks": 2666,
-      "stars_gained": 1655,
+      "stars": 34448,
+      "forks": 2682,
+      "stars_gained": 1529,
       "categories": [
         "agent"
       ],
@@ -148,9 +148,9 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 55503,
-      "forks": 3935,
-      "stars_gained": 1722,
+      "stars": 55822,
+      "forks": 3951,
+      "stars_gained": 1935,
       "categories": [
         "agent"
       ],
@@ -163,9 +163,9 @@
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32295,
-      "forks": 2851,
-      "stars_gained": 975,
+      "stars": 32401,
+      "forks": 2858,
+      "stars_gained": 826,
       "categories": [
         "ai",
         "agent"
@@ -177,16 +177,16 @@
       "trend_rank": 15,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 13262,
-      "forks": 1055,
-      "stars_gained": 2904,
+      "stars": 13661,
+      "forks": 1086,
+      "stars_gained": 2804,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "用于编码代理的本地视频编辑器：42 个 FFmpeg 工具，带有机器可读合约和 MCP 服务器，用于 Claude Code、Cursor 和 Codex。剪切、字幕、重构、响度、平台导出。没有云，没有 API 密钥。",
+      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
       "rank": 12
     }
   ]
