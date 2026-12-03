@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-02T19:42:43+00:00",
+  "fetched_at": "2026-12-03T23:16:53+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 32933,
-      "forks": 3298,
-      "stars_gained": 1593,
+      "stars": 34402,
+      "forks": 3366,
+      "stars_gained": 1418,
       "categories": [
         "ai"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 74746,
-      "forks": 9910,
-      "stars_gained": 557,
+      "stars": 75268,
+      "forks": 9973,
+      "stars_gained": 512,
       "categories": [
         "ai"
       ],
@@ -40,9 +40,9 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13585,
-      "forks": 4039,
-      "stars_gained": 157,
+      "stars": 13736,
+      "forks": 4051,
+      "stars_gained": 128,
       "categories": [
         "ai"
       ],
@@ -55,9 +55,9 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 77773,
-      "forks": 5422,
-      "stars_gained": 807,
+      "stars": 78549,
+      "forks": 5462,
+      "stars_gained": 761,
       "categories": [
         "ai"
       ],
@@ -68,16 +68,16 @@
       "trend_rank": 10,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 79469,
-      "forks": 7240,
-      "stars_gained": 691,
+      "stars": 80202,
+      "forks": 7386,
+      "stars_gained": 687,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要",
+      "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
       "rank": 5
     },
     {
@@ -86,9 +86,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15637,
-      "forks": 1855,
-      "stars_gained": 399,
+      "stars": 16101,
+      "forks": 1844,
+      "stars_gained": 493,
       "categories": [
         "ai",
         "agent"
@@ -102,9 +102,9 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 10529,
-      "forks": 875,
-      "stars_gained": 395,
+      "stars": 10940,
+      "forks": 889,
+      "stars_gained": 399,
       "categories": [
         "ai",
         "agent"
@@ -118,9 +118,9 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 20894,
-      "forks": 2926,
-      "stars_gained": 793,
+      "stars": 21550,
+      "forks": 2987,
+      "stars_gained": 702,
       "categories": [
         "ai",
         "agent"
