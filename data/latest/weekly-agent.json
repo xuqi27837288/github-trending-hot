@@ -1,209 +1,116 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-03T23:16:57+00:00",
+  "fetched_at": "2026-12-04T12:30:51+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 1,
-      "full_name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 16348,
-      "forks": 1380,
-      "stars_gained": 1177,
+      "trend_rank": 4,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 21940,
+      "forks": 3058,
+      "stars_gained": 4778,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
+      "description_zh": "",
       "rank": 1
     },
     {
-      "trend_rank": 2,
-      "full_name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 16101,
-      "forks": 1844,
-      "stars_gained": 2668,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "stars": 12506,
-      "forks": 757,
-      "stars_gained": 1420,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "让您的编码代理了解最新的网络最佳实践",
-      "rank": 3
-    },
-    {
-      "trend_rank": 4,
-      "full_name": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 6551,
-      "forks": 940,
-      "stars_gained": 2709,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "拥有自己的计算机的开源个人代理。它会追踪发票、准备您的电话并取消真实网站上的试用，并在采取行动之前进行询问。在您选择的型号的机器上运行。由n8n。",
-      "rank": 4
-    },
-    {
       "trend_rank": 5,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 58047,
-      "forks": 4617,
-      "stars_gained": 1678,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
-      "rank": 5
-    },
-    {
-      "trend_rank": 6,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80202,
-      "forks": 7386,
-      "stars_gained": 4684,
+      "stars": 80519,
+      "forks": 7469,
+      "stars_gained": 4623,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
-      "rank": 6
+      "rank": 2
     },
     {
-      "trend_rank": 7,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 60359,
-      "forks": 4856,
-      "stars_gained": 922,
+      "trend_rank": 6,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 132430,
+      "forks": 14549,
+      "stars_gained": 3096,
       "categories": [
         "agent"
       ],
-      "description_zh": "用于编码代理的 Chrome DevTools",
-      "rank": 7
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 70840,
+      "forks": 6670,
+      "stars_gained": 4253,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
+      "rank": 4
     },
     {
       "trend_rank": 9,
-      "full_name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "stars": 22572,
-      "forks": 2052,
-      "stars_gained": 808,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 332598,
+      "forks": 29806,
+      "stars_gained": 6302,
       "categories": [
         "agent"
       ],
-      "description_zh": "AG-UI：代理-用户交互协议。将代理引入前端应用程序。",
-      "rank": 8
+      "description_zh": "有效的代理技能框架和软件开发方法。",
+      "rank": 5
     },
     {
       "trend_rank": 10,
-      "full_name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 34723,
-      "forks": 2702,
-      "stars_gained": 1429,
+      "stars": 16371,
+      "forks": 1892,
+      "stars_gained": 2852,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "完全可定制且可供代理使用的开源设计系统",
-      "rank": 9
+      "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
+      "rank": 6
     },
     {
       "trend_rank": 13,
-      "full_name": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 56082,
-      "forks": 3962,
-      "stars_gained": 2082,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
-      "rank": 10
-    },
-    {
-      "trend_rank": 14,
-      "full_name": "dream-num/univer",
-      "url": "https://github.com/dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "full_name": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "stars": 32492,
-      "forks": 2850,
-      "stars_gained": 731,
+      "stars": 16220,
+      "forks": 2017,
+      "stars_gained": 436,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "使用 Univer Office SDK 构建您自己的 AI 办公室。将编辑、计算、协作和文件处理引入您的产品中，供人员和 AI 代理使用。基于可扩展的开源核心构建。",
-      "rank": 11
-    },
-    {
-      "trend_rank": 15,
-      "full_name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 14003,
-      "forks": 1096,
-      "stars_gained": 2675,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 12
-    },
-    {
-      "trend_rank": 16,
-      "full_name": "jiwoochris/artex-global",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "language": "Go",
-      "stars": 5798,
-      "forks": 4318,
-      "stars_gained": 658,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "ARTEX 全球版——LLM 多代理自主渗透测试框架。默认英语，可切换为韩语/中文/西班牙语/日语。仅供授权、防御和检测用途。 （上游：Autumn-27/ARTEX、AGPL-3.0）",
-      "rank": 13
+      "description_zh": "适用于团队的多人游戏代理工具",
+      "rank": 7
     }
   ]
 }
