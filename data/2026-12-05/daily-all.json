@@ -1,0 +1,151 @@
+{
+  "period": "daily",
+  "category": "all",
+  "fetched_at": "2026-12-05T05:40:17+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339727,
+      "forks": 28732,
+      "stars_gained": 694,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91094,
+      "forks": 39543,
+      "stars_gained": 49,
+      "categories": [],
+      "description_zh": "比特币核心集成/暂存树"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 17388,
+      "forks": 1208,
+      "stars_gained": 231,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 20500,
+      "forks": 2964,
+      "stars_gained": 297,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": null,
+      "stars": 21348,
+      "forks": 1747,
+      "stars_gained": 59,
+      "categories": [],
+      "description_zh": "🎓 计算机科学自学教育之路！"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 3164,
+      "forks": 371,
+      "stars_gained": 135,
+      "categories": [],
+      "description_zh": "适用于 Android 和 Linux 的轻量级、类似 LXC 的容器运行时。本地运行完整的 Linux 发行版，性能损失为零"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7287,
+      "forks": 1466,
+      "stars_gained": 28,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31462,
+      "forks": 2582,
+      "stars_gained": 66,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21709,
+      "forks": 2641,
+      "stars_gained": 279,
+      "categories": [],
+      "description_zh": "光标插件规范和官方插件"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60684,
+      "forks": 4920,
+      "stars_gained": 158,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 125256,
+      "forks": 23941,
+      "stars_gained": 215,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "TradingAgents：迈向代理金融研究"
+    }
+  ]
+}

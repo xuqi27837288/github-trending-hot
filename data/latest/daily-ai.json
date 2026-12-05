@@ -1,18 +1,18 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-04T12:30:47+00:00",
+  "fetched_at": "2026-12-05T05:40:17+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 7,
+      "trend_rank": 8,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 31100,
-      "forks": 2522,
-      "stars_gained": 102,
+      "stars": 31462,
+      "forks": 2582,
+      "stars_gained": 66,
       "categories": [
         "ai",
         "agent"

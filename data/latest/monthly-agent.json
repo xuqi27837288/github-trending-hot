@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-04T12:30:55+00:00",
+  "fetched_at": "2026-12-05T05:40:24+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16452,
-      "forks": 1382,
-      "stars_gained": 6555,
+      "stars": 16517,
+      "forks": 1394,
+      "stars_gained": 6704,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16371,
-      "forks": 1892,
-      "stars_gained": 7398,
+      "stars": 16531,
+      "forks": 1907,
+      "stars_gained": 7782,
       "categories": [
         "ai",
         "agent"
@@ -41,9 +41,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 204241,
-      "forks": 23932,
-      "stars_gained": 17590,
+      "stars": 204473,
+      "forks": 23964,
+      "stars_gained": 17628,
       "categories": [
         "agent"
       ],
@@ -56,9 +56,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80519,
-      "forks": 7469,
-      "stars_gained": 14019,
+      "stars": 80765,
+      "forks": 7500,
+      "stars_gained": 14334,
       "categories": [
         "ai",
         "agent"
@@ -72,9 +72,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70840,
-      "forks": 6670,
-      "stars_gained": 12917,
+      "stars": 71060,
+      "forks": 6694,
+      "stars_gained": 12922,
       "categories": [
         "agent"
       ],
@@ -87,9 +87,9 @@
       "url": "https://github.com/NVIDIA/auto-ontology",
       "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
-      "stars": 19118,
-      "forks": 1734,
-      "stars_gained": 15608,
+      "stars": 19220,
+      "forks": 1749,
+      "stars_gained": 15591,
       "categories": [
         "ai",
         "agent"
@@ -103,9 +103,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14167,
-      "forks": 1109,
-      "stars_gained": 9538,
+      "stars": 14322,
+      "forks": 1116,
+      "stars_gained": 9734,
       "categories": [
         "ai",
         "agent"
@@ -119,9 +119,9 @@
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 55449,
-      "forks": 3867,
-      "stars_gained": 10103,
+      "stars": 55551,
+      "forks": 3872,
+      "stars_gained": 10163,
       "categories": [
         "ai",
         "agent"
@@ -135,9 +135,9 @@
       "url": "https://github.com/google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
-      "stars": 24817,
-      "forks": 1838,
-      "stars_gained": 13409,
+      "stars": 25048,
+      "forks": 1856,
+      "stars_gained": 13408,
       "categories": [
         "agent"
       ],
@@ -150,9 +150,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332596,
-      "forks": 29806,
-      "stars_gained": 24588,
+      "stars": 332921,
+      "forks": 29837,
+      "stars_gained": 24626,
       "categories": [
         "agent"
       ],

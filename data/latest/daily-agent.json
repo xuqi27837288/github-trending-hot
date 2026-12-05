@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-04T12:30:47+00:00",
+  "fetched_at": "2026-12-05T05:40:17+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 338962,
-      "forks": 28607,
-      "stars_gained": 743,
+      "stars": 339727,
+      "forks": 28732,
+      "stars_gained": 694,
       "categories": [
         "agent"
       ],
@@ -21,49 +21,64 @@
     },
     {
       "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7287,
+      "forks": 1466,
+      "stars_gained": 28,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 2
+    },
+    {
+      "trend_rank": 8,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 31100,
-      "forks": 2522,
-      "stars_gained": 102,
+      "stars": 31462,
+      "forks": 2582,
+      "stars_gained": 66,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 60451,
-      "forks": 4861,
-      "stars_gained": 156,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "用于编码代理的 Chrome DevTools",
       "rank": 3
     },
     {
       "trend_rank": 10,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60684,
+      "forks": 4920,
+      "stars_gained": 158,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools",
+      "rank": 4
+    },
+    {
+      "trend_rank": 11,
       "full_name": "TauricResearch/TradingAgents",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 124745,
-      "forks": 23851,
-      "stars_gained": 212,
+      "stars": 125256,
+      "forks": 23941,
+      "stars_gained": 215,
       "categories": [
         "agent"
       ],
       "description_zh": "TradingAgents：迈向代理金融研究",
-      "rank": 4
+      "rank": 5
     }
   ]
 }

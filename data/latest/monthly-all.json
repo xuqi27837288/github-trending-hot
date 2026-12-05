@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "all",
-  "fetched_at": "2026-12-04T12:30:55+00:00",
+  "fetched_at": "2026-12-05T05:40:24+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 35043,
-      "forks": 3459,
-      "stars_gained": 28887,
+      "stars": 35393,
+      "forks": 3499,
+      "stars_gained": 29974,
       "categories": [
         "ai"
       ],
@@ -24,9 +24,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16452,
-      "forks": 1382,
-      "stars_gained": 6555,
+      "stars": 16517,
+      "forks": 1394,
+      "stars_gained": 6704,
       "categories": [
         "agent"
       ],
@@ -38,9 +38,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16371,
-      "forks": 1892,
-      "stars_gained": 7398,
+      "stars": 16531,
+      "forks": 1907,
+      "stars_gained": 7782,
       "categories": [
         "ai",
         "agent"
@@ -53,9 +53,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 204241,
-      "forks": 23932,
-      "stars_gained": 17590,
+      "stars": 204473,
+      "forks": 23964,
+      "stars_gained": 17628,
       "categories": [
         "agent"
       ],
@@ -67,9 +67,9 @@
       "url": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 30471,
-      "forks": 4345,
-      "stars_gained": 18938,
+      "stars": 30664,
+      "forks": 4368,
+      "stars_gained": 18877,
       "categories": [],
       "description_zh": "开源 Grok Bot 替代品，带有机器人可以使用的虚拟机"
     },
@@ -79,9 +79,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80519,
-      "forks": 7469,
-      "stars_gained": 14019,
+      "stars": 80765,
+      "forks": 7500,
+      "stars_gained": 14334,
       "categories": [
         "ai",
         "agent"
@@ -94,9 +94,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70840,
-      "forks": 6670,
-      "stars_gained": 12917,
+      "stars": 71060,
+      "forks": 6694,
+      "stars_gained": 12922,
       "categories": [
         "agent"
       ],
@@ -108,9 +108,9 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 89064,
-      "forks": 15401,
-      "stars_gained": 45414,
+      "stars": 89657,
+      "forks": 15473,
+      "stars_gained": 44283,
       "categories": [
         "ai"
       ],
@@ -122,9 +122,9 @@
       "url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 120945,
-      "forks": 13725,
-      "stars_gained": 25668,
+      "stars": 121133,
+      "forks": 13741,
+      "stars_gained": 25867,
       "categories": [],
       "description_zh": "通过社交网络上的用户名查找社交媒体帐户"
     },
@@ -134,9 +134,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 45392,
-      "forks": 8493,
-      "stars_gained": 6410,
+      "stars": 45545,
+      "forks": 8630,
+      "stars_gained": 6402,
       "categories": [],
       "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
     },
@@ -146,9 +146,9 @@
       "url": "https://github.com/NVIDIA/auto-ontology",
       "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
-      "stars": 19118,
-      "forks": 1734,
-      "stars_gained": 15608,
+      "stars": 19220,
+      "forks": 1749,
+      "stars_gained": 15591,
       "categories": [
         "ai",
         "agent"
@@ -161,9 +161,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14167,
-      "forks": 1109,
-      "stars_gained": 9538,
+      "stars": 14322,
+      "forks": 1116,
+      "stars_gained": 9734,
       "categories": [
         "ai",
         "agent"
@@ -176,8 +176,8 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9705,
-      "forks": 1521,
+      "stars": 9805,
+      "forks": 1529,
       "stars_gained": 6149,
       "categories": [
         "ai"
@@ -190,9 +190,9 @@
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 55449,
-      "forks": 3867,
-      "stars_gained": 10103,
+      "stars": 55551,
+      "forks": 3872,
+      "stars_gained": 10163,
       "categories": [
         "ai",
         "agent"
@@ -205,9 +205,9 @@
       "url": "https://github.com/google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
-      "stars": 24817,
-      "forks": 1838,
-      "stars_gained": 13409,
+      "stars": 25048,
+      "forks": 1856,
+      "stars_gained": 13408,
       "categories": [
         "agent"
       ],
@@ -219,9 +219,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332596,
-      "forks": 29806,
-      "stars_gained": 24588,
+      "stars": 332921,
+      "forks": 29837,
+      "stars_gained": 24626,
       "categories": [
         "agent"
       ],
@@ -233,9 +233,9 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 75922,
-      "forks": 59447,
-      "stars_gained": 8750,
+      "stars": 76018,
+      "forks": 59480,
+      "stars_gained": 8748,
       "categories": [
         "ai"
       ],
@@ -247,9 +247,9 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 70356,
-      "forks": 3384,
-      "stars_gained": 3784,
+      "stars": 70468,
+      "forks": 3392,
+      "stars_gained": 3790,
       "categories": [],
       "description_zh": "真正独立的网络浏览器"
     }

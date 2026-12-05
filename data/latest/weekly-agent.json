@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-04T12:30:51+00:00",
+  "fetched_at": "2026-12-05T05:40:21+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 21940,
-      "forks": 3058,
-      "stars_gained": 4778,
+      "stars": 22153,
+      "forks": 3078,
+      "stars_gained": 4676,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80519,
-      "forks": 7469,
-      "stars_gained": 4623,
+      "stars": 80765,
+      "forks": 7500,
+      "stars_gained": 4550,
       "categories": [
         "ai",
         "agent"
@@ -42,9 +42,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 132430,
-      "forks": 14549,
-      "stars_gained": 3096,
+      "stars": 133685,
+      "forks": 14663,
+      "stars_gained": 3289,
       "categories": [
         "agent"
       ],
@@ -57,9 +57,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70840,
-      "forks": 6670,
-      "stars_gained": 4253,
+      "stars": 71060,
+      "forks": 6694,
+      "stars_gained": 4236,
       "categories": [
         "agent"
       ],
@@ -72,9 +72,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332598,
-      "forks": 29806,
-      "stars_gained": 6302,
+      "stars": 332921,
+      "forks": 29837,
+      "stars_gained": 6175,
       "categories": [
         "agent"
       ],
@@ -87,9 +87,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16371,
-      "forks": 1892,
-      "stars_gained": 2852,
+      "stars": 16531,
+      "forks": 1907,
+      "stars_gained": 2963,
       "categories": [
         "ai",
         "agent"
@@ -103,9 +103,9 @@
       "url": "https://github.com/yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "stars": 16220,
-      "forks": 2017,
-      "stars_gained": 436,
+      "stars": 16292,
+      "forks": 2021,
+      "stars_gained": 440,
       "categories": [
         "agent"
       ],
