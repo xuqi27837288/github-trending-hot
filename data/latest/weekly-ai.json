@@ -1,33 +1,34 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-12-05T05:40:21+00:00",
+  "fetched_at": "2026-12-06T05:22:30+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 3,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "trend_rank": 4,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 35393,
-      "forks": 3499,
-      "stars_gained": 9864,
+      "stars": 81132,
+      "forks": 7540,
+      "stars_gained": 4425,
       "categories": [
-        "ai"
+        "ai",
+        "agent"
       ],
-      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。",
+      "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
       "rank": 1
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 5,
       "full_name": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 22153,
-      "forks": 3078,
-      "stars_gained": 4676,
+      "stars": 22403,
+      "forks": 3112,
+      "stars_gained": 4478,
       "categories": [
         "ai",
         "agent"
@@ -36,45 +37,44 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
-      "full_name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 80765,
-      "forks": 7500,
-      "stars_gained": 4550,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
-      "rank": 3
-    },
-    {
-      "trend_rank": 7,
+      "trend_rank": 6,
       "full_name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 79258,
-      "forks": 5550,
-      "stars_gained": 4880,
+      "stars": 79627,
+      "forks": 5588,
+      "stars_gained": 4816,
       "categories": [
         "ai"
       ],
       "description_zh": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。独立的 HTML + SVG。无阴影。无Mermaid杂乱。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 158615,
+      "forks": 10230,
+      "stars_gained": 14537,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
       "rank": 4
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 9,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16531,
-      "forks": 1907,
-      "stars_gained": 2963,
+      "stars": 16775,
+      "forks": 1927,
+      "stars_gained": 2930,
       "categories": [
         "ai",
         "agent"
@@ -83,18 +83,19 @@
       "rank": 5
     },
     {
-      "trend_rank": 11,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 156838,
-      "forks": 10078,
-      "stars_gained": 14211,
+      "trend_rank": 13,
+      "full_name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 11272,
+      "forks": 956,
+      "stars_gained": 3008,
       "categories": [
-        "ai"
+        "ai",
+        "agent"
       ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+      "description_zh": "避免常见的 App Store 和 Google Play 拒绝。开放的剧本和提交前保护，包含 128 个记录的拒绝模式和修复、隐私清单和数据安全检查、117 个跟踪的截止日期（欧盟人工智能法案、DSA、COPPA、年龄法）以及人工智能编码代理的技能。",
       "rank": 6
     }
   ]

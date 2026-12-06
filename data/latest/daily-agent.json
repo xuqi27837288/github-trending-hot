@@ -1,64 +1,64 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-05T05:40:17+00:00",
+  "fetched_at": "2026-12-06T05:22:27+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 339727,
-      "forks": 28732,
-      "stars_gained": 694,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
-      "rank": 1
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 7287,
-      "forks": 1466,
-      "stars_gained": 28,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理",
-      "rank": 2
-    },
-    {
-      "trend_rank": 8,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 31462,
-      "forks": 2582,
-      "stars_gained": 66,
+      "stars": 32086,
+      "forks": 2731,
+      "stars_gained": 499,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340638,
+      "forks": 28909,
+      "stars_gained": 1125,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2429,
+      "forks": 308,
+      "stars_gained": 14,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Figma MCP 服务器使用指南",
       "rank": 3
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 12,
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60684,
-      "forks": 4920,
-      "stars_gained": 158,
+      "stars": 61061,
+      "forks": 5050,
+      "stars_gained": 345,
       "categories": [
         "agent"
       ],
@@ -66,18 +66,18 @@
       "rank": 4
     },
     {
-      "trend_rank": 11,
-      "full_name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "stars": 125256,
-      "forks": 23941,
-      "stars_gained": 215,
+      "trend_rank": 13,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 135046,
+      "forks": 14842,
+      "stars_gained": 1600,
       "categories": [
         "agent"
       ],
-      "description_zh": "TradingAgents：迈向代理金融研究",
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
       "rank": 5
     }
   ]

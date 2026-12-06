@@ -1,106 +1,18 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-05T05:40:17+00:00",
+  "fetched_at": "2026-12-06T05:22:27+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 339727,
-      "forks": 28732,
-      "stars_gained": 694,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
-    },
-    {
-      "trend_rank": 2,
-      "full_name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 91094,
-      "forks": 39543,
-      "stars_gained": 49,
-      "categories": [],
-      "description_zh": "比特币核心集成/暂存树"
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 17388,
-      "forks": 1208,
-      "stars_gained": 231,
-      "categories": [],
-      "description_zh": "生成式 UI 的开放标准"
-    },
-    {
-      "trend_rank": 4,
-      "full_name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 20500,
-      "forks": 2964,
-      "stars_gained": 297,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": null,
-      "stars": 21348,
-      "forks": 1747,
-      "stars_gained": 59,
-      "categories": [],
-      "description_zh": "🎓 计算机科学自学教育之路！"
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "stars": 3164,
-      "forks": 371,
-      "stars_gained": 135,
-      "categories": [],
-      "description_zh": "适用于 Android 和 Linux 的轻量级、类似 LXC 的容器运行时。本地运行完整的 Linux 发行版，性能损失为零"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 7287,
-      "forks": 1466,
-      "stars_gained": 28,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理"
-    },
-    {
-      "trend_rank": 8,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 31462,
-      "forks": 2582,
-      "stars_gained": 66,
+      "stars": 32086,
+      "forks": 2731,
+      "stars_gained": 499,
       "categories": [
         "ai",
         "agent"
@@ -108,44 +20,178 @@
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。"
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 2,
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24532,
+      "forks": 2361,
+      "stars_gained": 81,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81302,
+      "forks": 7679,
+      "stars_gained": 181,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340638,
+      "forks": 28909,
+      "stars_gained": 1125,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91349,
+      "forks": 39665,
+      "stars_gained": 307,
+      "categories": [],
+      "description_zh": "比特币核心集成/暂存树"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52211,
+      "forks": 6046,
+      "stars_gained": 804,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137708,
+      "forks": 26687,
+      "stars_gained": 173,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "C/C++ 中的 LLM 推理"
+    },
+    {
+      "trend_rank": 8,
       "full_name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21709,
-      "forks": 2641,
-      "stars_gained": 279,
+      "stars": 21953,
+      "forks": 2763,
+      "stars_gained": 274,
       "categories": [],
       "description_zh": "光标插件规范和官方插件"
     },
     {
+      "trend_rank": 9,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18411,
+      "forks": 1347,
+      "stars_gained": 964,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
+    },
+    {
       "trend_rank": 10,
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77442,
+      "forks": 12104,
+      "stars_gained": 397,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2429,
+      "forks": 308,
+      "stars_gained": 14,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Figma MCP 服务器使用指南"
+    },
+    {
+      "trend_rank": 12,
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60684,
-      "forks": 4920,
-      "stars_gained": 158,
+      "stars": 61061,
+      "forks": 5050,
+      "stars_gained": 345,
       "categories": [
         "agent"
       ],
       "description_zh": "用于编码代理的 Chrome DevTools"
     },
     {
-      "trend_rank": 11,
-      "full_name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "stars": 125256,
-      "forks": 23941,
-      "stars_gained": 215,
+      "trend_rank": 13,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 135046,
+      "forks": 14842,
+      "stars_gained": 1600,
       "categories": [
         "agent"
       ],
-      "description_zh": "TradingAgents：迈向代理金融研究"
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3315,
+      "forks": 7363,
+      "stars_gained": 167,
+      "categories": [],
+      "description_zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。"
     }
   ]
 }

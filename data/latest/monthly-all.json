@@ -1,46 +1,32 @@
 {
   "period": "monthly",
   "category": "all",
-  "fetched_at": "2026-12-05T05:40:24+00:00",
+  "fetched_at": "2026-12-06T05:22:33+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 35393,
-      "forks": 3499,
-      "stars_gained": 29974,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
-    },
-    {
-      "trend_rank": 2,
       "full_name": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16517,
-      "forks": 1394,
-      "stars_gained": 6704,
+      "stars": 16637,
+      "forks": 1439,
+      "stars_gained": 6788,
       "categories": [
         "agent"
       ],
       "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。"
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16531,
-      "forks": 1907,
-      "stars_gained": 7782,
+      "stars": 16775,
+      "forks": 1927,
+      "stars_gained": 8026,
       "categories": [
         "ai",
         "agent"
@@ -48,40 +34,28 @@
       "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 3,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 204473,
-      "forks": 23964,
-      "stars_gained": 17628,
+      "stars": 204836,
+      "forks": 24016,
+      "stars_gained": 17641,
       "categories": [
         "agent"
       ],
       "description_zh": "代理技能的公共存储库"
     },
     {
-      "trend_rank": 5,
-      "full_name": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "stars": 30664,
-      "forks": 4368,
-      "stars_gained": 18877,
-      "categories": [],
-      "description_zh": "开源 Grok Bot 替代品，带有机器人可以使用的虚拟机"
-    },
-    {
-      "trend_rank": 6,
+      "trend_rank": 4,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80765,
-      "forks": 7500,
-      "stars_gained": 14334,
+      "stars": 81132,
+      "forks": 7540,
+      "stars_gained": 14560,
       "categories": [
         "ai",
         "agent"
@@ -89,81 +63,54 @@
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。"
     },
     {
-      "trend_rank": 7,
+      "trend_rank": 5,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71060,
-      "forks": 6694,
-      "stars_gained": 12922,
+      "stars": 71320,
+      "forks": 6730,
+      "stars_gained": 13168,
       "categories": [
         "agent"
       ],
       "description_zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/"
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 6,
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 45747,
+      "forks": 8774,
+      "stars_gained": 6332,
+      "categories": [],
+      "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
+    },
+    {
+      "trend_rank": 7,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 89657,
-      "forks": 15473,
-      "stars_gained": 44283,
+      "stars": 90451,
+      "forks": 15596,
+      "stars_gained": 43200,
       "categories": [
         "ai"
       ],
       "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式"
     },
     {
-      "trend_rank": 9,
-      "full_name": "sherlock-project/sherlock",
-      "url": "https://github.com/sherlock-project/sherlock",
-      "description": "Hunt down social media accounts by username across social networks",
-      "language": "Python",
-      "stars": 121133,
-      "forks": 13741,
-      "stars_gained": 25867,
-      "categories": [],
-      "description_zh": "通过社交网络上的用户名查找社交媒体帐户"
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 45545,
-      "forks": 8630,
-      "stars_gained": 6402,
-      "categories": [],
-      "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "NVIDIA/auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "language": "Python",
-      "stars": 19220,
-      "forks": 1749,
-      "stars_gained": 15591,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供确定性查询生成、更好的上下文检索以及更可解释的人工智能。"
-    },
-    {
-      "trend_rank": 12,
+      "trend_rank": 8,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14322,
-      "forks": 1116,
-      "stars_gained": 9734,
+      "stars": 14550,
+      "forks": 1132,
+      "stars_gained": 9887,
       "categories": [
         "ai",
         "agent"
@@ -171,28 +118,52 @@
       "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。"
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 9,
+      "full_name": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars": 30883,
+      "forks": 4392,
+      "stars_gained": 18546,
+      "categories": [],
+      "description_zh": "开源 Grok Bot 替代品，带有机器人可以使用的虚拟机"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars": 121392,
+      "forks": 13762,
+      "stars_gained": 25862,
+      "categories": [],
+      "description_zh": "通过社交网络上的用户名查找社交媒体帐户"
+    },
+    {
+      "trend_rank": 11,
       "full_name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9805,
-      "forks": 1529,
-      "stars_gained": 6149,
+      "stars": 9941,
+      "forks": 1548,
+      "stars_gained": 6238,
       "categories": [
         "ai"
       ],
       "description_zh": "克劳德代码为股票投资者和交易者提供的技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 12,
       "full_name": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 55551,
-      "forks": 3872,
-      "stars_gained": 10163,
+      "stars": 55675,
+      "forks": 3879,
+      "stars_gained": 10182,
       "categories": [
         "ai",
         "agent"
@@ -200,58 +171,75 @@
       "description_zh": "用于 AI 代理的浏览器自动化 CLI"
     },
     {
-      "trend_rank": 15,
-      "full_name": "google/elephant-goldfish-model",
-      "url": "https://github.com/google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "language": "Python",
-      "stars": 25048,
-      "forks": 1856,
-      "stars_gained": 13408,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "用于与代理一起设计和审查软件的开源插件"
-    },
-    {
-      "trend_rank": 16,
+      "trend_rank": 13,
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332921,
-      "forks": 29837,
-      "stars_gained": 24626,
+      "stars": 333413,
+      "forks": 29900,
+      "stars_gained": 24523,
       "categories": [
         "agent"
       ],
       "description_zh": "有效的代理技能框架和软件开发方法。"
     },
     {
-      "trend_rank": 17,
+      "trend_rank": 14,
+      "full_name": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "stars": 25336,
+      "forks": 1878,
+      "stars_gained": 13183,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于与代理一起设计和审查软件的开源插件"
+    },
+    {
+      "trend_rank": 15,
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 76018,
-      "forks": 59480,
-      "stars_gained": 8748,
+      "stars": 76210,
+      "forks": 59546,
+      "stars_gained": 8847,
       "categories": [
         "ai"
       ],
       "description_zh": ""
     },
     {
-      "trend_rank": 18,
-      "full_name": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": 70468,
-      "forks": 3392,
-      "stars_gained": 3790,
-      "categories": [],
-      "description_zh": "真正独立的网络浏览器"
+      "trend_rank": 16,
+      "full_name": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "stars": 19394,
+      "forks": 1767,
+      "stars_gained": 13148,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供确定性查询生成、更好的上下文检索以及更可解释的人工智能。"
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 56511,
+      "forks": 3985,
+      "stars_gained": 5713,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。"
     }
   ]
 }

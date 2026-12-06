@@ -2,12 +2,12 @@
   "key": "2026-Q4",
   "label": "2026 年 Q4 季度",
   "summary": {
-    "days": 44,
-    "repos": 173,
-    "gained": 446115,
+    "days": 45,
+    "repos": 179,
+    "gained": 453046,
     "categories": {
-      "ai": 72,
-      "agent": 63
+      "ai": 75,
+      "agent": 65
     },
     "top_language": "Python"
   },
@@ -116,6 +116,99 @@
       "rank": 1
     },
     {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "days": 19,
+      "best_rank": 1,
+      "gained": 5410,
+      "stars": 21953,
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "description_zh": "光标插件规范和官方插件",
+      "categories": [],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-11-18",
+          16965
+        ],
+        [
+          "2026-11-19",
+          17302
+        ],
+        [
+          "2026-11-20",
+          17617
+        ],
+        [
+          "2026-11-21",
+          17893
+        ],
+        [
+          "2026-11-22",
+          18147
+        ],
+        [
+          "2026-11-23",
+          18533
+        ],
+        [
+          "2026-11-24",
+          18924
+        ],
+        [
+          "2026-11-25",
+          19321
+        ],
+        [
+          "2026-11-26",
+          19601
+        ],
+        [
+          "2026-11-27",
+          19837
+        ],
+        [
+          "2026-11-28",
+          20048
+        ],
+        [
+          "2026-11-29",
+          20226
+        ],
+        [
+          "2026-11-30",
+          20441
+        ],
+        [
+          "2026-12-01",
+          20756
+        ],
+        [
+          "2026-12-02",
+          21039
+        ],
+        [
+          "2026-12-03",
+          21358
+        ],
+        [
+          "2026-12-04",
+          21521
+        ],
+        [
+          "2026-12-05",
+          21709
+        ],
+        [
+          "2026-12-06",
+          21953
+        ]
+      ],
+      "rank": 2
+    },
+    {
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "days": 18,
@@ -203,95 +296,6 @@
         [
           "2026-12-03",
           16101
-        ]
-      ],
-      "rank": 2
-    },
-    {
-      "full_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "days": 18,
-      "best_rank": 1,
-      "gained": 5136,
-      "stars": 21709,
-      "language": "TypeScript",
-      "description": "Cursor plugin specification and official plugins",
-      "description_zh": "光标插件规范和官方插件",
-      "categories": [],
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
-      "history": [
-        [
-          "2026-11-18",
-          16965
-        ],
-        [
-          "2026-11-19",
-          17302
-        ],
-        [
-          "2026-11-20",
-          17617
-        ],
-        [
-          "2026-11-21",
-          17893
-        ],
-        [
-          "2026-11-22",
-          18147
-        ],
-        [
-          "2026-11-23",
-          18533
-        ],
-        [
-          "2026-11-24",
-          18924
-        ],
-        [
-          "2026-11-25",
-          19321
-        ],
-        [
-          "2026-11-26",
-          19601
-        ],
-        [
-          "2026-11-27",
-          19837
-        ],
-        [
-          "2026-11-28",
-          20048
-        ],
-        [
-          "2026-11-29",
-          20226
-        ],
-        [
-          "2026-11-30",
-          20441
-        ],
-        [
-          "2026-12-01",
-          20756
-        ],
-        [
-          "2026-12-02",
-          21039
-        ],
-        [
-          "2026-12-03",
-          21358
-        ],
-        [
-          "2026-12-04",
-          21521
-        ],
-        [
-          "2026-12-05",
-          21709
         ]
       ],
       "rank": 3
@@ -1307,10 +1311,10 @@
     {
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "days": 11,
+      "days": 12,
       "best_rank": 1,
-      "gained": 13063,
-      "stars": 339727,
+      "gained": 14188,
+      "stars": 340638,
       "language": "Shell",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -1318,7 +1322,7 @@
         "agent"
       ],
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "history": [
         [
           "2026-10-31",
@@ -1363,6 +1367,10 @@
         [
           "2026-12-05",
           339727
+        ],
+        [
+          "2026-12-06",
+          340638
         ]
       ],
       "rank": 17
@@ -1513,6 +1521,53 @@
       "rank": 20
     },
     {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "days": 7,
+      "best_rank": 4,
+      "gained": 2948,
+      "stars": 61061,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "description_zh": "用于编码代理的 Chrome DevTools",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-11-14",
+          55581
+        ],
+        [
+          "2026-11-15",
+          56387
+        ],
+        [
+          "2026-11-16",
+          57127
+        ],
+        [
+          "2026-11-17",
+          57795
+        ],
+        [
+          "2026-12-04",
+          60451
+        ],
+        [
+          "2026-12-05",
+          60684
+        ],
+        [
+          "2026-12-06",
+          61061
+        ]
+      ],
+      "rank": 21
+    },
+    {
       "full_name": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "days": 6,
@@ -1553,7 +1608,7 @@
           65901
         ]
       ],
-      "rank": 21
+      "rank": 22
     },
     {
       "full_name": "meta/astryx",
@@ -1596,7 +1651,7 @@
           26771
         ]
       ],
-      "rank": 22
+      "rank": 23
     },
     {
       "full_name": "JetBrains/thinkrail",
@@ -1637,7 +1692,7 @@
           6630
         ]
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "full_name": "vercel-labs/agent-browser",
@@ -1679,49 +1734,6 @@
         [
           "2026-11-12",
           50005
-        ]
-      ],
-      "rank": 24
-    },
-    {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "days": 6,
-      "best_rank": 4,
-      "gained": 2603,
-      "stars": 60684,
-      "language": "TypeScript",
-      "description": "Chrome DevTools for coding agents",
-      "description_zh": "用于编码代理的 Chrome DevTools",
-      "categories": [
-        "agent"
-      ],
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-12-05",
-      "history": [
-        [
-          "2026-11-14",
-          55581
-        ],
-        [
-          "2026-11-15",
-          56387
-        ],
-        [
-          "2026-11-16",
-          57127
-        ],
-        [
-          "2026-11-17",
-          57795
-        ],
-        [
-          "2026-12-04",
-          60451
-        ],
-        [
-          "2026-12-05",
-          60684
         ]
       ],
       "rank": 25
@@ -2880,6 +2892,35 @@
       "rank": 58
     },
     {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "days": 3,
+      "best_rank": 3,
+      "gained": 1417,
+      "stars": 18411,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "description_zh": "生成式 UI 的开放标准",
+      "categories": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-04",
+          16739
+        ],
+        [
+          "2026-12-05",
+          17388
+        ],
+        [
+          "2026-12-06",
+          18411
+        ]
+      ],
+      "rank": 59
+    },
+    {
       "full_name": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "days": 3,
@@ -2909,7 +2950,7 @@
           3834
         ]
       ],
-      "rank": 59
+      "rank": 60
     },
     {
       "full_name": "sveltejs/svelte",
@@ -2938,7 +2979,7 @@
           89668
         ]
       ],
-      "rank": 60
+      "rank": 61
     },
     {
       "full_name": "getarcaneapp/arcane",
@@ -2967,7 +3008,7 @@
           9903
         ]
       ],
-      "rank": 61
+      "rank": 62
     },
     {
       "full_name": "google/skills",
@@ -2998,7 +3039,7 @@
           23473
         ]
       ],
-      "rank": 62
+      "rank": 63
     },
     {
       "full_name": "anthropics/claude-quickstarts",
@@ -3029,7 +3070,7 @@
           20570
         ]
       ],
-      "rank": 63
+      "rank": 64
     },
     {
       "full_name": "google-deepmind/mujoco",
@@ -3058,7 +3099,7 @@
           17437
         ]
       ],
-      "rank": 64
+      "rank": 65
     },
     {
       "full_name": "Tencent/LoopForge",
@@ -3090,7 +3131,7 @@
           3433
         ]
       ],
-      "rank": 65
+      "rank": 66
     },
     {
       "full_name": "ZhuLinsen/daily_stock_analysis",
@@ -3121,7 +3162,7 @@
           71770
         ]
       ],
-      "rank": 66
+      "rank": 67
     },
     {
       "full_name": "ranxianglei/billion-context",
@@ -3150,7 +3191,68 @@
           6428
         ]
       ],
-      "rank": 67
+      "rank": 68
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "days": 3,
+      "best_rank": 1,
+      "gained": 667,
+      "stars": 32086,
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-04",
+          31100
+        ],
+        [
+          "2026-12-05",
+          31462
+        ],
+        [
+          "2026-12-06",
+          32086
+        ]
+      ],
+      "rank": 69
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "days": 3,
+      "best_rank": 2,
+      "gained": 403,
+      "stars": 91349,
+      "language": "C++",
+      "description": "Bitcoin Core integration/staging tree",
+      "description_zh": "比特币核心集成/暂存树",
+      "categories": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-04",
+          90871
+        ],
+        [
+          "2026-12-05",
+          91094
+        ],
+        [
+          "2026-12-06",
+          91349
+        ]
+      ],
+      "rank": 70
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -3175,7 +3277,7 @@
           89510
         ]
       ],
-      "rank": 68
+      "rank": 71
     },
     {
       "full_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -3200,7 +3302,7 @@
           7392
         ]
       ],
-      "rank": 69
+      "rank": 72
     },
     {
       "full_name": "NVIDIA/OpenShell",
@@ -3228,7 +3330,7 @@
           19519
         ]
       ],
-      "rank": 70
+      "rank": 73
     },
     {
       "full_name": "anomalyco/hex",
@@ -3253,7 +3355,7 @@
           4690
         ]
       ],
-      "rank": 71
+      "rank": 74
     },
     {
       "full_name": "JustVugg/colibri",
@@ -3280,7 +3382,7 @@
           47343
         ]
       ],
-      "rank": 72
+      "rank": 75
     },
     {
       "full_name": "zed-industries/zed",
@@ -3305,7 +3407,7 @@
           94320
         ]
       ],
-      "rank": 73
+      "rank": 76
     },
     {
       "full_name": "gitroomhq/postiz-app",
@@ -3332,7 +3434,7 @@
           39491
         ]
       ],
-      "rank": 74
+      "rank": 77
     },
     {
       "full_name": "p-e-w/heretic",
@@ -3357,7 +3459,7 @@
           38917
         ]
       ],
-      "rank": 75
+      "rank": 78
     },
     {
       "full_name": "anthropics/knowledge-work-plugins",
@@ -3384,7 +3486,7 @@
           32270
         ]
       ],
-      "rank": 76
+      "rank": 79
     },
     {
       "full_name": "garrytan/gstack",
@@ -3411,7 +3513,7 @@
           140061
         ]
       ],
-      "rank": 77
+      "rank": 80
     },
     {
       "full_name": "FlashML-org/FreeToken",
@@ -3436,7 +3538,7 @@
           16214
         ]
       ],
-      "rank": 78
+      "rank": 81
     },
     {
       "full_name": "scenario-labs/skills",
@@ -3464,7 +3566,7 @@
           3177
         ]
       ],
-      "rank": 79
+      "rank": 82
     },
     {
       "full_name": "php/php-src",
@@ -3489,7 +3591,7 @@
           41582
         ]
       ],
-      "rank": 80
+      "rank": 83
     },
     {
       "full_name": "luongnv89/claude-howto",
@@ -3517,7 +3619,34 @@
           44609
         ]
       ],
-      "rank": 81
+      "rank": 84
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "days": 2,
+      "best_rank": 10,
+      "gained": 812,
+      "stars": 77442,
+      "language": "Python",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "description_zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-11-13",
+          69453
+        ],
+        [
+          "2026-12-06",
+          77442
+        ]
+      ],
+      "rank": 85
     },
     {
       "full_name": "ruvnet/RuView",
@@ -3542,7 +3671,7 @@
           103621
         ]
       ],
-      "rank": 82
+      "rank": 86
     },
     {
       "full_name": "Likely7/Veyra-NRVideo",
@@ -3569,7 +3698,7 @@
           2349
         ]
       ],
-      "rank": 83
+      "rank": 87
     },
     {
       "full_name": "andrewyng/openworker",
@@ -3594,7 +3723,7 @@
           20500
         ]
       ],
-      "rank": 84
+      "rank": 88
     },
     {
       "full_name": "hyprwm/Hyprland",
@@ -3619,7 +3748,7 @@
           40031
         ]
       ],
-      "rank": 85
+      "rank": 89
     },
     {
       "full_name": "astral-sh/ruff",
@@ -3644,7 +3773,7 @@
           51007
         ]
       ],
-      "rank": 86
+      "rank": 90
     },
     {
       "full_name": "kornia/kornia",
@@ -3671,7 +3800,7 @@
           12188
         ]
       ],
-      "rank": 87
+      "rank": 91
     },
     {
       "full_name": "DeanChensj/jiangshan-map",
@@ -3696,7 +3825,7 @@
           8130
         ]
       ],
-      "rank": 88
+      "rank": 92
     },
     {
       "full_name": "louislam/uptime-kuma",
@@ -3721,7 +3850,7 @@
           94297
         ]
       ],
-      "rank": 89
+      "rank": 93
     },
     {
       "full_name": "prometheus/prometheus",
@@ -3746,7 +3875,7 @@
           67472
         ]
       ],
-      "rank": 90
+      "rank": 94
     },
     {
       "full_name": "Usagi-org/ai-goofish-monitor",
@@ -3773,7 +3902,7 @@
           17787
         ]
       ],
-      "rank": 91
+      "rank": 95
     },
     {
       "full_name": "dsx-ai-factory/nvke",
@@ -3800,32 +3929,34 @@
           908
         ]
       ],
-      "rank": 92
+      "rank": 96
     },
     {
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
       "days": 2,
-      "best_rank": 3,
-      "gained": 453,
-      "stars": 17388,
-      "language": "TypeScript",
-      "description": "The Open Standard for Generative UI",
-      "description_zh": "生成式 UI 的开放标准",
-      "categories": [],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "best_rank": 7,
+      "gained": 349,
+      "stars": 137708,
+      "language": "C++",
+      "description": "LLM inference in C/C++",
+      "description_zh": "C/C++ 中的 LLM 推理",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-06",
       "history": [
         [
-          "2026-12-04",
-          16739
+          "2026-11-13",
+          134639
         ],
         [
-          "2026-12-05",
-          17388
+          "2026-12-06",
+          137708
         ]
       ],
-      "rank": 93
+      "rank": 97
     },
     {
       "full_name": "nvm-sh/nvm",
@@ -3850,7 +3981,7 @@
           96176
         ]
       ],
-      "rank": 94
+      "rank": 98
     },
     {
       "full_name": "ravindu644/Droidspaces-OSS",
@@ -3875,7 +4006,7 @@
           3164
         ]
       ],
-      "rank": 95
+      "rank": 99
     },
     {
       "full_name": "QwenLM/qwen-code",
@@ -3903,7 +4034,7 @@
           30396
         ]
       ],
-      "rank": 96
+      "rank": 100
     },
     {
       "full_name": "macro-inc/macro",
@@ -3931,35 +4062,7 @@
           5902
         ]
       ],
-      "rank": 97
-    },
-    {
-      "full_name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "days": 2,
-      "best_rank": 7,
-      "gained": 168,
-      "stars": 31462,
-      "language": "TypeScript",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "history": [
-        [
-          "2026-12-04",
-          31100
-        ],
-        [
-          "2026-12-05",
-          31462
-        ]
-      ],
-      "rank": 98
+      "rank": 101
     },
     {
       "full_name": "expo/skills",
@@ -3987,7 +4090,7 @@
           3914
         ]
       ],
-      "rank": 99
+      "rank": 102
     },
     {
       "full_name": "nodejs/node",
@@ -4012,7 +4115,7 @@
           123627
         ]
       ],
-      "rank": 100
+      "rank": 103
     },
     {
       "full_name": "Universidade-Livre/ciencia-da-computacao",
@@ -4037,32 +4140,7 @@
           21348
         ]
       ],
-      "rank": 101
-    },
-    {
-      "full_name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "days": 2,
-      "best_rank": 2,
-      "gained": 96,
-      "stars": 91094,
-      "language": "C++",
-      "description": "Bitcoin Core integration/staging tree",
-      "description_zh": "比特币核心集成/暂存树",
-      "categories": [],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "history": [
-        [
-          "2026-12-04",
-          90871
-        ],
-        [
-          "2026-12-05",
-          91094
-        ]
-      ],
-      "rank": 102
+      "rank": 104
     },
     {
       "full_name": "ashhart/TensorFold",
@@ -4089,7 +4167,7 @@
           2184
         ]
       ],
-      "rank": 103
+      "rank": 105
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -4113,7 +4191,7 @@
           172626
         ]
       ],
-      "rank": 104
+      "rank": 106
     },
     {
       "full_name": "hmjz100/LinkSwift",
@@ -4134,7 +4212,30 @@
           35214
         ]
       ],
-      "rank": 105
+      "rank": 107
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "days": 1,
+      "best_rank": 13,
+      "gained": 1600,
+      "stars": 135046,
+      "language": null,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-06",
+          135046
+        ]
+      ],
+      "rank": 108
     },
     {
       "full_name": "Graphify-Labs/graphify",
@@ -4157,7 +4258,7 @@
           132319
         ]
       ],
-      "rank": 106
+      "rank": 109
     },
     {
       "full_name": "patchy631/ai-engineering-hub",
@@ -4181,7 +4282,7 @@
           40423
         ]
       ],
-      "rank": 107
+      "rank": 110
     },
     {
       "full_name": "Orkas-AI/Orkas",
@@ -4205,7 +4306,7 @@
           6556
         ]
       ],
-      "rank": 108
+      "rank": 111
     },
     {
       "full_name": "github/spec-kit",
@@ -4226,7 +4327,30 @@
           147425
         ]
       ],
-      "rank": 109
+      "rank": 112
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "days": 1,
+      "best_rank": 6,
+      "gained": 804,
+      "stars": 52211,
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-06",
+          52211
+        ]
+      ],
+      "rank": 113
     },
     {
       "full_name": "Panniantong/Agent-Reach",
@@ -4250,7 +4374,7 @@
           103817
         ]
       ],
-      "rank": 110
+      "rank": 114
     },
     {
       "full_name": "supabase/supabase",
@@ -4273,7 +4397,7 @@
           113280
         ]
       ],
-      "rank": 111
+      "rank": 115
     },
     {
       "full_name": "multica-ai/andrej-karpathy-skills",
@@ -4296,7 +4420,7 @@
           224758
         ]
       ],
-      "rank": 112
+      "rank": 116
     },
     {
       "full_name": "harry0703/MoneyPrinterTurbo",
@@ -4319,7 +4443,7 @@
           139184
         ]
       ],
-      "rank": 113
+      "rank": 117
     },
     {
       "full_name": "vorssaint/vorssaint-utils",
@@ -4340,7 +4464,7 @@
           31982
         ]
       ],
-      "rank": 114
+      "rank": 118
     },
     {
       "full_name": "beenuar/AiSOC",
@@ -4364,30 +4488,7 @@
           6321
         ]
       ],
-      "rank": 115
-    },
-    {
-      "full_name": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "days": 1,
-      "best_rank": 12,
-      "gained": 415,
-      "stars": 69453,
-      "language": "Python",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "description_zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用",
-      "categories": [
-        "ai"
-      ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "history": [
-        [
-          "2026-11-13",
-          69453
-        ]
-      ],
-      "rank": 116
+      "rank": 119
     },
     {
       "full_name": "paperclipai/paperclip",
@@ -4410,7 +4511,7 @@
           110519
         ]
       ],
-      "rank": 117
+      "rank": 120
     },
     {
       "full_name": "kajisho5/ffmpeg-skill",
@@ -4434,7 +4535,7 @@
           7114
         ]
       ],
-      "rank": 118
+      "rank": 121
     },
     {
       "full_name": "shadcn/improve",
@@ -4455,7 +4556,7 @@
           11089
         ]
       ],
-      "rank": 119
+      "rank": 122
     },
     {
       "full_name": "FareedKhan-dev/kimi-k3-in-c",
@@ -4478,7 +4579,7 @@
           10434
         ]
       ],
-      "rank": 120
+      "rank": 123
     },
     {
       "full_name": "bregman-arie/devops-exercises",
@@ -4499,7 +4600,7 @@
           86062
         ]
       ],
-      "rank": 121
+      "rank": 124
     },
     {
       "full_name": "cjpais/Handy",
@@ -4520,7 +4621,7 @@
           36702
         ]
       ],
-      "rank": 122
+      "rank": 125
     },
     {
       "full_name": "n8n-io/n8n",
@@ -4543,7 +4644,7 @@
           211193
         ]
       ],
-      "rank": 123
+      "rank": 126
     },
     {
       "full_name": "public-apis/public-apis",
@@ -4564,7 +4665,7 @@
           494811
         ]
       ],
-      "rank": 124
+      "rank": 127
     },
     {
       "full_name": "karpathy/nanochat",
@@ -4585,7 +4686,7 @@
           59994
         ]
       ],
-      "rank": 125
+      "rank": 128
     },
     {
       "full_name": "microsoft/vscode",
@@ -4606,7 +4707,7 @@
           195057
         ]
       ],
-      "rank": 126
+      "rank": 129
     },
     {
       "full_name": "The-PR-Agent/pr-agent",
@@ -4629,7 +4730,7 @@
           14865
         ]
       ],
-      "rank": 127
+      "rank": 130
     },
     {
       "full_name": "martin-olivier/airgorah",
@@ -4650,7 +4751,7 @@
           5960
         ]
       ],
-      "rank": 128
+      "rank": 131
     },
     {
       "full_name": "jquery/jquery",
@@ -4671,7 +4772,7 @@
           60037
         ]
       ],
-      "rank": 129
+      "rank": 132
     },
     {
       "full_name": "astral-sh/uv",
@@ -4692,7 +4793,7 @@
           92284
         ]
       ],
-      "rank": 130
+      "rank": 133
     },
     {
       "full_name": "tailscale/tailcat",
@@ -4713,7 +4814,7 @@
           9528
         ]
       ],
-      "rank": 131
+      "rank": 134
     },
     {
       "full_name": "alchaincyf/huashu-design",
@@ -4737,7 +4838,7 @@
           27022
         ]
       ],
-      "rank": 132
+      "rank": 135
     },
     {
       "full_name": "react/react",
@@ -4758,7 +4859,7 @@
           252283
         ]
       ],
-      "rank": 133
+      "rank": 136
     },
     {
       "full_name": "appwrite/appwrite",
@@ -4781,7 +4882,7 @@
           58282
         ]
       ],
-      "rank": 134
+      "rank": 137
     },
     {
       "full_name": "JuliusBrussee/caveman",
@@ -4804,7 +4905,7 @@
           120130
         ]
       ],
-      "rank": 135
+      "rank": 138
     },
     {
       "full_name": "jbiaojerry/ebook-treasure-chest",
@@ -4825,7 +4926,7 @@
           22694
         ]
       ],
-      "rank": 136
+      "rank": 139
     },
     {
       "full_name": "SnailSploit/Claude-Red",
@@ -4848,7 +4949,7 @@
           8545
         ]
       ],
-      "rank": 137
+      "rank": 140
     },
     {
       "full_name": "microsoft/VibeVoice",
@@ -4871,7 +4972,7 @@
           56105
         ]
       ],
-      "rank": 138
+      "rank": 141
     },
     {
       "full_name": "pookjw/HermesEnabler",
@@ -4892,7 +4993,7 @@
           1607
         ]
       ],
-      "rank": 139
+      "rank": 142
     },
     {
       "full_name": "garrytan/gbrain",
@@ -4915,7 +5016,7 @@
           32275
         ]
       ],
-      "rank": 140
+      "rank": 143
     },
     {
       "full_name": "NVIDIA/SkillSpector",
@@ -4939,7 +5040,7 @@
           22316
         ]
       ],
-      "rank": 141
+      "rank": 144
     },
     {
       "full_name": "AgriciDaniel/claude-seo",
@@ -4963,7 +5064,7 @@
           21015
         ]
       ],
-      "rank": 142
+      "rank": 145
     },
     {
       "full_name": "rust-lang/rust",
@@ -4984,7 +5085,7 @@
           121493
         ]
       ],
-      "rank": 143
+      "rank": 146
     },
     {
       "full_name": "tokio-rs/topcoat",
@@ -5005,7 +5106,7 @@
           6906
         ]
       ],
-      "rank": 144
+      "rank": 147
     },
     {
       "full_name": "mbillow/localthings",
@@ -5026,30 +5127,30 @@
           1085
         ]
       ],
-      "rank": 145
+      "rank": 148
     },
     {
-      "full_name": "ggml-org/llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
       "days": 1,
-      "best_rank": 13,
-      "gained": 176,
-      "stars": 134639,
-      "language": "C++",
-      "description": "LLM inference in C/C++",
-      "description_zh": "C/C++ 中的 LLM 推理",
+      "best_rank": 3,
+      "gained": 181,
+      "stars": 81302,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
       "categories": [
         "ai"
       ],
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "history": [
         [
-          "2026-11-13",
-          134639
+          "2026-12-06",
+          81302
         ]
       ],
-      "rank": 146
+      "rank": 149
     },
     {
       "full_name": "ConardLi/garden-skills",
@@ -5070,7 +5171,28 @@
           14247
         ]
       ],
-      "rank": 147
+      "rank": 150
+    },
+    {
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "days": 1,
+      "best_rank": 14,
+      "gained": 167,
+      "stars": 3315,
+      "language": "TypeScript",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "description_zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。",
+      "categories": [],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-06",
+          3315
+        ]
+      ],
+      "rank": 151
     },
     {
       "full_name": "coollabsio/coolify",
@@ -5091,7 +5213,7 @@
           64486
         ]
       ],
-      "rank": 148
+      "rank": 152
     },
     {
       "full_name": "OpenBMB/VoxCPM",
@@ -5112,7 +5234,7 @@
           40299
         ]
       ],
-      "rank": 149
+      "rank": 153
     },
     {
       "full_name": "xiaolai/the-craft-of-selfteaching",
@@ -5133,7 +5255,7 @@
           18619
         ]
       ],
-      "rank": 150
+      "rank": 154
     },
     {
       "full_name": "rails/rails",
@@ -5154,7 +5276,7 @@
           59043
         ]
       ],
-      "rank": 151
+      "rank": 155
     },
     {
       "full_name": "angular/angular",
@@ -5175,7 +5297,7 @@
           101399
         ]
       ],
-      "rank": 152
+      "rank": 156
     },
     {
       "full_name": "nushell/nushell",
@@ -5196,7 +5318,7 @@
           41004
         ]
       ],
-      "rank": 153
+      "rank": 157
     },
     {
       "full_name": "etcd-io/etcd",
@@ -5217,7 +5339,7 @@
           52628
         ]
       ],
-      "rank": 154
+      "rank": 158
     },
     {
       "full_name": "symfony/symfony",
@@ -5238,7 +5360,7 @@
           31455
         ]
       ],
-      "rank": 155
+      "rank": 159
     },
     {
       "full_name": "tailwindlabs/tailwindcss",
@@ -5259,7 +5381,7 @@
           98524
         ]
       ],
-      "rank": 156
+      "rank": 160
     },
     {
       "full_name": "Thysrael/Horizon",
@@ -5282,7 +5404,7 @@
           12632
         ]
       ],
-      "rank": 157
+      "rank": 161
     },
     {
       "full_name": "THU-MAIC/OpenMAIC",
@@ -5305,7 +5427,7 @@
           42233
         ]
       ],
-      "rank": 158
+      "rank": 162
     },
     {
       "full_name": "Meloong-Git/PCL",
@@ -5326,7 +5448,7 @@
           8547
         ]
       ],
-      "rank": 159
+      "rank": 163
     },
     {
       "full_name": "MichaelCade/90DaysOfDevOps",
@@ -5347,7 +5469,7 @@
           30536
         ]
       ],
-      "rank": 160
+      "rank": 164
     },
     {
       "full_name": "block/buzz",
@@ -5368,7 +5490,7 @@
           37331
         ]
       ],
-      "rank": 161
+      "rank": 165
     },
     {
       "full_name": "fastapi/fastapi",
@@ -5389,7 +5511,7 @@
           103422
         ]
       ],
-      "rank": 162
+      "rank": 166
     },
     {
       "full_name": "spotify/portal-ai-plugins",
@@ -5412,7 +5534,30 @@
           3082
         ]
       ],
-      "rank": 163
+      "rank": 167
+    },
+    {
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "days": 1,
+      "best_rank": 2,
+      "gained": 81,
+      "stars": 24532,
+      "language": "Python",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-06",
+          24532
+        ]
+      ],
+      "rank": 168
     },
     {
       "full_name": "punkpeye/awesome-mcp-servers",
@@ -5435,7 +5580,7 @@
           98111
         ]
       ],
-      "rank": 164
+      "rank": 169
     },
     {
       "full_name": "TheAlgorithms/Java",
@@ -5456,7 +5601,7 @@
           67108
         ]
       ],
-      "rank": 165
+      "rank": 170
     },
     {
       "full_name": "google-gemini/gemini-cli",
@@ -5480,7 +5625,7 @@
           108105
         ]
       ],
-      "rank": 166
+      "rank": 171
     },
     {
       "full_name": "ggml-org/ggml",
@@ -5501,7 +5646,7 @@
           15965
         ]
       ],
-      "rank": 167
+      "rank": 172
     },
     {
       "full_name": "solidjs/solid",
@@ -5522,7 +5667,7 @@
           36655
         ]
       ],
-      "rank": 168
+      "rank": 173
     },
     {
       "full_name": "mpv-player/mpv",
@@ -5543,7 +5688,7 @@
           37908
         ]
       ],
-      "rank": 169
+      "rank": 174
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -5566,7 +5711,7 @@
           7287
         ]
       ],
-      "rank": 170
+      "rank": 175
     },
     {
       "full_name": "openssl/openssl",
@@ -5587,7 +5732,7 @@
           31315
         ]
       ],
-      "rank": 171
+      "rank": 176
     },
     {
       "full_name": "lz4/lz4",
@@ -5608,7 +5753,30 @@
           12428
         ]
       ],
-      "rank": 172
+      "rank": 177
+    },
+    {
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "days": 1,
+      "best_rank": 11,
+      "gained": 14,
+      "stars": 2429,
+      "language": "Python",
+      "description": "A guide on how to use the Figma MCP server",
+      "description_zh": "Figma MCP 服务器使用指南",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        [
+          "2026-12-06",
+          2429
+        ]
+      ],
+      "rank": 178
     },
     {
       "full_name": "aws/agent-toolkit-for-aws",
@@ -5632,7 +5800,7 @@
           3156
         ]
       ],
-      "rank": 173
+      "rank": 179
     }
   ]
 }

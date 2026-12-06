@@ -1,18 +1,18 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-05T05:40:24+00:00",
+  "fetched_at": "2026-12-06T05:22:33+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
-      "trend_rank": 2,
+      "trend_rank": 1,
       "full_name": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16517,
-      "forks": 1394,
-      "stars_gained": 6704,
+      "stars": 16637,
+      "forks": 1439,
+      "stars_gained": 6788,
       "categories": [
         "agent"
       ],
@@ -20,14 +20,14 @@
       "rank": 1
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16531,
-      "forks": 1907,
-      "stars_gained": 7782,
+      "stars": 16775,
+      "forks": 1927,
+      "stars_gained": 8026,
       "categories": [
         "ai",
         "agent"
@@ -36,14 +36,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 3,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 204473,
-      "forks": 23964,
-      "stars_gained": 17628,
+      "stars": 204836,
+      "forks": 24016,
+      "stars_gained": 17641,
       "categories": [
         "agent"
       ],
@@ -51,14 +51,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 4,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80765,
-      "forks": 7500,
-      "stars_gained": 14334,
+      "stars": 81132,
+      "forks": 7540,
+      "stars_gained": 14560,
       "categories": [
         "ai",
         "agent"
@@ -67,14 +67,14 @@
       "rank": 4
     },
     {
-      "trend_rank": 7,
+      "trend_rank": 5,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71060,
-      "forks": 6694,
-      "stars_gained": 12922,
+      "stars": 71320,
+      "forks": 6730,
+      "stars_gained": 13168,
       "categories": [
         "agent"
       ],
@@ -82,62 +82,61 @@
       "rank": 5
     },
     {
-      "trend_rank": 11,
-      "full_name": "NVIDIA/auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "language": "Python",
-      "stars": 19220,
-      "forks": 1749,
-      "stars_gained": 15591,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供确定性查询生成、更好的上下文检索以及更可解释的人工智能。",
-      "rank": 6
-    },
-    {
-      "trend_rank": 12,
+      "trend_rank": 8,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14322,
-      "forks": 1116,
-      "stars_gained": 9734,
+      "stars": 14550,
+      "forks": 1132,
+      "stars_gained": 9887,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 7
+      "rank": 6
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 12,
       "full_name": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 55551,
-      "forks": 3872,
-      "stars_gained": 10163,
+      "stars": 55675,
+      "forks": 3879,
+      "stars_gained": 10182,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "用于 AI 代理的浏览器自动化 CLI",
+      "rank": 7
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 333413,
+      "forks": 29900,
+      "stars_gained": 24523,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。",
       "rank": 8
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 14,
       "full_name": "google/elephant-goldfish-model",
       "url": "https://github.com/google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
-      "stars": 25048,
-      "forks": 1856,
-      "stars_gained": 13408,
+      "stars": 25336,
+      "forks": 1878,
+      "stars_gained": 13183,
       "categories": [
         "agent"
       ],
@@ -146,18 +145,34 @@
     },
     {
       "trend_rank": 16,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "full_name": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "stars": 19394,
+      "forks": 1767,
+      "stars_gained": 13148,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供确定性查询生成、更好的上下文检索以及更可解释的人工智能。",
+      "rank": 10
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 332921,
-      "forks": 29837,
-      "stars_gained": 24626,
+      "stars": 56511,
+      "forks": 3985,
+      "stars_gained": 5713,
       "categories": [
         "agent"
       ],
-      "description_zh": "有效的代理技能框架和软件开发方法。",
-      "rank": 10
+      "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+      "rank": 11
     }
   ]
 }
