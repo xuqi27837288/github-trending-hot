@@ -1,0 +1,69 @@
+{
+  "period": "daily",
+  "category": "agent",
+  "fetched_at": "2026-12-07T05:45:22+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 6,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32699,
+      "forks": 2829,
+      "stars_gained": 702,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61446,
+      "forks": 5127,
+      "stars_gained": 405,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools",
+      "rank": 2
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7574,
+      "forks": 675,
+      "stars_gained": 2723,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
+      "rank": 3
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7976,
+      "forks": 1606,
+      "stars_gained": 73,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 4
+    }
+  ]
+}

@@ -1,18 +1,18 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-06T05:22:30+00:00",
+  "fetched_at": "2026-12-07T05:45:25+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 135046,
-      "forks": 14842,
-      "stars_gained": 4625,
+      "stars": 136044,
+      "forks": 14921,
+      "stars_gained": 5939,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81132,
-      "forks": 7540,
-      "stars_gained": 4425,
+      "stars": 81564,
+      "forks": 7587,
+      "stars_gained": 4233,
       "categories": [
         "ai",
         "agent"
@@ -41,9 +41,9 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 22403,
-      "forks": 3112,
-      "stars_gained": 4478,
+      "stars": 22776,
+      "forks": 3133,
+      "stars_gained": 4162,
       "categories": [
         "ai",
         "agent"
@@ -52,14 +52,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 11,
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 333413,
-      "forks": 29900,
-      "stars_gained": 5922,
+      "stars": 334043,
+      "forks": 29951,
+      "stars_gained": 5642,
       "categories": [
         "agent"
       ],
@@ -67,51 +67,35 @@
       "rank": 4
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 12,
+      "full_name": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "language": "TypeScript",
+      "stars": 16448,
+      "forks": 2036,
+      "stars_gained": 405,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "适用于团队的多人游戏代理工具",
+      "rank": 5
+    },
+    {
+      "trend_rank": 15,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16775,
-      "forks": 1927,
-      "stars_gained": 2930,
+      "stars": 17022,
+      "forks": 1944,
+      "stars_gained": 2853,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-      "rank": 5
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "yc-software/qm",
-      "url": "https://github.com/yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "language": "TypeScript",
-      "stars": 16370,
-      "forks": 2029,
-      "stars_gained": 530,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "适用于团队的多人游戏代理工具",
       "rank": 6
-    },
-    {
-      "trend_rank": 13,
-      "full_name": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars": 11272,
-      "forks": 956,
-      "stars_gained": 3008,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "避免常见的 App Store 和 Google Play 拒绝。开放的剧本和提交前保护，包含 128 个记录的拒绝模式和修复、隐私清单和数据安全检查、117 个跟踪的截止日期（欧盟人工智能法案、DSA、COPPA、年龄法）以及人工智能编码代理的技能。",
-      "rank": 7
     }
   ]
 }
