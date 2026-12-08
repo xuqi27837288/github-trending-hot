@@ -1,84 +1,70 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-07T05:45:22+00:00",
+  "fetched_at": "2026-12-08T09:26:27+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 9442,
+      "forks": 884,
+      "stars_gained": 1293,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
+    },
+    {
+      "trend_rank": 2,
       "full_name": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 54592,
-      "forks": 6305,
-      "stars_gained": 1170,
+      "stars": 57029,
+      "forks": 6608,
+      "stars_gained": 2852,
       "categories": [
         "ai"
       ],
       "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
     },
     {
-      "trend_rank": 2,
+      "trend_rank": 3,
       "full_name": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 91819,
-      "forks": 39749,
-      "stars_gained": 276,
+      "stars": 92165,
+      "forks": 39890,
+      "stars_gained": 573,
       "categories": [],
       "description_zh": "比特币核心集成/暂存树"
     },
     {
-      "trend_rank": 3,
-      "full_name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 21550,
-      "forks": 3171,
-      "stars_gained": 427,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
       "trend_rank": 4,
-      "full_name": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "stars": 24820,
-      "forks": 2454,
-      "stars_gained": 306,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21067,
+      "forks": 1649,
+      "stars_gained": 1306,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
     },
     {
       "trend_rank": 5,
-      "full_name": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 3561,
-      "forks": 660,
-      "stars_gained": 304,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
-    },
-    {
-      "trend_rank": 6,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 32699,
-      "forks": 2829,
-      "stars_gained": 702,
+      "stars": 33247,
+      "forks": 2946,
+      "stars_gained": 582,
       "categories": [
         "ai",
         "agent"
@@ -86,80 +72,150 @@
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。"
     },
     {
-      "trend_rank": 7,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 61446,
-      "forks": 5127,
-      "stars_gained": 405,
+      "trend_rank": 6,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4295,
+      "forks": 824,
+      "stars_gained": 523,
       "categories": [
-        "agent"
+        "ai"
       ],
-      "description_zh": "用于编码代理的 Chrome DevTools"
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 12271,
+      "forks": 1011,
+      "stars_gained": 1026,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
       "trend_rank": 8,
-      "full_name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 7574,
-      "forks": 675,
-      "stars_gained": 2723,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
-    },
-    {
-      "trend_rank": 9,
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 81773,
-      "forks": 7765,
-      "stars_gained": 476,
+      "stars": 82310,
+      "forks": 7909,
+      "stars_gained": 483,
       "categories": [
         "ai"
       ],
       "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
     {
+      "trend_rank": 9,
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25088,
+      "forks": 2581,
+      "stars_gained": 305,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
+    },
+    {
       "trend_rank": 10,
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 19596,
-      "forks": 1474,
-      "stars_gained": 1056,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": null,
+      "stars": 54852,
+      "forks": 5322,
+      "stars_gained": 1780,
       "categories": [],
-      "description_zh": "生成式 UI 的开放标准"
+      "description_zh": "精彩的远程工作和资源的精选列表。灵感来自 https://github.com/vinta/awesome-python"
     },
     {
       "trend_rank": 11,
-      "full_name": "ArnasDon/wacrm",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "stars": 3672,
-      "forks": 7508,
-      "stars_gained": 357,
+      "full_name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars": 3374,
+      "forks": 299,
+      "stars_gained": 270,
       "categories": [],
-      "description_zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。"
+      "description_zh": "为了速度而从头开始构建。 Flectar Mail 提供本机性能、即时启动以及闲置时约 20 MB 的专用内存。"
     },
     {
       "trend_rank": 12,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32476,
+      "forks": 3241,
+      "stars_gained": 124,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61939,
+      "forks": 5234,
+      "stars_gained": 432,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "stars": 198360,
+      "forks": 13904,
+      "stars_gained": 219,
+      "categories": [],
+      "description_zh": "精选的精彩 Go 框架、库和软件列表"
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 105986,
+      "forks": 7323,
+      "stars_gained": 712,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。"
+    },
+    {
+      "trend_rank": 16,
       "full_name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 7976,
-      "forks": 1606,
-      "stars_gained": 73,
+      "stars": 8812,
+      "forks": 1777,
+      "stars_gained": 684,
       "categories": [
         "agent"
       ],

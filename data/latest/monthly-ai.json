@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "ai",
-  "fetched_at": "2026-12-07T05:45:29+00:00",
+  "fetched_at": "2026-12-08T09:26:34+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 35995,
-      "forks": 3558,
-      "stars_gained": 30664,
+      "stars": 36517,
+      "forks": 3455,
+      "stars_gained": 31033,
       "categories": [
         "ai"
       ],
@@ -20,14 +20,14 @@
       "rank": 1
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17022,
-      "forks": 1944,
-      "stars_gained": 8309,
+      "stars": 17267,
+      "forks": 1815,
+      "stars_gained": 8521,
       "categories": [
         "ai",
         "agent"
@@ -41,9 +41,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81564,
-      "forks": 7587,
-      "stars_gained": 14858,
+      "stars": 82132,
+      "forks": 7494,
+      "stars_gained": 15187,
       "categories": [
         "ai",
         "agent"
@@ -53,33 +53,33 @@
     },
     {
       "trend_rank": 8,
-      "full_name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 91436,
-      "forks": 15719,
-      "stars_gained": 42374,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
-      "rank": 4
-    },
-    {
-      "trend_rank": 9,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14807,
-      "forks": 1145,
-      "stars_gained": 10064,
+      "stars": 15089,
+      "forks": 1151,
+      "stars_gained": 10248,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 92874,
+      "forks": 15890,
+      "stars_gained": 42034,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
       "rank": 5
     },
     {
@@ -88,9 +88,9 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10102,
-      "forks": 1556,
-      "stars_gained": 6372,
+      "stars": 10219,
+      "forks": 1537,
+      "stars_gained": 6495,
       "categories": [
         "ai"
       ],
@@ -98,14 +98,14 @@
       "rank": 6
     },
     {
-      "trend_rank": 12,
+      "trend_rank": 14,
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 76479,
-      "forks": 59650,
-      "stars_gained": 9048,
+      "stars": 76751,
+      "forks": 59733,
+      "stars_gained": 9253,
       "categories": [
         "ai"
       ],
@@ -113,19 +113,49 @@
       "rank": 7
     },
     {
+      "trend_rank": 16,
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 76030,
+      "forks": 9978,
+      "stars_gained": 11195,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 8
+    },
+    {
       "trend_rank": 17,
       "full_name": "Nutlope/hallmark",
       "url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars": 67926,
-      "forks": 3800,
-      "stars_gained": 18721,
+      "stars": 68442,
+      "forks": 3834,
+      "stars_gained": 18533,
       "categories": [
         "ai"
       ],
       "description_zh": "Claude Code、Cursor、Codex 的防 AI 设计技巧。",
-      "rank": 8
+      "rank": 9
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 160885,
+      "forks": 16902,
+      "stars_gained": 14411,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "rank": 10
     }
   ]
 }

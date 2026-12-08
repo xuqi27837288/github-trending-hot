@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-07T05:45:25+00:00",
+  "fetched_at": "2026-12-08T09:26:30+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2154,
-      "forks": 278,
-      "stars_gained": 949,
+      "stars": 2263,
+      "forks": 285,
+      "stars_gained": 1039,
       "categories": [],
       "description_zh": ""
     },
@@ -22,9 +22,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 136044,
-      "forks": 14921,
-      "stars_gained": 5939,
+      "stars": 137099,
+      "forks": 15002,
+      "stars_gained": 6680,
       "categories": [
         "agent"
       ],
@@ -32,25 +32,78 @@
     },
     {
       "trend_rank": 3,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21067,
+      "forks": 1649,
+      "stars_gained": 4419,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 164927,
+      "forks": 10588,
+      "stars_gained": 15894,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
+      "trend_rank": 5,
       "full_name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46108,
-      "forks": 8994,
-      "stars_gained": 2057,
+      "stars": 46333,
+      "forks": 9184,
+      "stars_gained": 2245,
       "categories": [],
       "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 6,
+      "full_name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 12599,
+      "forks": 1395,
+      "stars_gained": 2738,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 23178,
+      "forks": 3044,
+      "stars_gained": 3834,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 8,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81564,
-      "forks": 7587,
-      "stars_gained": 4233,
+      "stars": 82132,
+      "forks": 7494,
+      "stars_gained": 3959,
       "categories": [
         "ai",
         "agent"
@@ -58,152 +111,87 @@
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。"
     },
     {
-      "trend_rank": 5,
-      "full_name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22776,
-      "forks": 3133,
-      "stars_gained": 4162,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 161062,
-      "forks": 10372,
-      "stars_gained": 15240,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 19596,
-      "forks": 1474,
-      "stars_gained": 3232,
-      "categories": [],
-      "description_zh": "生成式 UI 的开放标准"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 35995,
-      "forks": 3558,
-      "stars_gained": 7983,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
-    },
-    {
       "trend_rank": 9,
-      "full_name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "language": "C++",
-      "stars": 12144,
-      "forks": 1349,
-      "stars_gained": 2822,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 10,
       "full_name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 80020,
-      "forks": 5616,
-      "stars_gained": 4658,
+      "stars": 80575,
+      "forks": 5556,
+      "stars_gained": 4403,
       "categories": [
         "ai"
       ],
       "description_zh": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。独立的 HTML + SVG。无阴影。无Mermaid杂乱。"
     },
     {
-      "trend_rank": 11,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 334043,
-      "forks": 29951,
-      "stars_gained": 5642,
+      "trend_rank": 10,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4295,
+      "forks": 824,
+      "stars_gained": 1296,
       "categories": [
-        "agent"
+        "ai"
       ],
-      "description_zh": "有效的代理技能框架和软件开发方法。"
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 36517,
+      "forks": 3455,
+      "stars_gained": 6959,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
     },
     {
       "trend_rank": 12,
-      "full_name": "yc-software/qm",
-      "url": "https://github.com/yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "language": "TypeScript",
-      "stars": 16448,
-      "forks": 2036,
-      "stars_gained": 405,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "适用于团队的多人游戏代理工具"
-    },
-    {
-      "trend_rank": 13,
       "full_name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 22169,
-      "forks": 2784,
-      "stars_gained": 1798,
+      "stars": 22426,
+      "forks": 2695,
+      "stars_gained": 1750,
       "categories": [],
       "description_zh": "光标插件规范和官方插件"
     },
     {
-      "trend_rank": 14,
-      "full_name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 91819,
-      "forks": 39749,
-      "stars_gained": 724,
-      "categories": [],
-      "description_zh": "比特币核心集成/暂存树"
-    },
-    {
-      "trend_rank": 15,
+      "trend_rank": 13,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17022,
-      "forks": 1944,
-      "stars_gained": 2853,
+      "stars": 17267,
+      "forks": 1815,
+      "stars_gained": 2534,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 334674,
+      "forks": 29901,
+      "stars_gained": 5405,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。"
     }
   ]
 }

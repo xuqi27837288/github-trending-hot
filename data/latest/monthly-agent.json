@@ -1,38 +1,38 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-07T05:45:29+00:00",
+  "fetched_at": "2026-12-08T09:26:34+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
       "trend_rank": 2,
-      "full_name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 16753,
-      "forks": 1441,
-      "stars_gained": 6904,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
-      "rank": 1
-    },
-    {
-      "trend_rank": 3,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17022,
-      "forks": 1944,
-      "stars_gained": 8309,
+      "stars": 17267,
+      "forks": 1815,
+      "stars_gained": 8521,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 16914,
+      "forks": 1402,
+      "stars_gained": 7015,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
       "rank": 2
     },
     {
@@ -41,9 +41,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 205231,
-      "forks": 24057,
-      "stars_gained": 17647,
+      "stars": 205690,
+      "forks": 24098,
+      "stars_gained": 17676,
       "categories": [
         "agent"
       ],
@@ -56,9 +56,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81564,
-      "forks": 7587,
-      "stars_gained": 14858,
+      "stars": 82132,
+      "forks": 7494,
+      "stars_gained": 15187,
       "categories": [
         "ai",
         "agent"
@@ -72,9 +72,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71553,
-      "forks": 6756,
-      "stars_gained": 13363,
+      "stars": 71861,
+      "forks": 6642,
+      "stars_gained": 13558,
       "categories": [
         "agent"
       ],
@@ -82,14 +82,14 @@
       "rank": 5
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 8,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14807,
-      "forks": 1145,
-      "stars_gained": 10064,
+      "stars": 15089,
+      "forks": 1151,
+      "stars_gained": 10248,
       "categories": [
         "ai",
         "agent"
@@ -98,33 +98,33 @@
       "rank": 6
     },
     {
-      "trend_rank": 13,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 334043,
-      "forks": 29951,
-      "stars_gained": 24444,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "有效的代理技能框架和软件开发方法。",
-      "rank": 7
-    },
-    {
-      "trend_rank": 15,
+      "trend_rank": 11,
       "full_name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 56874,
-      "forks": 4010,
-      "stars_gained": 5952,
+      "stars": 57260,
+      "forks": 4022,
+      "stars_gained": 6218,
       "categories": [
         "agent"
       ],
       "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 334674,
+      "forks": 29901,
+      "stars_gained": 24541,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。",
       "rank": 8
     }
   ]
