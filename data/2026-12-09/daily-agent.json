@@ -1,0 +1,85 @@
+{
+  "period": "daily",
+  "category": "agent",
+  "fetched_at": "2026-12-09T09:04:17+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 62474,
+      "forks": 5270,
+      "stars_gained": 398,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 10302,
+      "forks": 986,
+      "stars_gained": 1709,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars": 83578,
+      "forks": 9873,
+      "stars_gained": 129,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "🌊 原始代理线束。部署智能多玩家群体，协调自主工作流程，构建对话式人工智能系统。具有自适应记忆、自学习智能、联合、矢量RAG集成和本地Claude Code/Codex/Hermes等功能",
+      "rank": 3
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 9416,
+      "forks": 1855,
+      "stars_gained": 714,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 4
+    },
+    {
+      "trend_rank": 20,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32952,
+      "forks": 3306,
+      "stars_gained": 575,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。",
+      "rank": 5
+    }
+  ]
+}

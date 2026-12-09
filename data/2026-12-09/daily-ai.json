@@ -1,0 +1,100 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-09T09:04:17+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 4,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars": 83578,
+      "forks": 9873,
+      "stars_gained": 129,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "🌊 原始代理线束。部署智能多玩家群体，协调自主工作流程，构建对话式人工智能系统。具有自适应记忆、自学习智能、联合、矢量RAG集成和本地Claude Code/Codex/Hermes等功能",
+      "rank": 1
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "stars": 82665,
+      "forks": 14919,
+      "stars_gained": 219,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "学习人工智能工程！学习它。建造它。为别人运送它。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 13806,
+      "forks": 1163,
+      "stars_gained": 1409,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82647,
+      "forks": 7953,
+      "stars_gained": 465,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4801,
+      "forks": 943,
+      "stars_gained": 618,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "rank": 5
+    },
+    {
+      "trend_rank": 20,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32952,
+      "forks": 3306,
+      "stars_gained": 575,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。",
+      "rank": 6
+    }
+  ]
+}

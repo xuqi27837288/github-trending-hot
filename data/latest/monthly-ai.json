@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "ai",
-  "fetched_at": "2026-12-08T09:26:34+00:00",
+  "fetched_at": "2026-12-09T09:04:24+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 36517,
+      "stars": 36849,
       "forks": 3455,
-      "stars_gained": 31033,
+      "stars_gained": 31462,
       "categories": [
         "ai"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17267,
-      "forks": 1815,
-      "stars_gained": 8521,
+      "stars": 17477,
+      "forks": 1818,
+      "stars_gained": 8707,
       "categories": [
         "ai",
         "agent"
@@ -36,14 +36,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
+      "trend_rank": 4,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 82132,
-      "forks": 7494,
-      "stars_gained": 15187,
+      "stars": 82571,
+      "forks": 7497,
+      "stars_gained": 15596,
       "categories": [
         "ai",
         "agent"
@@ -52,14 +52,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 9,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15089,
-      "forks": 1151,
-      "stars_gained": 10248,
+      "stars": 15323,
+      "forks": 1167,
+      "stars_gained": 10400,
       "categories": [
         "ai",
         "agent"
@@ -68,14 +68,14 @@
       "rank": 4
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 10,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 92874,
-      "forks": 15890,
-      "stars_gained": 42034,
+      "stars": 93961,
+      "forks": 16048,
+      "stars_gained": 41921,
       "categories": [
         "ai"
       ],
@@ -83,14 +83,14 @@
       "rank": 5
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 11,
       "full_name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10219,
-      "forks": 1537,
-      "stars_gained": 6495,
+      "stars": 10339,
+      "forks": 1543,
+      "stars_gained": 6588,
       "categories": [
         "ai"
       ],
@@ -98,14 +98,14 @@
       "rank": 6
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 12,
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 76751,
-      "forks": 59733,
-      "stars_gained": 9253,
+      "stars": 76986,
+      "forks": 59811,
+      "stars_gained": 9209,
       "categories": [
         "ai"
       ],
@@ -118,9 +118,9 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76030,
-      "forks": 9978,
-      "stars_gained": 11195,
+      "stars": 76193,
+      "forks": 9964,
+      "stars_gained": 11339,
       "categories": [
         "ai"
       ],
@@ -129,33 +129,18 @@
     },
     {
       "trend_rank": 17,
-      "full_name": "Nutlope/hallmark",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 68442,
-      "forks": 3834,
-      "stars_gained": 18533,
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 138392,
+      "forks": 26890,
+      "stars_gained": 5822,
       "categories": [
         "ai"
       ],
-      "description_zh": "Claude Code、Cursor、Codex 的防 AI 设计技巧。",
+      "description_zh": "C/C++ 中的 LLM 推理",
       "rank": 9
-    },
-    {
-      "trend_rank": 18,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 160885,
-      "forks": 16902,
-      "stars_gained": 14411,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-      "rank": 10
     }
   ]
 }

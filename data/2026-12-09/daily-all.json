@@ -1,0 +1,280 @@
+{
+  "period": "daily",
+  "category": "all",
+  "fetched_at": "2026-12-09T09:04:17+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 62474,
+      "forks": 5270,
+      "stars_gained": 398,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于编码代理的 Chrome DevTools"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30804,
+      "forks": 7995,
+      "stars_gained": 23,
+      "categories": [],
+      "description_zh": "Kubernetes 包管理器"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 10302,
+      "forks": 986,
+      "stars_gained": 1709,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars": 83578,
+      "forks": 9873,
+      "stars_gained": 129,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "🌊 原始代理线束。部署智能多玩家群体，协调自主工作流程，构建对话式人工智能系统。具有自适应记忆、自学习智能、联合、矢量RAG集成和本地Claude Code/Codex/Hermes等功能"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "stars": 52790,
+      "forks": 5122,
+      "stars_gained": 19,
+      "categories": [],
+      "description_zh": "Prettier 是一个固执己见的代码格式化程序。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "stars": 8773,
+      "forks": 868,
+      "stars_gained": 13,
+      "categories": [],
+      "description_zh": "适用于 Kubernetes 的开放且可扩展的持续交付解决方案。由 GitOps 工具包提供支持。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "stars": 82665,
+      "forks": 14919,
+      "stars_gained": 219,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "学习人工智能工程！学习它。建造它。为别人运送它。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 21832,
+      "forks": 1709,
+      "stars_gained": 1187,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79176,
+      "forks": 26182,
+      "stars_gained": 18,
+      "categories": [],
+      "description_zh": "免费开源、分布式、RESTful 搜索引擎"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "stars": 123791,
+      "forks": 38000,
+      "stars_gained": 45,
+      "categories": [],
+      "description_zh": "Node.js JavaScript 运行时✨🐢🚀✨"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 13806,
+      "forks": 1163,
+      "stars_gained": 1409,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 9416,
+      "forks": 1855,
+      "stars_gained": 714,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 82647,
+      "forks": 7953,
+      "stars_gained": 465,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars": 26279,
+      "forks": 3279,
+      "stars_gained": 14,
+      "categories": [],
+      "description_zh": "完整的容器管理平台"
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "stars": 30134,
+      "forks": 5510,
+      "stars_gained": 24,
+      "categories": [],
+      "description_zh": "Harbor 是 CNCF 毕业的开源容器注册表，可通过策略、基于角色的访问控制、漏洞扫描和签名来安全地管理容器映像和其他 OCI 工件。"
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "stars": 9383,
+      "forks": 828,
+      "stars_gained": 27,
+      "categories": [],
+      "description_zh": "网格优化库，使网格更小、渲染速度更快"
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4801,
+      "forks": 943,
+      "stars_gained": 618,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68480,
+      "forks": 11159,
+      "stars_gained": 43,
+      "categories": [],
+      "description_zh": "Prometheus监控系统和时间序列数据库。"
+    },
+    {
+      "trend_rank": 19,
+      "full_name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "stars": 29601,
+      "forks": 4270,
+      "stars_gained": 29,
+      "categories": [],
+      "description_zh": "就像普罗米修斯一样，但是用于日志。"
+    },
+    {
+      "trend_rank": 20,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 32952,
+      "forks": 3306,
+      "stars_gained": 575,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。"
+    },
+    {
+      "trend_rank": 21,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 22355,
+      "forks": 3302,
+      "stars_gained": 247,
+      "categories": [],
+      "description_zh": ""
+    }
+  ]
+}
