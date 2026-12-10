@@ -1,18 +1,18 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-09T09:04:20+00:00",
+  "fetched_at": "2026-12-10T12:33:33+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 1,
+      "trend_rank": 5,
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 137812,
-      "forks": 15050,
-      "stars_gained": 7273,
+      "stars": 138490,
+      "forks": 15102,
+      "stars_gained": 7360,
       "categories": [
         "agent"
       ],
@@ -21,51 +21,81 @@
     },
     {
       "trend_rank": 10,
-      "full_name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 82571,
-      "forks": 7497,
-      "stars_gained": 3692,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 23500,
-      "forks": 3026,
-      "stars_gained": 3360,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "",
-      "rank": 3
-    },
-    {
-      "trend_rank": 15,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33439,
-      "forks": 2917,
-      "stars_gained": 2408,
+      "stars": 33583,
+      "forks": 2927,
+      "stars_gained": 2562,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 10402,
+      "forks": 1926,
+      "stars_gained": 2642,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 3
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 107226,
+      "forks": 7421,
+      "stars_gained": 4378,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
       "rank": 4
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2550,
+      "forks": 299,
+      "stars_gained": 268,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Figma MCP 服务器使用指南",
+      "rank": 5
+    },
+    {
+      "trend_rank": 19,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 21143,
+      "forks": 1983,
+      "stars_gained": 1119,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "",
+      "rank": 6
     }
   ]
 }
