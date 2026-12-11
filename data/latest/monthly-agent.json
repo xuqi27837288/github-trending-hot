@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-10T12:33:37+00:00",
+  "fetched_at": "2026-12-11T13:14:22+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 36099,
-      "forks": 13077,
-      "stars_gained": 33995,
+      "stars": 37511,
+      "forks": 13571,
+      "stars_gained": 34521,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17669,
-      "forks": 1821,
-      "stars_gained": 8912,
+      "stars": 17807,
+      "forks": 1828,
+      "stars_gained": 9074,
       "categories": [
         "ai",
         "agent"
@@ -42,9 +42,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 17114,
-      "forks": 1394,
-      "stars_gained": 7184,
+      "stars": 17187,
+      "forks": 1403,
+      "stars_gained": 7241,
       "categories": [
         "agent"
       ],
@@ -57,9 +57,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83048,
-      "forks": 7542,
-      "stars_gained": 15941,
+      "stars": 83423,
+      "forks": 7575,
+      "stars_gained": 16266,
       "categories": [
         "ai",
         "agent"
@@ -73,9 +73,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72382,
-      "forks": 6676,
-      "stars_gained": 13954,
+      "stars": 72666,
+      "forks": 6701,
+      "stars_gained": 14158,
       "categories": [
         "agent"
       ],
@@ -83,14 +83,14 @@
       "rank": 5
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 9,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15645,
-      "forks": 1192,
-      "stars_gained": 10563,
+      "stars": 15894,
+      "forks": 1215,
+      "stars_gained": 10809,
       "categories": [
         "ai",
         "agent"
@@ -99,14 +99,14 @@
       "rank": 6
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 12,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 206580,
-      "forks": 24182,
-      "stars_gained": 16651,
+      "stars": 206978,
+      "forks": 24245,
+      "stars_gained": 15417,
       "categories": [
         "agent"
       ],
@@ -114,34 +114,50 @@
       "rank": 7
     },
     {
-      "trend_rank": 12,
+      "trend_rank": 13,
+      "full_name": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 6784,
+      "forks": 613,
+      "stars_gained": 4221,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 14,
       "full_name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57797,
-      "forks": 4042,
-      "stars_gained": 6518,
+      "stars": 58057,
+      "forks": 4055,
+      "stars_gained": 6508,
       "categories": [
         "agent"
       ],
       "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
-      "rank": 8
+      "rank": 9
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 16,
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 335780,
-      "forks": 29978,
-      "stars_gained": 24598,
+      "stars": 336248,
+      "forks": 30032,
+      "stars_gained": 24535,
       "categories": [
         "agent"
       ],
       "description_zh": "有效的代理技能框架和软件开发方法。",
-      "rank": 9
+      "rank": 10
     }
   ]
 }

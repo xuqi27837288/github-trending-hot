@@ -1,18 +1,18 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-10T12:33:33+00:00",
+  "fetched_at": "2026-12-11T13:14:18+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 5,
+      "trend_rank": 6,
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 138490,
-      "forks": 15102,
-      "stars_gained": 7360,
+      "stars": 138984,
+      "forks": 15140,
+      "stars_gained": 6790,
       "categories": [
         "agent"
       ],
@@ -20,51 +20,67 @@
       "rank": 1
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 10877,
+      "forks": 1997,
+      "stars_gained": 3337,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 2
+    },
+    {
+      "trend_rank": 9,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33583,
-      "forks": 2927,
-      "stars_gained": 2562,
+      "stars": 33715,
+      "forks": 2932,
+      "stars_gained": 2610,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 14,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 10402,
-      "forks": 1926,
-      "stars_gained": 2642,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理",
       "rank": 3
     },
     {
-      "trend_rank": 17,
-      "full_name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "stars": 107226,
-      "forks": 7421,
-      "stars_gained": 4378,
+      "trend_rank": 10,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 22633,
+      "forks": 2155,
+      "stars_gained": 1916,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
+      "description_zh": "",
       "rank": 4
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33119,
+      "forks": 3326,
+      "stars_gained": 1540,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。",
+      "rank": 5
     },
     {
       "trend_rank": 18,
@@ -72,29 +88,13 @@
       "url": "https://github.com/figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
-      "stars": 2550,
-      "forks": 299,
-      "stars_gained": 268,
+      "stars": 2591,
+      "forks": 301,
+      "stars_gained": 304,
       "categories": [
         "agent"
       ],
       "description_zh": "Figma MCP 服务器使用指南",
-      "rank": 5
-    },
-    {
-      "trend_rank": 19,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 21143,
-      "forks": 1983,
-      "stars_gained": 1119,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "",
       "rank": 6
     }
   ]

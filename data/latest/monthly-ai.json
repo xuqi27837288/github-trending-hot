@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "ai",
-  "fetched_at": "2026-12-10T12:33:37+00:00",
+  "fetched_at": "2026-12-11T13:14:22+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 36099,
-      "forks": 13077,
-      "stars_gained": 33995,
+      "stars": 37511,
+      "forks": 13571,
+      "stars_gained": 34521,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37214,
-      "forks": 3481,
-      "stars_gained": 31784,
+      "stars": 37492,
+      "forks": 3513,
+      "stars_gained": 32111,
       "categories": [
         "ai"
       ],
@@ -41,9 +41,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17669,
-      "forks": 1821,
-      "stars_gained": 8912,
+      "stars": 17807,
+      "forks": 1828,
+      "stars_gained": 9074,
       "categories": [
         "ai",
         "agent"
@@ -57,9 +57,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83048,
-      "forks": 7542,
-      "stars_gained": 15941,
+      "stars": 83423,
+      "forks": 7575,
+      "stars_gained": 16266,
       "categories": [
         "ai",
         "agent"
@@ -69,34 +69,49 @@
     },
     {
       "trend_rank": 8,
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 28222,
+      "forks": 3759,
+      "stars_gained": 13554,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 5
+    },
+    {
+      "trend_rank": 9,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15645,
-      "forks": 1192,
-      "stars_gained": 10563,
+      "stars": 15894,
+      "forks": 1215,
+      "stars_gained": 10809,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 5
+      "rank": 6
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 10,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 95335,
-      "forks": 16261,
-      "stars_gained": 41588,
+      "stars": 96540,
+      "forks": 16428,
+      "stars_gained": 41066,
       "categories": [
         "ai"
       ],
       "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
-      "rank": 6
+      "rank": 7
     },
     {
       "trend_rank": 11,
@@ -104,44 +119,45 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10485,
-      "forks": 1552,
-      "stars_gained": 6700,
+      "stars": 10591,
+      "forks": 1562,
+      "stars_gained": 6808,
       "categories": [
         "ai"
       ],
       "description_zh": "克劳德代码为股票投资者和交易者提供的技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
-      "rank": 7
+      "rank": 8
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 13,
+      "full_name": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 6784,
+      "forks": 613,
+      "stars_gained": 4221,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。",
+      "rank": 9
+    },
+    {
+      "trend_rank": 15,
       "full_name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76388,
-      "forks": 9983,
-      "stars_gained": 11466,
+      "stars": 76543,
+      "forks": 9997,
+      "stars_gained": 11593,
       "categories": [
         "ai"
       ],
       "description_zh": "",
-      "rank": 8
-    },
-    {
-      "trend_rank": 16,
-      "full_name": "ggml-org/llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "stars": 138547,
-      "forks": 26955,
-      "stars_gained": 5979,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "C/C++ 中的 LLM 推理",
-      "rank": 9
+      "rank": 10
     }
   ]
 }

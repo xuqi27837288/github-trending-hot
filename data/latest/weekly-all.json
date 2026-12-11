@@ -1,138 +1,126 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-10T12:33:33+00:00",
+  "fetched_at": "2026-12-11T13:14:18+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 22308,
-      "forks": 1739,
-      "stars_gained": 6157,
-      "categories": [],
-      "description_zh": "生成式 UI 的开放标准"
-    },
-    {
-      "trend_rank": 2,
       "full_name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 15741,
-      "forks": 1302,
-      "stars_gained": 4609,
+      "stars": 17194,
+      "forks": 1469,
+      "stars_gained": 6347,
       "categories": [
         "ai"
       ],
       "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5432,
-      "forks": 1017,
-      "stars_gained": 2308,
+      "stars": 5925,
+      "forks": 1080,
+      "stars_gained": 2859,
       "categories": [
         "ai"
       ],
       "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
-      "trend_rank": 4,
-      "full_name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 22754,
-      "forks": 3350,
-      "stars_gained": 2660,
+      "trend_rank": 3,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 22639,
+      "forks": 1761,
+      "stars_gained": 5893,
       "categories": [],
-      "description_zh": ""
+      "description_zh": "生成式 UI 的开放标准"
     },
     {
-      "trend_rank": 5,
-      "full_name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 138490,
-      "forks": 15102,
-      "stars_gained": 7360,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。"
-    },
-    {
-      "trend_rank": 6,
+      "trend_rank": 4,
       "full_name": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 59437,
-      "forks": 6864,
-      "stars_gained": 8593,
+      "stars": 60309,
+      "forks": 6961,
+      "stars_gained": 9398,
       "categories": [
         "ai"
       ],
       "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
     },
     {
-      "trend_rank": 7,
-      "full_name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 92299,
-      "forks": 39873,
-      "stars_gained": 1541,
+      "trend_rank": 5,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 23081,
+      "forks": 3406,
+      "stars_gained": 2909,
       "categories": [],
-      "description_zh": "比特币核心集成/暂存树"
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 138984,
+      "forks": 15140,
+      "stars_gained": 6790,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 10877,
+      "forks": 1997,
+      "stars_gained": 3337,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
     },
     {
       "trend_rank": 8,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 171529,
-      "forks": 11009,
-      "stars_gained": 17969,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
-    },
-    {
-      "trend_rank": 9,
       "full_name": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25330,
-      "forks": 2622,
-      "stars_gained": 1097,
+      "stars": 25439,
+      "forks": 2634,
+      "stars_gained": 1179,
       "categories": [
         "ai"
       ],
       "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 9,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33583,
-      "forks": 2927,
-      "stars_gained": 2562,
+      "stars": 33715,
+      "forks": 2932,
+      "stars_gained": 2610,
       "categories": [
         "ai",
         "agent"
@@ -140,95 +128,112 @@
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。"
     },
     {
+      "trend_rank": 10,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 22633,
+      "forks": 2155,
+      "stars_gained": 1916,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
       "trend_rank": 11,
-      "full_name": "laravel/rust",
-      "url": "https://github.com/laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "language": "TypeScript",
-      "stars": 3060,
-      "forks": 162,
-      "stars_gained": 987,
-      "categories": [],
-      "description_zh": "Laravel Rust 是一个适合雄心勃勃的应用程序的全栈 Web 框架。"
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "laravel/rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "language": "Rust",
-      "stars": 1181,
-      "forks": 274,
-      "stars_gained": 366,
-      "categories": [],
-      "description_zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。"
-    },
-    {
-      "trend_rank": 13,
       "full_name": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4227,
-      "forks": 7810,
-      "stars_gained": 1118,
+      "stars": 4361,
+      "forks": 7877,
+      "stars_gained": 1372,
       "categories": [],
       "description_zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。"
     },
     {
-      "trend_rank": 14,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 10402,
-      "forks": 1926,
-      "stars_gained": 2642,
+      "trend_rank": 12,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 174886,
+      "forks": 11252,
+      "stars_gained": 18651,
       "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92346,
+      "forks": 39881,
+      "stars_gained": 1566,
+      "categories": [],
+      "description_zh": "比特币核心集成/暂存树"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33119,
+      "forks": 3326,
+      "stars_gained": 1540,
+      "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "红队自主黑客代理"
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。"
     },
     {
       "trend_rank": 15,
-      "full_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 22944,
-      "forks": 2706,
-      "stars_gained": 1758,
-      "categories": [],
-      "description_zh": "光标插件规范和官方插件"
-    },
-    {
-      "trend_rank": 16,
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83099,
-      "forks": 7991,
-      "stars_gained": 2189,
+      "stars": 83257,
+      "forks": 8014,
+      "stars_gained": 2496,
       "categories": [
         "ai"
       ],
       "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
     {
-      "trend_rank": 17,
-      "full_name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "stars": 107226,
-      "forks": 7421,
-      "stars_gained": 4378,
+      "trend_rank": 16,
+      "full_name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 10476,
+      "forks": 2089,
+      "stars_gained": 2255,
       "categories": [
-        "ai",
-        "agent"
+        "ai"
       ],
-      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。"
+      "description_zh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。寻找公司和决策者，验证电子邮件，撰写个人冷电子邮件，发送并处理回复。"
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "stars": 6686,
+      "forks": 221,
+      "stars_gained": 1789,
+      "categories": [],
+      "description_zh": "实际上速度很快的程序化视频渲染框架"
     },
     {
       "trend_rank": 18,
@@ -236,28 +241,13 @@
       "url": "https://github.com/figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
-      "stars": 2550,
-      "forks": 299,
-      "stars_gained": 268,
+      "stars": 2591,
+      "forks": 301,
+      "stars_gained": 304,
       "categories": [
         "agent"
       ],
       "description_zh": "Figma MCP 服务器使用指南"
-    },
-    {
-      "trend_rank": 19,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 21143,
-      "forks": 1983,
-      "stars_gained": 1119,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": ""
     }
   ]
 }

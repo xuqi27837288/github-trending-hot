@@ -1,18 +1,18 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-12-10T12:33:33+00:00",
+  "fetched_at": "2026-12-11T13:14:18+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 2,
+      "trend_rank": 1,
       "full_name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 15741,
-      "forks": 1302,
-      "stars_gained": 4609,
+      "stars": 17194,
+      "forks": 1469,
+      "stars_gained": 6347,
       "categories": [
         "ai"
       ],
@@ -20,14 +20,14 @@
       "rank": 1
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
       "full_name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5432,
-      "forks": 1017,
-      "stars_gained": 2308,
+      "stars": 5925,
+      "forks": 1080,
+      "stars_gained": 2859,
       "categories": [
         "ai"
       ],
@@ -35,14 +35,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 4,
       "full_name": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 59437,
-      "forks": 6864,
-      "stars_gained": 8593,
+      "stars": 60309,
+      "forks": 6961,
+      "stars_gained": 9398,
       "categories": [
         "ai"
       ],
@@ -51,96 +51,111 @@
     },
     {
       "trend_rank": 8,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 171529,
-      "forks": 11009,
-      "stars_gained": 17969,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
-      "rank": 4
-    },
-    {
-      "trend_rank": 9,
       "full_name": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25330,
-      "forks": 2622,
-      "stars_gained": 1097,
+      "stars": 25439,
+      "forks": 2634,
+      "stars_gained": 1179,
       "categories": [
         "ai"
       ],
       "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理",
-      "rank": 5
+      "rank": 4
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 9,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33583,
-      "forks": 2927,
-      "stars_gained": 2562,
+      "stars": 33715,
+      "forks": 2932,
+      "stars_gained": 2610,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
-      "rank": 6
+      "rank": 5
     },
     {
-      "trend_rank": 16,
-      "full_name": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars": 83099,
-      "forks": 7991,
-      "stars_gained": 2189,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
-      "rank": 7
-    },
-    {
-      "trend_rank": 17,
-      "full_name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "stars": 107226,
-      "forks": 7421,
-      "stars_gained": 4378,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
-      "rank": 8
-    },
-    {
-      "trend_rank": 19,
+      "trend_rank": 10,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 21143,
-      "forks": 1983,
-      "stars_gained": 1119,
+      "stars": 22633,
+      "forks": 2155,
+      "stars_gained": 1916,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "",
+      "rank": 6
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 174886,
+      "forks": 11252,
+      "stars_gained": 18651,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33119,
+      "forks": 3326,
+      "stars_gained": 1540,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 83257,
+      "forks": 8014,
+      "stars_gained": 2496,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
       "rank": 9
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 10476,
+      "forks": 2089,
+      "stars_gained": 2255,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。寻找公司和决策者，验证电子邮件，撰写个人冷电子邮件，发送并处理回复。",
+      "rank": 10
     }
   ]
 }
