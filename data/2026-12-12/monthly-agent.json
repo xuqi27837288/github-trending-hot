@@ -1,0 +1,163 @@
+{
+  "period": "monthly",
+  "category": "agent",
+  "fetched_at": "2026-12-12T13:20:51+00:00",
+  "source": "https://github.com/trending?since=monthly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 38588,
+      "forks": 13960,
+      "stars_gained": 35721,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 17879,
+      "forks": 1811,
+      "stars_gained": 9195,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 83698,
+      "forks": 7575,
+      "stars_gained": 16529,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 17240,
+      "forks": 1405,
+      "stars_gained": 7258,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 72866,
+      "forks": 6726,
+      "stars_gained": 14377,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
+      "rank": 5
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 16118,
+      "forks": 1232,
+      "stars_gained": 10912,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 207279,
+      "forks": 24281,
+      "stars_gained": 14784,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能的公共存储库",
+      "rank": 7
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 7021,
+      "forks": 622,
+      "stars_gained": 4330,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 58274,
+      "forks": 4062,
+      "stars_gained": 6611,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+      "rank": 9
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 336685,
+      "forks": 30046,
+      "stars_gained": 24376,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。",
+      "rank": 10
+    }
+  ]
+}

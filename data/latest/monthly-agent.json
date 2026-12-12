@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-11T13:14:22+00:00",
+  "fetched_at": "2026-12-12T13:20:51+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 37511,
-      "forks": 13571,
-      "stars_gained": 34521,
+      "stars": 38588,
+      "forks": 13960,
+      "stars_gained": 35721,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17807,
-      "forks": 1828,
-      "stars_gained": 9074,
+      "stars": 17879,
+      "forks": 1811,
+      "stars_gained": 9195,
       "categories": [
         "ai",
         "agent"
@@ -38,33 +38,33 @@
     },
     {
       "trend_rank": 4,
-      "full_name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 17187,
-      "forks": 1403,
-      "stars_gained": 7241,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
-      "rank": 3
-    },
-    {
-      "trend_rank": 5,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83423,
+      "stars": 83698,
       "forks": 7575,
-      "stars_gained": 16266,
+      "stars_gained": 16529,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 17240,
+      "forks": 1405,
+      "stars_gained": 7258,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "保持在循环中并在座席之上的工作区 - 塑造、决定、计划、注释、审查代码、与团队共享以及一键将所有反馈发送给座席。",
       "rank": 4
     },
     {
@@ -73,9 +73,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72666,
-      "forks": 6701,
-      "stars_gained": 14158,
+      "stars": 72866,
+      "forks": 6726,
+      "stars_gained": 14377,
       "categories": [
         "agent"
       ],
@@ -88,9 +88,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15894,
-      "forks": 1215,
-      "stars_gained": 10809,
+      "stars": 16118,
+      "forks": 1232,
+      "stars_gained": 10912,
       "categories": [
         "ai",
         "agent"
@@ -99,14 +99,14 @@
       "rank": 6
     },
     {
-      "trend_rank": 12,
+      "trend_rank": 10,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 206978,
-      "forks": 24245,
-      "stars_gained": 15417,
+      "stars": 207279,
+      "forks": 24281,
+      "stars_gained": 14784,
       "categories": [
         "agent"
       ],
@@ -114,14 +114,14 @@
       "rank": 7
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 14,
       "full_name": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 6784,
-      "forks": 613,
-      "stars_gained": 4221,
+      "stars": 7021,
+      "forks": 622,
+      "stars_gained": 4330,
       "categories": [
         "ai",
         "agent"
@@ -130,14 +130,14 @@
       "rank": 8
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 15,
       "full_name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 58057,
-      "forks": 4055,
-      "stars_gained": 6508,
+      "stars": 58274,
+      "forks": 4062,
+      "stars_gained": 6611,
       "categories": [
         "agent"
       ],
@@ -150,9 +150,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 336248,
-      "forks": 30032,
-      "stars_gained": 24535,
+      "stars": 336685,
+      "forks": 30046,
+      "stars_gained": 24376,
       "categories": [
         "agent"
       ],

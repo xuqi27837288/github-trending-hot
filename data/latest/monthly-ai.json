@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "ai",
-  "fetched_at": "2026-12-11T13:14:22+00:00",
+  "fetched_at": "2026-12-12T13:20:51+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 37511,
-      "forks": 13571,
-      "stars_gained": 34521,
+      "stars": 38588,
+      "forks": 13960,
+      "stars_gained": 35721,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37492,
-      "forks": 3513,
-      "stars_gained": 32111,
+      "stars": 37731,
+      "forks": 3530,
+      "stars_gained": 32361,
       "categories": [
         "ai"
       ],
@@ -41,9 +41,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17807,
-      "forks": 1828,
-      "stars_gained": 9074,
+      "stars": 17879,
+      "forks": 1811,
+      "stars_gained": 9195,
       "categories": [
         "ai",
         "agent"
@@ -52,14 +52,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 5,
+      "trend_rank": 4,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83423,
+      "stars": 83698,
       "forks": 7575,
-      "stars_gained": 16266,
+      "stars_gained": 16529,
       "categories": [
         "ai",
         "agent"
@@ -73,9 +73,9 @@
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 28222,
-      "forks": 3759,
-      "stars_gained": 13554,
+      "stars": 28735,
+      "forks": 3817,
+      "stars_gained": 13685,
       "categories": [
         "ai"
       ],
@@ -88,9 +88,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15894,
-      "forks": 1215,
-      "stars_gained": 10809,
+      "stars": 16118,
+      "forks": 1232,
+      "stars_gained": 10912,
       "categories": [
         "ai",
         "agent"
@@ -99,14 +99,14 @@
       "rank": 6
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 11,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 96540,
-      "forks": 16428,
-      "stars_gained": 41066,
+      "stars": 97654,
+      "forks": 16588,
+      "stars_gained": 40904,
       "categories": [
         "ai"
       ],
@@ -114,14 +114,14 @@
       "rank": 7
     },
     {
-      "trend_rank": 11,
+      "trend_rank": 12,
       "full_name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10591,
-      "forks": 1562,
-      "stars_gained": 6808,
+      "stars": 10705,
+      "forks": 1573,
+      "stars_gained": 6873,
       "categories": [
         "ai"
       ],
@@ -130,33 +130,33 @@
     },
     {
       "trend_rank": 13,
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 76672,
+      "forks": 10010,
+      "stars_gained": 11710,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 9
+    },
+    {
+      "trend_rank": 14,
       "full_name": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 6784,
-      "forks": 613,
-      "stars_gained": 4221,
+      "stars": 7021,
+      "forks": 622,
+      "stars_gained": 4330,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。",
-      "rank": 9
-    },
-    {
-      "trend_rank": 15,
-      "full_name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars": 76543,
-      "forks": 9997,
-      "stars_gained": 11593,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "",
       "rank": 10
     }
   ]
