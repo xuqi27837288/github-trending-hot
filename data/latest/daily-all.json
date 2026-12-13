@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-12T13:20:44+00:00",
+  "fetched_at": "2026-12-13T11:14:24+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 37433,
-      "forks": 2515,
-      "stars_gained": 1273,
+      "stars": 38357,
+      "forks": 2745,
+      "stars_gained": 1067,
       "categories": [
         "ai",
         "agent"
@@ -21,124 +21,13 @@
     },
     {
       "trend_rank": 2,
-      "full_name": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "stars": 5722,
-      "forks": 341,
-      "stars_gained": 648,
-      "categories": [],
-      "description_zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀"
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 23562,
-      "forks": 2307,
-      "stars_gained": 926,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 4,
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 38588,
-      "forks": 13960,
-      "stars_gained": 1501,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。"
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "stars": 2145,
-      "forks": 670,
-      "stars_gained": 108,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars": 85868,
-      "forks": 5982,
-      "stars_gained": 1418,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 93235,
-      "forks": 14668,
-      "stars_gained": 608,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "stars": 15339,
-      "forks": 1980,
-      "stars_gained": 223,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。"
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 270865,
-      "forks": 61920,
-      "stars_gained": 336,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "与您共同成长的代理商"
-    },
-    {
-      "trend_rank": 10,
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 210006,
-      "forks": 12329,
-      "stars_gained": 1110,
+      "stars": 211148,
+      "forks": 12606,
+      "stars_gained": 1323,
       "categories": [
         "ai",
         "agent"
@@ -146,31 +35,135 @@
       "description_zh": "让你的人工智能代理像房间里最懒惰的高级开发人员一样思考。最好的代码是你从未写过的代码。"
     },
     {
-      "trend_rank": 11,
-      "full_name": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "stars": 6151,
-      "forks": 314,
-      "stars_gained": 293,
+      "trend_rank": 3,
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86593,
+      "forks": 6243,
+      "stars_gained": 835,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。"
+      "description_zh": "用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果"
     },
     {
-      "trend_rank": 12,
+      "trend_rank": 4,
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 9132,
-      "forks": 951,
-      "stars_gained": 1638,
+      "stars": 10531,
+      "forks": 1302,
+      "stars_gained": 1618,
       "categories": [],
       "description_zh": ""
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93783,
+      "forks": 14828,
+      "stars_gained": 606,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53096,
+      "forks": 6286,
+      "stars_gained": 78,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 39971,
+      "forks": 2625,
+      "stars_gained": 193,
+      "categories": [],
+      "description_zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271349,
+      "forks": 62218,
+      "stars_gained": 342,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "与您共同成长的代理商"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 48891,
+      "forks": 8087,
+      "stars_gained": 65,
+      "categories": [],
+      "description_zh": "Kronos：金融市场语言的基础模型"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10147,
+      "forks": 1791,
+      "stars_gained": 27,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars": 10554,
+      "forks": 1549,
+      "stars_gained": 61,
+      "categories": [],
+      "description_zh": "一种 OSINT 工具，用于在社交网络中按用户名和电子邮件搜索帐户。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 3808,
+      "forks": 413,
+      "stars_gained": 169,
+      "categories": [],
+      "description_zh": "单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。"
     }
   ]
 }

@@ -1,0 +1,101 @@
+{
+  "period": "daily",
+  "category": "agent",
+  "fetched_at": "2026-12-13T11:14:24+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 38357,
+      "forks": 2745,
+      "stars_gained": 1067,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 211148,
+      "forks": 12606,
+      "stars_gained": 1323,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让你的人工智能代理像房间里最懒惰的高级开发人员一样思考。最好的代码是你从未写过的代码。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86593,
+      "forks": 6243,
+      "stars_gained": 835,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于多阶段安全审核的编码代理技能，具有经过独立验证的机器可读结果",
+      "rank": 3
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93783,
+      "forks": 14828,
+      "stars_gained": 606,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271349,
+      "forks": 62218,
+      "stars_gained": 342,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "与您共同成长的代理商",
+      "rank": 5
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10147,
+      "forks": 1791,
+      "stars_gained": 27,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+      "rank": 6
+    }
+  ]
+}

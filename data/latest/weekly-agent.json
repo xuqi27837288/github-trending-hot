@@ -1,33 +1,33 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-12T13:20:48+00:00",
+  "fetched_at": "2026-12-13T11:14:27+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
-      "trend_rank": 3,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "trend_rank": 2,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": 11170,
-      "forks": 2031,
-      "stars_gained": 3748,
+      "stars": 11795,
+      "forks": 1011,
+      "stars_gained": 6557,
       "categories": [
         "agent"
       ],
-      "description_zh": "红队自主黑客代理",
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
       "rank": 1
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 3,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 23562,
-      "forks": 2307,
-      "stars_gained": 3346,
+      "stars": 24272,
+      "forks": 2533,
+      "stars_gained": 4248,
       "categories": [
         "ai",
         "agent"
@@ -36,61 +36,60 @@
       "rank": 2
     },
     {
-      "trend_rank": 8,
-      "full_name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 33831,
-      "forks": 2927,
-      "stars_gained": 2684,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
-      "rank": 3
-    },
-    {
-      "trend_rank": 10,
+      "trend_rank": 4,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 37433,
-      "forks": 2515,
-      "stars_gained": 1630,
+      "stars": 38357,
+      "forks": 2745,
+      "stars_gained": 2655,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
-      "rank": 4
+      "rank": 3
     },
     {
-      "trend_rank": 12,
-      "full_name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 139429,
-      "forks": 15176,
-      "stars_gained": 6685,
+      "trend_rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 11366,
+      "forks": 1967,
+      "stars_gained": 3784,
       "categories": [
         "agent"
       ],
-      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "description_zh": "红队自主黑客代理",
+      "rank": 4
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93783,
+      "forks": 14828,
+      "stars_gained": 1817,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
       "rank": 5
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 12,
       "full_name": "PurpleDoubleD/locally-uncensored",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 8075,
-      "forks": 1132,
-      "stars_gained": 3083,
+      "stars": 8310,
+      "forks": 1145,
+      "stars_gained": 3177,
       "categories": [
         "ai",
         "agent"
@@ -99,19 +98,82 @@
       "rank": 6
     },
     {
-      "trend_rank": 16,
-      "full_name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "trend_rank": 13,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 93235,
-      "forks": 14668,
-      "stars_gained": 1372,
+      "stars": 33960,
+      "forks": 2821,
+      "stars_gained": 2254,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Infisical 是一个用于保护秘密、证书、访问和人工智能代理的开源平台。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33273,
+      "forks": 3267,
+      "stars_gained": 1509,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 139888,
+      "forks": 15187,
+      "stars_gained": 5515,
       "categories": [
         "agent"
       ],
-      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
-      "rank": 7
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "rank": 9
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 72215,
+      "forks": 9037,
+      "stars_gained": 7402,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "后见之明：学习的客服代表记忆",
+      "rank": 10
+    },
+    {
+      "trend_rank": 19,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 109255,
+      "forks": 7537,
+      "stars_gained": 5224,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
+      "rank": 11
     }
   ]
 }
