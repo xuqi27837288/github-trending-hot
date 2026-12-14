@@ -1,0 +1,259 @@
+{
+  "period": "weekly",
+  "category": "all",
+  "fetched_at": "2026-12-14T11:58:49+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 19335,
+      "forks": 1632,
+      "stars_gained": 8800,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 39861,
+      "forks": 2825,
+      "stars_gained": 3596,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24638,
+      "forks": 2562,
+      "stars_gained": 4981,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 12164,
+      "forks": 1044,
+      "stars_gained": 5251,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 12930,
+      "forks": 2285,
+      "stars_gained": 3924,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 6969,
+      "forks": 1171,
+      "stars_gained": 3397,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 94622,
+      "forks": 15015,
+      "stars_gained": 2340,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 181748,
+      "forks": 11716,
+      "stars_gained": 19830,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 63088,
+      "forks": 7082,
+      "stars_gained": 9653,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 8883,
+      "forks": 1205,
+      "stars_gained": 3362,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 23564,
+      "forks": 1643,
+      "stars_gained": 4643,
+      "categories": [],
+      "description_zh": "生成式 UI 的开放标准"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 83952,
+      "forks": 7939,
+      "stars_gained": 2418,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 23529,
+      "forks": 3390,
+      "stars_gained": 2385,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 72876,
+      "forks": 9143,
+      "stars_gained": 7709,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "后见之明：学习的客服代表记忆"
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1615,
+      "forks": 568,
+      "stars_gained": 404,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。"
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 109990,
+      "forks": 7599,
+      "stars_gained": 5253,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。"
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 11073,
+      "forks": 2210,
+      "stars_gained": 2271,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。寻找公司和决策者，验证电子邮件，撰写个人冷电子邮件，发送并处理回复。"
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 18129,
+      "forks": 1262,
+      "stars_gained": 1582,
+      "categories": [],
+      "description_zh": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。"
+    }
+  ]
+}
