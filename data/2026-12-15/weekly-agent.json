@@ -1,0 +1,179 @@
+{
+  "period": "weekly",
+  "category": "agent",
+  "fetched_at": "2026-12-15T17:57:15+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 41004,
+      "forks": 2735,
+      "stars_gained": 4998,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 15425,
+      "forks": 2789,
+      "stars_gained": 4770,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 25010,
+      "forks": 2345,
+      "stars_gained": 5089,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "",
+      "rank": 3
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 94947,
+      "forks": 14771,
+      "stars_gained": 3140,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 9287,
+      "forks": 1199,
+      "stars_gained": 3737,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 12651,
+      "forks": 1069,
+      "stars_gained": 4326,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个",
+      "rank": 6
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 73631,
+      "forks": 9132,
+      "stars_gained": 8313,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "后见之明：学习的客服代表记忆",
+      "rank": 7
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1663,
+      "forks": 473,
+      "stars_gained": 412,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272836,
+      "forks": 62558,
+      "stars_gained": 3465,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "与您共同成长的代理商",
+      "rank": 9
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 213764,
+      "forks": 12680,
+      "stars_gained": 6790,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让你的人工智能代理像房间里最懒惰的高级开发人员一样思考。最好的代码是你从未写过的代码。",
+      "rank": 10
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 110801,
+      "forks": 7606,
+      "stars_gained": 5274,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。",
+      "rank": 11
+    }
+  ]
+}

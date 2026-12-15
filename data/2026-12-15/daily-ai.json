@@ -1,0 +1,54 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-15T17:57:12+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 2,
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 106303,
+      "forks": 10071,
+      "stars_gained": 3188,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 41004,
+      "forks": 2735,
+      "stars_gained": 970,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9036,
+      "forks": 1199,
+      "stars_gained": 232,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件",
+      "rank": 3
+    }
+  ]
+}

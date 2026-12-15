@@ -1,18 +1,18 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-14T11:58:46+00:00",
+  "fetched_at": "2026-12-15T17:57:12+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 1,
+      "trend_rank": 2,
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 102622,
-      "forks": 9736,
-      "stars_gained": 2731,
+      "stars": 106303,
+      "forks": 10071,
+      "stars_gained": 3188,
       "categories": [
         "ai"
       ],
@@ -20,14 +20,14 @@
       "rank": 1
     },
     {
-      "trend_rank": 2,
+      "trend_rank": 7,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 39861,
-      "forks": 2825,
-      "stars_gained": 1524,
+      "stars": 41004,
+      "forks": 2735,
+      "stars_gained": 970,
       "categories": [
         "ai",
         "agent"
@@ -36,64 +36,19 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
-      "full_name": "openai/skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "stars": 29634,
-      "forks": 2140,
-      "stars_gained": 99,
+      "trend_rank": 11,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9036,
+      "forks": 1199,
+      "stars_gained": 232,
       "categories": [
         "ai"
       ],
-      "description_zh": "法典技能目录",
+      "description_zh": "OpenAI 插件",
       "rank": 3
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "language": "Python",
-      "stars": 79614,
-      "forks": 12363,
-      "stars_gained": 500,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用",
-      "rank": 4
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars": 53771,
-      "forks": 6539,
-      "stars_gained": 672,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
-      "rank": 5
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "openai/openai-cookbook",
-      "url": "https://github.com/openai/openai-cookbook",
-      "description": "Examples and guides for using the OpenAI API",
-      "language": "Jupyter Notebook",
-      "stars": 77932,
-      "forks": 13157,
-      "stars_gained": 70,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "使用 OpenAI API 的示例和指南",
-      "rank": 6
     }
   ]
 }

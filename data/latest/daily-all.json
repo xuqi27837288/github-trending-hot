@@ -1,49 +1,50 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-14T11:58:46+00:00",
+  "fetched_at": "2026-12-15T17:57:12+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 15425,
+      "forks": 2789,
+      "stars_gained": 1689,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 2,
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 102622,
-      "forks": 9736,
-      "stars_gained": 2731,
+      "stars": 106303,
+      "forks": 10071,
+      "stars_gained": 3188,
       "categories": [
         "ai"
       ],
       "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。"
     },
     {
-      "trend_rank": 2,
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 39861,
-      "forks": 2825,
-      "stars_gained": 1524,
+      "trend_rank": 3,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272836,
+      "forks": 62558,
+      "stars_gained": 671,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。"
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "stars": 4599,
-      "forks": 611,
-      "stars_gained": 773,
-      "categories": [],
-      "description_zh": "单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。"
+      "description_zh": "与您共同成长的代理商"
     },
     {
       "trend_rank": 4,
@@ -51,129 +52,104 @@
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 12270,
-      "forks": 2422,
-      "stars_gained": 87,
+      "stars": 13743,
+      "forks": 2568,
+      "stars_gained": 1215,
       "categories": [],
       "description_zh": "Minecraft 26.3 用 Rust 重写。"
     },
     {
       "trend_rank": 5,
-      "full_name": "openai/skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "stars": 29634,
-      "forks": 2140,
-      "stars_gained": 99,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "法典技能目录"
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "language": "Python",
-      "stars": 79614,
-      "forks": 12363,
-      "stars_gained": 500,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用"
-    },
-    {
-      "trend_rank": 7,
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 13959,
-      "forks": 1809,
-      "stars_gained": 3388,
+      "stars": 17160,
+      "forks": 2028,
+      "stars_gained": 2655,
       "categories": [],
       "description_zh": ""
     },
     {
-      "trend_rank": 8,
-      "full_name": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "stars": 40531,
-      "forks": 2843,
-      "stars_gained": 553,
-      "categories": [],
-      "description_zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。"
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars": 53771,
-      "forks": 6539,
-      "stars_gained": 672,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。"
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 271993,
-      "forks": 62532,
-      "stars_gained": 676,
+      "trend_rank": 6,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338346,
+      "forks": 30219,
+      "stars_gained": 589,
       "categories": [
         "agent"
       ],
-      "description_zh": "与您共同成长的代理商"
+      "description_zh": "有效的代理技能框架和软件开发方法。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 41004,
+      "forks": 2735,
+      "stars_gained": 970,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49386,
+      "forks": 8288,
+      "stars_gained": 109,
+      "categories": [],
+      "description_zh": "Kronos：金融市场语言的基础模型"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 348031,
+      "forks": 29582,
+      "stars_gained": 904,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 1666,
+      "forks": 218,
+      "stars_gained": 616,
+      "categories": [],
+      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。"
     },
     {
       "trend_rank": 11,
-      "full_name": "qbittorrent/qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "language": "C++",
-      "stars": 42478,
-      "forks": 5094,
-      "stars_gained": 40,
-      "categories": [],
-      "description_zh": "qBittorrent BitTorrent 客户端"
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "openai/openai-cookbook",
-      "url": "https://github.com/openai/openai-cookbook",
-      "description": "Examples and guides for using the OpenAI API",
-      "language": "Jupyter Notebook",
-      "stars": 77932,
-      "forks": 13157,
-      "stars_gained": 70,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9036,
+      "forks": 1199,
+      "stars_gained": 232,
       "categories": [
         "ai"
       ],
-      "description_zh": "使用 OpenAI API 的示例和指南"
-    },
-    {
-      "trend_rank": 13,
-      "full_name": "Genymobile/scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
-      "description": "Display and control your Android device",
-      "language": "C",
-      "stars": 157471,
-      "forks": 14431,
-      "stars_gained": 165,
-      "categories": [],
-      "description_zh": "显示和控制您的 Android 设备"
+      "description_zh": "OpenAI 插件"
     }
   ]
 }

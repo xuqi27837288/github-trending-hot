@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "all",
-  "fetched_at": "2026-12-14T11:58:53+00:00",
+  "fetched_at": "2026-12-15T17:57:18+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 40962,
-      "forks": 14951,
-      "stars_gained": 37476,
+      "stars": 42584,
+      "forks": 15320,
+      "stars_gained": 38397,
       "categories": [
         "ai",
         "agent"
@@ -25,9 +25,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 38271,
-      "forks": 3574,
-      "stars_gained": 32751,
+      "stars": 38611,
+      "forks": 3604,
+      "stars_gained": 32907,
       "categories": [
         "ai"
       ],
@@ -39,9 +39,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47078,
-      "forks": 9800,
-      "stars_gained": 6723,
+      "stars": 47256,
+      "forks": 9896,
+      "stars_gained": 6743,
       "categories": [],
       "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
     },
@@ -51,9 +51,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18047,
-      "forks": 1826,
-      "stars_gained": 9345,
+      "stars": 18181,
+      "forks": 1817,
+      "stars_gained": 9400,
       "categories": [
         "ai",
         "agent"
@@ -66,9 +66,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84308,
-      "forks": 7627,
-      "stars_gained": 16915,
+      "stars": 84703,
+      "forks": 7682,
+      "stars_gained": 17116,
       "categories": [
         "ai",
         "agent"
@@ -81,9 +81,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73406,
-      "forks": 6766,
-      "stars_gained": 14691,
+      "stars": 73820,
+      "forks": 6799,
+      "stars_gained": 15006,
       "categories": [
         "agent"
       ],
@@ -91,32 +91,32 @@
     },
     {
       "trend_rank": 7,
-      "full_name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 99990,
-      "forks": 16862,
-      "stars_gained": 40460,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "full_name": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
-      "stars": 16608,
-      "forks": 1275,
-      "stars_gained": 11037,
+      "stars": 6305,
+      "forks": 576,
+      "stars_gained": 4891,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。"
+      "description_zh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 101582,
+      "forks": 17089,
+      "stars_gained": 40791,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式"
     },
     {
       "trend_rank": 9,
@@ -124,77 +124,106 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 24395,
-      "forks": 2842,
-      "stars_gained": 7838,
+      "stars": 25234,
+      "forks": 2925,
+      "stars_gained": 8361,
       "categories": [],
       "description_zh": "光标插件规范和官方插件"
     },
     {
       "trend_rank": 10,
-      "full_name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 207919,
-      "forks": 24353,
-      "stars_gained": 14288,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "代理技能的公共存储库"
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 337592,
-      "forks": 30146,
-      "stars_gained": 24211,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "有效的代理技能框架和软件开发方法。"
-    },
-    {
-      "trend_rank": 12,
       "full_name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76903,
-      "forks": 10033,
-      "stars_gained": 11869,
+      "stars": 77076,
+      "forks": 10049,
+      "stars_gained": 11989,
       "categories": [
         "ai"
       ],
       "description_zh": ""
     },
     {
-      "trend_rank": 13,
-      "full_name": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 58739,
-      "forks": 4088,
-      "stars_gained": 6484,
+      "trend_rank": 11,
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 208352,
+      "forks": 24407,
+      "stars_gained": 14166,
       "categories": [
         "agent"
       ],
-      "description_zh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。"
+      "description_zh": "代理技能的公共存储库"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 16947,
+      "forks": 1290,
+      "stars_gained": 11181,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338347,
+      "forks": 30219,
+      "stars_gained": 24353,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。"
     },
     {
       "trend_rank": 14,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 185540,
+      "forks": 11932,
+      "stars_gained": 58260,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 140851,
+      "forks": 15263,
+      "stars_gained": 13525,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。"
+    },
+    {
+      "trend_rank": 16,
       "full_name": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 7647,
-      "forks": 657,
-      "stars_gained": 4691,
+      "stars": 8051,
+      "forks": 676,
+      "stars_gained": 4896,
       "categories": [
         "ai",
         "agent"
@@ -202,28 +231,14 @@
       "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。"
     },
     {
-      "trend_rank": 15,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 181748,
-      "forks": 11716,
-      "stars_gained": 56134,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
-    },
-    {
-      "trend_rank": 16,
+      "trend_rank": 17,
       "full_name": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71671,
-      "forks": 3466,
-      "stars_gained": 4770,
+      "stars": 71830,
+      "forks": 3470,
+      "stars_gained": 4881,
       "categories": [],
       "description_zh": "真正独立的网络浏览器"
     }
