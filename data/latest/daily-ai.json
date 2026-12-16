@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-15T17:57:12+00:00",
+  "fetched_at": "2026-12-16T10:49:09+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 106303,
-      "forks": 10071,
-      "stars_gained": 3188,
+      "stars": 107718,
+      "forks": 10150,
+      "stars_gained": 3193,
       "categories": [
         "ai"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41004,
-      "forks": 2735,
-      "stars_gained": 970,
+      "stars": 41536,
+      "forks": 2762,
+      "stars_gained": 968,
       "categories": [
         "ai",
         "agent"
@@ -41,9 +41,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 9036,
-      "forks": 1199,
-      "stars_gained": 232,
+      "stars": 9453,
+      "forks": 1218,
+      "stars_gained": 106,
       "categories": [
         "ai"
       ],

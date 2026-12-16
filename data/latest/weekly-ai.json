@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-12-15T17:57:15+00:00",
+  "fetched_at": "2026-12-16T10:49:13+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41004,
-      "forks": 2735,
-      "stars_gained": 4998,
+      "stars": 41536,
+      "forks": 2762,
+      "stars_gained": 5826,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 20310,
-      "forks": 1676,
-      "stars_gained": 8440,
+      "stars": 20841,
+      "forks": 1725,
+      "stars_gained": 7804,
       "categories": [
         "ai"
       ],
@@ -39,11 +39,11 @@
       "trend_rank": 4,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25010,
-      "forks": 2345,
-      "stars_gained": 5089,
+      "stars": 25194,
+      "forks": 2363,
+      "stars_gained": 5036,
       "categories": [
         "ai",
         "agent"
@@ -57,9 +57,9 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9287,
-      "forks": 1199,
-      "stars_gained": 3737,
+      "stars": 9501,
+      "forks": 1218,
+      "stars_gained": 3996,
       "categories": [
         "ai",
         "agent"
@@ -73,9 +73,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 185540,
-      "forks": 11932,
-      "stars_gained": 20076,
+      "stars": 187639,
+      "forks": 12090,
+      "stars_gained": 19879,
       "categories": [
         "ai"
       ],
@@ -88,9 +88,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7340,
-      "forks": 1211,
-      "stars_gained": 3262,
+      "stars": 7539,
+      "forks": 1242,
+      "stars_gained": 2937,
       "categories": [
         "ai"
       ],
@@ -103,9 +103,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 84169,
-      "forks": 7938,
-      "stars_gained": 2133,
+      "stars": 84304,
+      "forks": 7952,
+      "stars_gained": 1846,
       "categories": [
         "ai"
       ],
@@ -118,9 +118,9 @@
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1663,
-      "forks": 473,
-      "stars_gained": 412,
+      "stars": 1693,
+      "forks": 474,
+      "stars_gained": 446,
       "categories": [
         "ai",
         "agent"
@@ -134,9 +134,9 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 213764,
-      "forks": 12680,
-      "stars_gained": 6790,
+      "stars": 214314,
+      "forks": 12729,
+      "stars_gained": 6805,
       "categories": [
         "ai",
         "agent"
@@ -150,9 +150,9 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 64096,
-      "forks": 7166,
-      "stars_gained": 7858,
+      "stars": 64573,
+      "forks": 7208,
+      "stars_gained": 6857,
       "categories": [
         "ai"
       ],
@@ -165,9 +165,9 @@
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 110801,
-      "forks": 7606,
-      "stars_gained": 5274,
+      "stars": 111237,
+      "forks": 7637,
+      "stars_gained": 4680,
       "categories": [
         "ai",
         "agent"

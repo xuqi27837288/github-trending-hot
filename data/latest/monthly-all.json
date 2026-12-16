@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "all",
-  "fetched_at": "2026-12-15T17:57:18+00:00",
+  "fetched_at": "2026-12-16T10:49:17+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 42584,
-      "forks": 15320,
-      "stars_gained": 38397,
+      "stars": 43416,
+      "forks": 15621,
+      "stars_gained": 39085,
       "categories": [
         "ai",
         "agent"
@@ -23,15 +23,15 @@
       "trend_rank": 2,
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 38611,
-      "forks": 3604,
-      "stars_gained": 32907,
+      "stars": 38835,
+      "forks": 3621,
+      "stars_gained": 33071,
       "categories": [
         "ai"
       ],
-      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
+      "description_zh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 87 项技能、17 条斜线命令、涵盖 24 个核心漏洞类别的 681 种披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
     },
     {
       "trend_rank": 3,
@@ -39,9 +39,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47256,
-      "forks": 9896,
-      "stars_gained": 6743,
+      "stars": 47341,
+      "forks": 9951,
+      "stars_gained": 6804,
       "categories": [],
       "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
     },
@@ -51,9 +51,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18181,
-      "forks": 1817,
-      "stars_gained": 9400,
+      "stars": 18241,
+      "forks": 1822,
+      "stars_gained": 9279,
       "categories": [
         "ai",
         "agent"
@@ -66,9 +66,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84703,
-      "forks": 7682,
-      "stars_gained": 17116,
+      "stars": 84919,
+      "forks": 7706,
+      "stars_gained": 17325,
       "categories": [
         "ai",
         "agent"
@@ -81,9 +81,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73820,
-      "forks": 6799,
-      "stars_gained": 15006,
+      "stars": 74023,
+      "forks": 6818,
+      "stars_gained": 15288,
       "categories": [
         "agent"
       ],
@@ -95,9 +95,9 @@
       "url": "https://github.com/EL4CTEO/blender-skills",
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
-      "stars": 6305,
-      "forks": 576,
-      "stars_gained": 4891,
+      "stars": 6448,
+      "forks": 580,
+      "stars_gained": 5051,
       "categories": [
         "ai",
         "agent"
@@ -110,9 +110,9 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 101582,
-      "forks": 17089,
-      "stars_gained": 40791,
+      "stars": 102349,
+      "forks": 17205,
+      "stars_gained": 41116,
       "categories": [
         "ai"
       ],
@@ -124,9 +124,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 25234,
-      "forks": 2925,
-      "stars_gained": 8361,
+      "stars": 25479,
+      "forks": 2952,
+      "stars_gained": 8931,
       "categories": [],
       "description_zh": "光标插件规范和官方插件"
     },
@@ -136,9 +136,9 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 77076,
-      "forks": 10049,
-      "stars_gained": 11989,
+      "stars": 77168,
+      "forks": 10062,
+      "stars_gained": 12099,
       "categories": [
         "ai"
       ],
@@ -150,9 +150,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 208352,
-      "forks": 24407,
-      "stars_gained": 14166,
+      "stars": 208572,
+      "forks": 24424,
+      "stars_gained": 13920,
       "categories": [
         "agent"
       ],
@@ -164,9 +164,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 16947,
-      "forks": 1290,
-      "stars_gained": 11181,
+      "stars": 17108,
+      "forks": 1301,
+      "stars_gained": 11193,
       "categories": [
         "ai",
         "agent"
@@ -179,9 +179,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 338347,
-      "forks": 30219,
-      "stars_gained": 24353,
+      "stars": 338893,
+      "forks": 30236,
+      "stars_gained": 24466,
       "categories": [
         "agent"
       ],
@@ -193,9 +193,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 185540,
-      "forks": 11932,
-      "stars_gained": 58260,
+      "stars": 187639,
+      "forks": 12090,
+      "stars_gained": 60391,
       "categories": [
         "ai"
       ],
@@ -207,9 +207,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 140851,
-      "forks": 15263,
-      "stars_gained": 13525,
+      "stars": 141233,
+      "forks": 15287,
+      "stars_gained": 13667,
       "categories": [
         "agent"
       ],
@@ -221,9 +221,9 @@
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 8051,
-      "forks": 676,
-      "stars_gained": 4896,
+      "stars": 8248,
+      "forks": 689,
+      "stars_gained": 4544,
       "categories": [
         "ai",
         "agent"
@@ -236,9 +236,9 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71830,
-      "forks": 3470,
-      "stars_gained": 4881,
+      "stars": 71935,
+      "forks": 3473,
+      "stars_gained": 4997,
       "categories": [],
       "description_zh": "真正独立的网络浏览器"
     }

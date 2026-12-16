@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-15T17:57:12+00:00",
+  "fetched_at": "2026-12-16T10:49:09+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 15425,
-      "forks": 2789,
-      "stars_gained": 1689,
+      "stars": 17091,
+      "forks": 3030,
+      "stars_gained": 1685,
       "categories": [
         "agent"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 272836,
-      "forks": 62558,
-      "stars_gained": 671,
+      "stars": 273343,
+      "forks": 62645,
+      "stars_gained": 672,
       "categories": [
         "agent"
       ],
@@ -40,9 +40,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 338346,
-      "forks": 30219,
-      "stars_gained": 589,
+      "stars": 338893,
+      "forks": 30236,
+      "stars_gained": 588,
       "categories": [
         "agent"
       ],
@@ -55,9 +55,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41004,
-      "forks": 2735,
-      "stars_gained": 970,
+      "stars": 41536,
+      "forks": 2762,
+      "stars_gained": 968,
       "categories": [
         "ai",
         "agent"
@@ -71,9 +71,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 348031,
-      "forks": 29582,
-      "stars_gained": 904,
+      "stars": 348910,
+      "forks": 29638,
+      "stars_gained": 953,
       "categories": [
         "agent"
       ],
