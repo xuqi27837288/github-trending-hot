@@ -1,155 +1,170 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-16T10:49:09+00:00",
+  "fetched_at": "2026-12-17T04:18:09+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 17091,
-      "forks": 3030,
-      "stars_gained": 1685,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10309,
+      "forks": 1264,
+      "stars_gained": 620,
       "categories": [
-        "agent"
+        "ai"
       ],
-      "description_zh": "红队自主黑客代理"
+      "description_zh": "OpenAI 插件"
     },
     {
       "trend_rank": 2,
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2685,
+      "forks": 291,
+      "stars_gained": 825,
+      "categories": [],
+      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。"
+    },
+    {
+      "trend_rank": 3,
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 107718,
-      "forks": 10150,
-      "stars_gained": 3193,
+      "stars": 108834,
+      "forks": 10147,
+      "stars_gained": 2118,
       "categories": [
         "ai"
       ],
       "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。"
     },
     {
-      "trend_rank": 3,
-      "full_name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 273343,
-      "forks": 62645,
-      "stars_gained": 672,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "与您共同成长的代理商"
-    },
-    {
       "trend_rank": 4,
-      "full_name": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars": 14428,
-      "forks": 2581,
-      "stars_gained": 1216,
-      "categories": [],
-      "description_zh": "Minecraft 26.3 用 Rust 重写。"
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": 18205,
-      "forks": 2140,
-      "stars_gained": 2654,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 338893,
-      "forks": 30236,
-      "stars_gained": 588,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "有效的代理技能框架和软件开发方法。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 41536,
-      "forks": 2762,
-      "stars_gained": 968,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 71524,
+      "forks": 7037,
+      "stars_gained": 753,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。"
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
     },
     {
-      "trend_rank": 8,
-      "full_name": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars": 49623,
-      "forks": 8303,
-      "stars_gained": 76,
-      "categories": [],
-      "description_zh": "Kronos：金融市场语言的基础模型"
-    },
-    {
-      "trend_rank": 9,
+      "trend_rank": 5,
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 348910,
-      "forks": 29638,
-      "stars_gained": 953,
+      "stars": 349834,
+      "forks": 29670,
+      "stars_gained": 1313,
       "categories": [
         "agent"
       ],
       "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
     },
     {
-      "trend_rank": 10,
-      "full_name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars": 2199,
-      "forks": 255,
-      "stars_gained": 621,
-      "categories": [],
-      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。"
+      "trend_rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18159,
+      "forks": 3115,
+      "stars_gained": 2614,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
     },
     {
-      "trend_rank": 11,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 9453,
-      "forks": 1218,
-      "stars_gained": 106,
+      "trend_rank": 7,
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1940,
+      "forks": 141,
+      "stars_gained": 523,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的调试器、CPU 和内存分析器、适用于 Avalonia 和 WPF 的 XAML 工具以及用于编码代理的 MCP 服务器。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14912,
+      "forks": 2516,
+      "stars_gained": 1040,
+      "categories": [],
+      "description_zh": "Minecraft 26.3 用 Rust 重写。"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "stars": 10986,
+      "forks": 2360,
+      "stars_gained": 173,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3395,
+      "forks": 3053,
+      "stars_gained": 6,
       "categories": [
         "ai"
       ],
-      "description_zh": "OpenAI 插件"
+      "description_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40551,
+      "forks": 1068,
+      "stars_gained": 48,
+      "categories": [],
+      "description_zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40742,
+      "forks": 2238,
+      "stars_gained": 33,
+      "categories": [],
+      "description_zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架"
     }
   ]
 }

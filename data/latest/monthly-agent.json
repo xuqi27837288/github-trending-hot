@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-16T10:49:17+00:00",
+  "fetched_at": "2026-12-17T04:18:16+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 43416,
-      "forks": 15621,
-      "stars_gained": 39085,
+      "stars": 44223,
+      "forks": 15863,
+      "stars_gained": 39545,
       "categories": [
         "ai",
         "agent"
@@ -21,46 +21,46 @@
       "rank": 1
     },
     {
-      "trend_rank": 4,
-      "full_name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 18241,
-      "forks": 1822,
-      "stars_gained": 9279,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 5,
+      "trend_rank": 3,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84919,
-      "forks": 7706,
-      "stars_gained": 17325,
+      "stars": 85144,
+      "forks": 7700,
+      "stars_gained": 17534,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 18283,
+      "forks": 1802,
+      "stars_gained": 8828,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
       "rank": 3
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 5,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74023,
-      "forks": 6818,
-      "stars_gained": 15288,
+      "stars": 74197,
+      "forks": 6812,
+      "stars_gained": 15566,
       "categories": [
         "agent"
       ],
@@ -68,30 +68,30 @@
       "rank": 4
     },
     {
-      "trend_rank": 7,
-      "full_name": "EL4CTEO/blender-skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "language": "Python",
-      "stars": 6448,
-      "forks": 580,
-      "stars_gained": 5051,
+      "trend_rank": 9,
+      "full_name": "Tencent/LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "language": "Go",
+      "stars": 6794,
+      "forks": 968,
+      "stars_gained": 5349,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
+      "description_zh": "用于编码代理交付的自托管工作流程。使用脚本和人工审批门来编排 CodeBuddy、Codex 和 Claude Code。包括编码助理的本地工作流程。",
       "rank": 5
     },
     {
-      "trend_rank": 11,
+      "trend_rank": 12,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 208572,
-      "forks": 24424,
-      "stars_gained": 13920,
+      "stars": 208795,
+      "forks": 24448,
+      "stars_gained": 13539,
       "categories": [
         "agent"
       ],
@@ -99,45 +99,45 @@
       "rank": 6
     },
     {
-      "trend_rank": 12,
-      "full_name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 17108,
-      "forks": 1301,
-      "stars_gained": 11193,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 7
-    },
-    {
       "trend_rank": 13,
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 338893,
-      "forks": 30236,
-      "stars_gained": 24466,
+      "stars": 339268,
+      "forks": 30220,
+      "stars_gained": 24808,
       "categories": [
         "agent"
       ],
       "description_zh": "有效的代理技能框架和软件开发方法。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 17284,
+      "forks": 1315,
+      "stars_gained": 11066,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
       "rank": 8
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 16,
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 141233,
-      "forks": 15287,
-      "stars_gained": 13667,
+      "stars": 141629,
+      "forks": 15315,
+      "stars_gained": 14076,
       "categories": [
         "agent"
       ],
@@ -145,19 +145,19 @@
       "rank": 9
     },
     {
-      "trend_rank": 16,
-      "full_name": "arjun988/blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "language": "TypeScript",
-      "stars": 8248,
-      "forks": 689,
-      "stars_gained": 4544,
+      "trend_rank": 17,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "language": "HTML",
+      "stars": 10692,
+      "forks": 1195,
+      "stars_gained": 2955,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。",
+      "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能",
       "rank": 10
     }
   ]

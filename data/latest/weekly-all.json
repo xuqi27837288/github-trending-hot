@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-16T10:49:13+00:00",
+  "fetched_at": "2026-12-17T04:18:12+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41536,
-      "forks": 2762,
-      "stars_gained": 5826,
+      "stars": 41834,
+      "forks": 2758,
+      "stars_gained": 6499,
       "categories": [
         "ai",
         "agent"
@@ -25,9 +25,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17091,
-      "forks": 3030,
-      "stars_gained": 5745,
+      "stars": 18159,
+      "forks": 3115,
+      "stars_gained": 7756,
       "categories": [
         "agent"
       ],
@@ -35,17 +35,15 @@
     },
     {
       "trend_rank": 3,
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 20841,
-      "forks": 1725,
-      "stars_gained": 7804,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 18722,
+      "forks": 1905,
+      "stars_gained": 12710,
+      "categories": [],
+      "description_zh": ""
     },
     {
       "trend_rank": 4,
@@ -53,9 +51,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25194,
-      "forks": 2363,
-      "stars_gained": 5036,
+      "stars": 25361,
+      "forks": 2350,
+      "stars_gained": 5035,
       "categories": [
         "ai",
         "agent"
@@ -64,27 +62,55 @@
     },
     {
       "trend_rank": 5,
+      "full_name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 3701,
+      "forks": 439,
+      "stars_gained": 1071,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "MiniMax 代码：在成本和注意力约束下提供情报"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 21312,
+      "forks": 1745,
+      "stars_gained": 6972,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+    },
+    {
+      "trend_rank": 7,
       "full_name": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95118,
-      "forks": 14784,
-      "stars_gained": 3337,
+      "stars": 95256,
+      "forks": 14602,
+      "stars_gained": 3507,
       "categories": [
         "agent"
       ],
       "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 8,
       "full_name": "PurpleDoubleD/locally-uncensored",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9501,
-      "forks": 1218,
-      "stars_gained": 3996,
+      "stars": 9661,
+      "forks": 1238,
+      "stars_gained": 3813,
       "categories": [
         "ai",
         "agent"
@@ -92,42 +118,14 @@
       "description_zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。"
     },
     {
-      "trend_rank": 7,
-      "full_name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 12869,
-      "forks": 1084,
-      "stars_gained": 3050,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 187639,
-      "forks": 12090,
-      "stars_gained": 19879,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
-    },
-    {
       "trend_rank": 9,
       "full_name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7539,
-      "forks": 1242,
-      "stars_gained": 2937,
+      "stars": 7763,
+      "forks": 1244,
+      "stars_gained": 2714,
       "categories": [
         "ai"
       ],
@@ -135,41 +133,28 @@
     },
     {
       "trend_rank": 10,
-      "full_name": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
+      "full_name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 73869,
-      "forks": 9152,
-      "stars_gained": 8856,
+      "stars": 24005,
+      "forks": 2493,
+      "stars_gained": 1082,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "后见之明：学习的客服代表记忆"
+      "description_zh": ""
     },
     {
       "trend_rank": 11,
-      "full_name": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars": 84304,
-      "forks": 7952,
-      "stars_gained": 1846,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于快速运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
-    },
-    {
-      "trend_rank": 12,
       "full_name": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1693,
-      "forks": 474,
-      "stars_gained": 446,
+      "stars": 1726,
+      "forks": 471,
+      "stars_gained": 483,
       "categories": [
         "ai",
         "agent"
@@ -177,40 +162,70 @@
       "description_zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。"
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 12,
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273343,
-      "forks": 62645,
-      "stars_gained": 3788,
+      "stars": 273604,
+      "forks": 62445,
+      "stars_gained": 4237,
       "categories": [
         "agent"
       ],
       "description_zh": "与您共同成长的代理商"
     },
     {
+      "trend_rank": 13,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 189494,
+      "forks": 12227,
+      "stars_gained": 19863,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
       "trend_rank": 14,
-      "full_name": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "language": "Rust",
-      "stars": 4918,
-      "forks": 335,
-      "stars_gained": 1251,
-      "categories": [],
-      "description_zh": "为了速度而从头开始构建。 Flectar Mail 提供本机性能、即时启动以及闲置时约 20 MB 的专用内存。"
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 74102,
+      "forks": 9166,
+      "stars_gained": 7890,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "后见之明：学习的客服代表记忆"
     },
     {
       "trend_rank": 15,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 13061,
+      "forks": 1060,
+      "stars_gained": 2534,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个"
+    },
+    {
+      "trend_rank": 16,
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 214314,
-      "forks": 12729,
-      "stars_gained": 6805,
+      "stars": 214847,
+      "forks": 12581,
+      "stars_gained": 7014,
       "categories": [
         "ai",
         "agent"
@@ -218,33 +233,30 @@
       "description_zh": "让你的人工智能代理像房间里最懒惰的高级开发人员一样思考。最好的代码是你从未写过的代码。"
     },
     {
-      "trend_rank": 16,
-      "full_name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": 64573,
-      "forks": 7208,
-      "stars_gained": 6857,
+      "trend_rank": 17,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10309,
+      "forks": 1264,
+      "stars_gained": 907,
       "categories": [
         "ai"
       ],
-      "description_zh": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
+      "description_zh": "OpenAI 插件"
     },
     {
-      "trend_rank": 17,
-      "full_name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "stars": 111237,
-      "forks": 7637,
-      "stars_gained": 4680,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。"
+      "trend_rank": 18,
+      "full_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 4926,
+      "forks": 8058,
+      "stars_gained": 906,
+      "categories": [],
+      "description_zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。"
     }
   ]
 }
