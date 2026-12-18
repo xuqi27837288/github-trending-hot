@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "ai",
-  "fetched_at": "2026-12-17T04:18:16+00:00",
+  "fetched_at": "2026-12-18T03:38:47+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 44223,
-      "forks": 15863,
-      "stars_gained": 39545,
+      "stars": 45252,
+      "forks": 16270,
+      "stars_gained": 39703,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39029,
-      "forks": 3618,
-      "stars_gained": 32234,
+      "stars": 39255,
+      "forks": 3628,
+      "stars_gained": 31430,
       "categories": [
         "ai"
       ],
@@ -41,9 +41,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85144,
-      "forks": 7700,
-      "stars_gained": 17534,
+      "stars": 85419,
+      "forks": 7728,
+      "stars_gained": 17109,
       "categories": [
         "ai",
         "agent"
@@ -52,14 +52,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 5,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18283,
-      "forks": 1802,
-      "stars_gained": 8828,
+      "stars": 18357,
+      "forks": 1803,
+      "stars_gained": 8556,
       "categories": [
         "ai",
         "agent"
@@ -68,14 +68,14 @@
       "rank": 4
     },
     {
-      "trend_rank": 7,
+      "trend_rank": 6,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 103124,
-      "forks": 17311,
-      "stars_gained": 41063,
+      "stars": 104118,
+      "forks": 17455,
+      "stars_gained": 40810,
       "categories": [
         "ai"
       ],
@@ -84,44 +84,43 @@
     },
     {
       "trend_rank": 9,
-      "full_name": "Tencent/LoopForge",
-      "url": "https://github.com/Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "language": "Go",
-      "stars": 6794,
-      "forks": 968,
-      "stars_gained": 5349,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "用于编码代理交付的自托管工作流程。使用脚本和人工审批门来编排 CodeBuddy、Codex 和 Claude Code。包括编码助理的本地工作流程。",
-      "rank": 6
-    },
-    {
-      "trend_rank": 10,
       "full_name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 189494,
-      "forks": 12227,
-      "stars_gained": 62548,
+      "stars": 192361,
+      "forks": 12428,
+      "stars_gained": 64558,
       "categories": [
         "ai"
       ],
       "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11396,
+      "forks": 1347,
+      "stars_gained": 2840,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件",
       "rank": 7
     },
     {
-      "trend_rank": 11,
+      "trend_rank": 12,
       "full_name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 77240,
-      "forks": 10051,
-      "stars_gained": 12011,
+      "stars": 77353,
+      "forks": 10064,
+      "stars_gained": 11949,
       "categories": [
         "ai"
       ],
@@ -129,35 +128,35 @@
       "rank": 8
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 15,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 42182,
+      "forks": 2782,
+      "stars_gained": 8015,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "rank": 9
+    },
+    {
+      "trend_rank": 17,
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 17284,
-      "forks": 1315,
-      "stars_gained": 11066,
+      "stars": 17510,
+      "forks": 1333,
+      "stars_gained": 9967,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 9
-    },
-    {
-      "trend_rank": 17,
-      "full_name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "language": "HTML",
-      "stars": 10692,
-      "forks": 1195,
-      "stars_gained": 2955,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能",
       "rank": 10
     }
   ]

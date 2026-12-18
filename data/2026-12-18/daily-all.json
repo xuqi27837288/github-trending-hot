@@ -1,0 +1,157 @@
+{
+  "period": "daily",
+  "category": "all",
+  "fetched_at": "2026-12-18T03:38:42+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11397,
+      "forks": 1347,
+      "stars_gained": 1248,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 351030,
+      "forks": 29761,
+      "stars_gained": 1347,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72674,
+      "forks": 7106,
+      "stars_gained": 1265,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6081,
+      "forks": 648,
+      "stars_gained": 265,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3095,
+      "forks": 330,
+      "stars_gained": 670,
+      "categories": [],
+      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 41007,
+      "forks": 2251,
+      "stars_gained": 385,
+      "categories": [],
+      "description_zh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65426,
+      "forks": 11585,
+      "stars_gained": 218,
+      "categories": [],
+      "description_zh": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶辅助系统。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40858,
+      "forks": 1082,
+      "stars_gained": 369,
+      "categories": [],
+      "description_zh": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2187,
+      "forks": 154,
+      "stars_gained": 386,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19315,
+      "forks": 3260,
+      "stars_gained": 1419,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339878,
+      "forks": 30260,
+      "stars_gained": 571,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。"
+    }
+  ]
+}

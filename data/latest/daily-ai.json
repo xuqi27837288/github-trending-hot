@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-17T04:18:09+00:00",
+  "fetched_at": "2026-12-18T03:38:42+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 10309,
-      "forks": 1264,
-      "stars_gained": 620,
+      "stars": 11397,
+      "forks": 1347,
+      "stars_gained": 1248,
       "categories": [
         "ai"
       ],
@@ -21,65 +21,51 @@
     },
     {
       "trend_rank": 3,
-      "full_name": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "stars": 108834,
-      "forks": 10147,
-      "stars_gained": 2118,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 4,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 71524,
-      "forks": 7037,
-      "stars_gained": 753,
+      "stars": 72674,
+      "forks": 7106,
+      "stars_gained": 1265,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
-      "rank": 3
+      "rank": 2
     },
     {
-      "trend_rank": 9,
-      "full_name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
+      "trend_rank": 4,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 10986,
-      "forks": 2360,
-      "stars_gained": 173,
+      "stars": 6081,
+      "forks": 648,
+      "stars_gained": 265,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "",
-      "rank": 4
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 3
     },
     {
-      "trend_rank": 10,
-      "full_name": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "stars": 3395,
-      "forks": 3053,
-      "stars_gained": 6,
+      "trend_rank": 9,
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2187,
+      "forks": 154,
+      "stars_gained": 386,
       "categories": [
-        "ai"
+        "ai",
+        "agent"
       ],
-      "description_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
-      "rank": 5
+      "description_zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。",
+      "rank": 4
     }
   ]
 }

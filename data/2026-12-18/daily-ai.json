@@ -1,0 +1,71 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-18T03:38:42+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11397,
+      "forks": 1347,
+      "stars_gained": 1248,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72674,
+      "forks": 7106,
+      "stars_gained": 1265,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6081,
+      "forks": 648,
+      "stars_gained": 265,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 3
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2187,
+      "forks": 154,
+      "stars_gained": 386,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。",
+      "rank": 4
+    }
+  ]
+}
