@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-18T03:38:45+00:00",
+  "fetched_at": "2026-12-19T03:33:12+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 19315,
-      "forks": 3260,
-      "stars_gained": 8324,
+      "stars": 20049,
+      "forks": 3369,
+      "stars_gained": 8898,
       "categories": [
         "agent"
       ],
@@ -24,9 +24,9 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 19377,
-      "forks": 1981,
-      "stars_gained": 13305,
+      "stars": 19950,
+      "forks": 2027,
+      "stars_gained": 12361,
       "categories": [],
       "description_zh": ""
     },
@@ -36,9 +36,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42182,
-      "forks": 2782,
-      "stars_gained": 6461,
+      "stars": 42559,
+      "forks": 2801,
+      "stars_gained": 6346,
       "categories": [
         "ai",
         "agent"
@@ -47,84 +47,27 @@
     },
     {
       "trend_rank": 4,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 25624,
-      "forks": 2379,
-      "stars_gained": 4378,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 21829,
-      "forks": 1798,
-      "stars_gained": 5835,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 95448,
-      "forks": 14619,
-      "stars_gained": 3418,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
-    },
-    {
-      "trend_rank": 7,
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11397,
-      "forks": 1347,
-      "stars_gained": 2209,
+      "stars": 12050,
+      "forks": 1412,
+      "stars_gained": 3250,
       "categories": [
         "ai"
       ],
       "description_zh": "OpenAI 插件"
     },
     {
-      "trend_rank": 8,
-      "full_name": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "language": "TypeScript",
-      "stars": 3778,
-      "forks": 442,
-      "stars_gained": 940,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "MiniMax 代码：在成本和注意力约束下提供情报"
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "trend_rank": 5,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 24141,
-      "forks": 2505,
-      "stars_gained": 952,
+      "stars": 25863,
+      "forks": 2406,
+      "stars_gained": 3197,
       "categories": [
         "ai",
         "agent"
@@ -132,14 +75,38 @@
       "description_zh": ""
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 6,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 26288,
+      "forks": 897,
+      "stars_gained": 11510,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 7788,
+      "forks": 354,
+      "stars_gained": 2593,
+      "categories": [],
+      "description_zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀"
+    },
+    {
+      "trend_rank": 8,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 72674,
-      "forks": 7106,
-      "stars_gained": 2256,
+      "stars": 73663,
+      "forks": 7150,
+      "stars_gained": 3360,
       "categories": [
         "ai",
         "agent"
@@ -147,76 +114,112 @@
       "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
     },
     {
+      "trend_rank": 9,
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2343,
+      "forks": 650,
+      "stars_gained": 293,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 22407,
+      "forks": 1857,
+      "stars_gained": 4978,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
+    },
+    {
       "trend_rank": 11,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 95607,
+      "forks": 14635,
+      "stars_gained": 2963,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。"
+    },
+    {
+      "trend_rank": 12,
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273976,
-      "forks": 62560,
-      "stars_gained": 4257,
+      "stars": 274312,
+      "forks": 62675,
+      "stars_gained": 3924,
       "categories": [
         "agent"
       ],
       "description_zh": "与您共同成长的代理商"
     },
     {
-      "trend_rank": 12,
+      "trend_rank": 13,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 4155,
+      "forks": 285,
+      "stars_gained": 1599,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 50163,
+      "forks": 8242,
+      "stars_gained": 1406,
+      "categories": [],
+      "description_zh": "Kronos：金融市场语言的基础模型"
+    },
+    {
+      "trend_rank": 15,
       "full_name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 8067,
-      "forks": 1289,
-      "stars_gained": 2461,
+      "stars": 8336,
+      "forks": 1352,
+      "stars_gained": 2300,
       "categories": [
         "ai"
       ],
       "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
-      "trend_rank": 13,
-      "full_name": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "stars": 74583,
-      "forks": 9224,
-      "stars_gained": 6103,
+      "trend_rank": 16,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 194711,
+      "forks": 12588,
+      "stars_gained": 19242,
       "categories": [
-        "agent"
+        "ai"
       ],
-      "description_zh": "后见之明：学习的客服代表记忆"
-    },
-    {
-      "trend_rank": 14,
-      "full_name": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "stars": 1761,
-      "forks": 476,
-      "stars_gained": 506,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。"
-    },
-    {
-      "trend_rank": 15,
-      "full_name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars": 215511,
-      "forks": 12637,
-      "stars_gained": 7133,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "让你的人工智能代理像房间里最懒惰的高级开发人员一样思考。最好的代码是你从未写过的代码。"
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
     }
   ]
 }

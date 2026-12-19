@@ -1,0 +1,115 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-19T03:33:09+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 3,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12050,
+      "forks": 1412,
+      "stars_gained": 1136,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件",
+      "rank": 1
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6623,
+      "forks": 680,
+      "stars_gained": 718,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 2
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 73663,
+      "forks": 7150,
+      "stars_gained": 1184,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "rank": 3
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars": 4070,
+      "forks": 759,
+      "stars_gained": 68,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "数据和人工智能的开放式多模式目录",
+      "rank": 4
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 10617,
+      "forks": 886,
+      "stars_gained": 24,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3524,
+      "forks": 3080,
+      "stars_gained": 22,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
+      "rank": 6
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 3850,
+      "forks": 894,
+      "stars_gained": 38,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
+      "rank": 7
+    }
+  ]
+}
