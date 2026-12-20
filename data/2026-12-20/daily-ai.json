@@ -1,0 +1,117 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-20T03:15:14+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 3,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 52214,
+      "forks": 7600,
+      "stars_gained": 91,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 492,
+      "forks": 275,
+      "stars_gained": 21,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 11139,
+      "forks": 907,
+      "stars_gained": 595,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 4154,
+      "forks": 909,
+      "stars_gained": 304,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
+      "rank": 4
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": 24887,
+      "forks": 2448,
+      "stars_gained": 77,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+      "rank": 5
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 15807,
+      "forks": 3280,
+      "stars_gained": 299,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7147,
+      "forks": 720,
+      "stars_gained": 464,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 7
+    }
+  ]
+}
