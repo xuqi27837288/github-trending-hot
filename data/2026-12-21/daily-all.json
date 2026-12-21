@@ -1,0 +1,182 @@
+{
+  "period": "daily",
+  "category": "all",
+  "fetched_at": "2026-12-21T03:37:43+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 4525,
+      "forks": 404,
+      "stars_gained": 1240,
+      "categories": [],
+      "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 900,
+      "forks": 334,
+      "stars_gained": 327,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 7180,
+      "forks": 469,
+      "stars_gained": 1369,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": 23435,
+      "forks": 2068,
+      "stars_gained": 57,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "AG-UI：代理-用户交互协议。将代理引入前端应用程序。"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23135,
+      "forks": 2734,
+      "stars_gained": 180,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流而打造"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars": 25095,
+      "forks": 2461,
+      "stars_gained": 202,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 52905,
+      "forks": 7650,
+      "stars_gained": 613,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": 31068,
+      "forks": 3088,
+      "stars_gained": 352,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars": 13050,
+      "forks": 1849,
+      "stars_gained": 188,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "claude-red 是一个专为 Claude 技能系统设计的进攻性安全技能库。每项技能都是一个结构化的 SKILL.md 文件，为 Claude 提供针对特定攻击面的专家级方法——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 11898,
+      "forks": 942,
+      "stars_gained": 533,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 123073,
+      "forks": 7986,
+      "stars_gained": 682,
+      "categories": [],
+      "description_zh": "高性能自托管照片和视频管理解决方案。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 3092,
+      "forks": 555,
+      "stars_gained": 511,
+      "categories": [],
+      "description_zh": "排名第一的开源渗透测试工具"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars": 131714,
+      "forks": 14828,
+      "stars_gained": 659,
+      "categories": [],
+      "description_zh": "VoiceStudio是开源、完全本地的ElevenLabs替代品--语音克隆、语音设计、视频配音、听写、转录和有声读物创作，支持646种语言。"
+    }
+  ]
+}

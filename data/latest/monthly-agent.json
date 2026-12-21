@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-20T03:15:20+00:00",
+  "fetched_at": "2026-12-21T03:37:50+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 46936,
-      "forks": 16897,
-      "stars_gained": 36442,
+      "stars": 47854,
+      "forks": 17256,
+      "stars_gained": 34850,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85931,
-      "forks": 7793,
-      "stars_gained": 15712,
+      "stars": 86222,
+      "forks": 7824,
+      "stars_gained": 15273,
       "categories": [
         "ai",
         "agent"
@@ -37,14 +37,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
+      "trend_rank": 8,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74802,
-      "forks": 6868,
-      "stars_gained": 14808,
+      "stars": 75026,
+      "forks": 6884,
+      "stars_gained": 14224,
       "categories": [
         "agent"
       ],
@@ -52,14 +52,14 @@
       "rank": 3
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 10,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18506,
-      "forks": 1810,
-      "stars_gained": 8057,
+      "stars": 18582,
+      "forks": 1812,
+      "stars_gained": 7815,
       "categories": [
         "ai",
         "agent"
@@ -73,9 +73,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 142920,
-      "forks": 15399,
-      "stars_gained": 14999,
+      "stars": 143384,
+      "forks": 15439,
+      "stars_gained": 15222,
       "categories": [
         "agent"
       ],
@@ -88,9 +88,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42936,
-      "forks": 2829,
-      "stars_gained": 8666,
+      "stars": 43316,
+      "forks": 2854,
+      "stars_gained": 8968,
       "categories": [
         "ai",
         "agent"
@@ -104,9 +104,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 209928,
-      "forks": 24560,
-      "stars_gained": 12795,
+      "stars": 210294,
+      "forks": 24609,
+      "stars_gained": 12753,
       "categories": [
         "agent"
       ],
@@ -119,9 +119,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 340938,
-      "forks": 30339,
-      "stars_gained": 21910,
+      "stars": 341386,
+      "forks": 30370,
+      "stars_gained": 21489,
       "categories": [
         "agent"
       ],
@@ -130,34 +130,34 @@
     },
     {
       "trend_rank": 15,
-      "full_name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 17934,
-      "forks": 1362,
-      "stars_gained": 9770,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
-      "rank": 9
-    },
-    {
-      "trend_rank": 16,
       "full_name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
       "language": "HTML",
-      "stars": 11314,
-      "forks": 1262,
-      "stars_gained": 3233,
+      "stars": 11731,
+      "forks": 1307,
+      "stars_gained": 3700,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能",
+      "rank": 9
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 18171,
+      "forks": 1381,
+      "stars_gained": 9511,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。",
       "rank": 10
     }
   ]
