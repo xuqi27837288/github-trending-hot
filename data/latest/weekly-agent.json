@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-21T03:37:46+00:00",
+  "fetched_at": "2026-12-22T05:10:42+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 21194,
-      "forks": 3568,
-      "stars_gained": 9491,
+      "stars": 22033,
+      "forks": 3712,
+      "stars_gained": 8514,
       "categories": [
         "agent"
       ],
@@ -20,66 +20,65 @@
       "rank": 1
     },
     {
-      "trend_rank": 3,
+      "trend_rank": 2,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 9252,
+      "forks": 591,
+      "stars_gained": 6203,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74500,
-      "forks": 7216,
-      "stars_gained": 4495,
+      "stars": 74902,
+      "forks": 7247,
+      "stars_gained": 4857,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
-      "rank": 2
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 7177,
-      "forks": 469,
-      "stars_gained": 4287,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
       "rank": 3
     },
     {
       "trend_rank": 7,
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 43316,
-      "forks": 2853,
-      "stars_gained": 4725,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
-      "rank": 4
-    },
-    {
-      "trend_rank": 9,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7475,
-      "forks": 740,
-      "stars_gained": 2090,
+      "stars": 7643,
+      "forks": 757,
+      "stars_gained": 2247,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 4
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 354815,
+      "forks": 30040,
+      "stars_gained": 7815,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
       "rank": 5
     },
     {
@@ -88,45 +87,14 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274929,
-      "forks": 62851,
-      "stars_gained": 3706,
+      "stars": 275270,
+      "forks": 62970,
+      "stars_gained": 3412,
       "categories": [
         "agent"
       ],
       "description_zh": "与您共同成长的代理商",
       "rank": 6
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 26374,
-      "forks": 2467,
-      "stars_gained": 1952,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "",
-      "rank": 7
-    },
-    {
-      "trend_rank": 14,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 353953,
-      "forks": 29998,
-      "stars_gained": 7773,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
-      "rank": 8
     }
   ]
 }
