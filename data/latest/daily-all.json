@@ -1,229 +1,280 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-22T05:10:40+00:00",
+  "fetched_at": "2026-12-23T04:27:45+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": 53610,
-      "forks": 7720,
-      "stars_gained": 753,
+      "stars": 9214,
+      "forks": 806,
+      "stars_gained": 2518,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "超过 3,899 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+      "description_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。"
     },
     {
       "trend_rank": 2,
-      "full_name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 9252,
-      "forks": 591,
-      "stars_gained": 1926,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
-    },
-    {
-      "trend_rank": 3,
       "full_name": "google/GNM",
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 7079,
-      "forks": 622,
-      "stars_gained": 1839,
+      "stars": 8376,
+      "forks": 756,
+      "stars_gained": 2312,
       "categories": [],
       "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
     },
     {
-      "trend_rank": 4,
-      "full_name": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
-      "stars": 4277,
-      "forks": 693,
-      "stars_gained": 1134,
-      "categories": [],
-      "description_zh": "排名第一的开源渗透测试工具"
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "stars": 133459,
-      "forks": 14992,
-      "stars_gained": 1640,
-      "categories": [],
-      "description_zh": "VoiceStudio是开源、完全本地的ElevenLabs替代品--语音克隆、语音设计、视频配音、听写、转录和有声读物创作，支持646种语言。"
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 12705,
-      "forks": 980,
-      "stars_gained": 793,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars": 41861,
-      "forks": 6710,
-      "stars_gained": 311,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "“Vibe-Trading：您的个人交易代理”"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars": 12048,
-      "forks": 1841,
-      "stars_gained": 678,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "LLM漏洞扫描器"
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "scenario-labs/skills",
-      "url": "https://github.com/scenario-labs/skills",
-      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "language": "Python",
-      "stars": 5797,
-      "forks": 546,
-      "stars_gained": 115,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "从任何 AI 代理处获取可立即投入生产的图像、视频、音频和 3D：通过场景 MCP 以及驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队，选择正确的模型、购买前定价并保持角色和品牌一致的技能。"
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "stars": 326407,
-      "forks": 47663,
-      "stars_gained": 616,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "座席线束性能优化系统。Claude Code、Codex、Opencode、Cursor等的技能、本能、记忆、安全和研究优先开发。"
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "stars": 23499,
-      "forks": 2764,
-      "stars_gained": 442,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流而打造"
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "HuskerMinion/techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "language": "Go",
-      "stars": 1802,
-      "forks": 229,
-      "stars_gained": 159,
-      "categories": [],
-      "description_zh": "Echo Show 5 第一代和第二代的开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地 Home Assistant 语音卫星，带有自己的触摸屏、设备唤醒词、SSH 和 A/B 无线更新。"
-    },
-    {
-      "trend_rank": 13,
-      "full_name": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "stars": 1246,
-      "forks": 371,
-      "stars_gained": 471,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。"
-    },
-    {
-      "trend_rank": 14,
+      "trend_rank": 3,
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 11739,
-      "forks": 1269,
-      "stars_gained": 396,
+      "stars": 12226,
+      "forks": 1295,
+      "stars_gained": 568,
       "categories": [
         "ai"
       ],
       "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
     },
     {
-      "trend_rank": 15,
-      "full_name": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "trend_rank": 4,
+      "full_name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": 78282,
-      "forks": 60286,
-      "stars_gained": 137,
+      "stars": 26795,
+      "forks": 2234,
+      "stars_gained": 117,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Google 产品和技术的代理技能"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54282,
+      "forks": 7781,
+      "stars_gained": 828,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 42554,
+      "forks": 6761,
+      "stars_gained": 838,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“Vibe-Trading：您的个人交易代理”"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 12601,
+      "forks": 1879,
+      "stars_gained": 1025,
       "categories": [
         "ai"
       ],
+      "description_zh": "LLM漏洞扫描器"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": 32565,
+      "forks": 3214,
+      "stars_gained": 510,
+      "categories": [],
       "description_zh": ""
     },
     {
-      "trend_rank": 16,
+      "trend_rank": 9,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60073,
+      "forks": 4656,
+      "stars_gained": 63,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 5128,
+      "forks": 795,
+      "stars_gained": 1089,
+      "categories": [],
+      "description_zh": "排名第一的开源渗透测试工具"
+    },
+    {
+      "trend_rank": 11,
       "full_name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 12615,
-      "forks": 1360,
-      "stars_gained": 505,
+      "stars": 13246,
+      "forks": 1398,
+      "stars_gained": 920,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23782,
+      "forks": 2780,
+      "stars_gained": 338,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流而打造"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "language": "JavaScript",
+      "stars": 175452,
+      "forks": 78584,
+      "stars_gained": 22,
+      "categories": [],
+      "description_zh": "最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 167537,
+      "forks": 17521,
+      "stars_gained": 432,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。"
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13345,
+      "forks": 1011,
+      "stars_gained": 802,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 128625,
+      "forks": 16724,
+      "stars_gained": 321,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI"
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "language": "HTML",
+      "stars": 7552,
+      "forks": 358,
+      "stars_gained": 127,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "UI 动作代理，一个包含 43 多个精心设计的过渡的库，是一项适合您的工作流程的技能。"
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "language": "TypeScript",
+      "stars": 84841,
+      "forks": 9340,
+      "stars_gained": 42,
+      "categories": [],
+      "description_zh": "下一代前端工具。速度很快！"
+    },
+    {
+      "trend_rank": 19,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 10640,
+      "forks": 658,
+      "stars_gained": 1949,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
+    },
+    {
+      "trend_rank": 20,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 100818,
+      "forks": 14750,
+      "stars_gained": 417,
+      "categories": [],
+      "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
     }
   ]
 }

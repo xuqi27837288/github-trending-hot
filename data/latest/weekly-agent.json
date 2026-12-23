@@ -1,64 +1,64 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-22T05:10:42+00:00",
+  "fetched_at": "2026-12-23T04:27:48+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 22033,
-      "forks": 3712,
-      "stars_gained": 8514,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理",
-      "rank": 1
-    },
-    {
-      "trend_rank": 2,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 9252,
-      "forks": 591,
-      "stars_gained": 6203,
+      "stars": 10640,
+      "forks": 658,
+      "stars_gained": 8028,
       "categories": [
         "agent"
       ],
       "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
-      "rank": 2
+      "rank": 1
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 3,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74902,
-      "forks": 7247,
-      "stars_gained": 4857,
+      "stars": 75220,
+      "forks": 7282,
+      "stars_gained": 5211,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 22736,
+      "forks": 3857,
+      "stars_gained": 7614,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
       "rank": 3
     },
     {
-      "trend_rank": 7,
+      "trend_rank": 8,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7643,
-      "forks": 757,
-      "stars_gained": 2247,
+      "stars": 7789,
+      "forks": 774,
+      "stars_gained": 2379,
       "categories": [
         "ai",
         "agent"
@@ -67,14 +67,14 @@
       "rank": 4
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 11,
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 354815,
-      "forks": 30040,
-      "stars_gained": 7815,
+      "stars": 355578,
+      "forks": 30115,
+      "stars_gained": 7707,
       "categories": [
         "agent"
       ],
@@ -82,19 +82,51 @@
       "rank": 5
     },
     {
-      "trend_rank": 11,
-      "full_name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "trend_rank": 13,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 275270,
-      "forks": 62970,
-      "stars_gained": 3412,
+      "stars": 54282,
+      "forks": 7781,
+      "stars_gained": 2515,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16452,
+      "forks": 3362,
+      "stars_gained": 1867,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 42556,
+      "forks": 6761,
+      "stars_gained": 2103,
       "categories": [
         "agent"
       ],
-      "description_zh": "与您共同成长的代理商",
-      "rank": 6
+      "description_zh": "“Vibe-Trading：您的个人交易代理”",
+      "rank": 8
     }
   ]
 }
