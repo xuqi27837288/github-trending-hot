@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-12-23T04:27:48+00:00",
+  "fetched_at": "2026-12-24T04:35:02+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12825,
-      "forks": 1496,
-      "stars_gained": 3920,
+      "stars": 12964,
+      "forks": 1508,
+      "stars_gained": 3459,
       "categories": [
         "ai"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75220,
-      "forks": 7282,
-      "stars_gained": 5211,
+      "stars": 75494,
+      "forks": 7304,
+      "stars_gained": 4733,
       "categories": [
         "ai",
         "agent"
@@ -36,14 +36,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
+      "trend_rank": 4,
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12226,
-      "forks": 1295,
-      "stars_gained": 1383,
+      "stars": 12587,
+      "forks": 1322,
+      "stars_gained": 1847,
       "categories": [
         "ai"
       ],
@@ -51,67 +51,82 @@
       "rank": 3
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 5,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13844,
+      "forks": 1034,
+      "stars_gained": 3416,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 6,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7789,
-      "forks": 774,
-      "stars_gained": 2379,
+      "stars": 7913,
+      "forks": 780,
+      "stars_gained": 2498,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
-      "rank": 4
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 13346,
-      "forks": 1011,
-      "stars_gained": 2823,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
       "rank": 5
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 9,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8835,
+      "forks": 872,
+      "stars_gained": 2748,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 6
+    },
+    {
+      "trend_rank": 12,
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 54282,
-      "forks": 7781,
-      "stars_gained": 2515,
+      "stars": 54738,
+      "forks": 7823,
+      "stars_gained": 2983,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
-      "rank": 6
+      "description_zh": "",
+      "rank": 7
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 13,
       "full_name": "0x4m4/hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16452,
-      "forks": 3362,
-      "stars_gained": 1867,
+      "stars": 16584,
+      "forks": 3377,
+      "stars_gained": 2008,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
-      "rank": 7
+      "rank": 8
     }
   ]
 }

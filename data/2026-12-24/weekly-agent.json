@@ -1,0 +1,132 @@
+{
+  "period": "weekly",
+  "category": "agent",
+  "fetched_at": "2026-12-24T04:35:02+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 11768,
+      "forks": 729,
+      "stars_gained": 9219,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75494,
+      "forks": 7304,
+      "stars_gained": 4733,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "rank": 2
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7913,
+      "forks": 780,
+      "stars_gained": 2498,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 3
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 23248,
+      "forks": 3951,
+      "stars_gained": 5794,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 4
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43190,
+      "forks": 6802,
+      "stars_gained": 2785,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“Vibe-Trading：您的个人交易代理”",
+      "rank": 5
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54738,
+      "forks": 7823,
+      "stars_gained": 2983,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "",
+      "rank": 6
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16584,
+      "forks": 3377,
+      "stars_gained": 2008,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 356357,
+      "forks": 30179,
+      "stars_gained": 7195,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "rank": 8
+    }
+  ]
+}

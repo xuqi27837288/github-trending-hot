@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-23T04:27:51+00:00",
+  "fetched_at": "2026-12-24T04:35:05+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 49990,
-      "forks": 18028,
-      "stars_gained": 34089,
+      "stars": 50951,
+      "forks": 18358,
+      "stars_gained": 33801,
       "categories": [
         "ai",
         "agent"
@@ -26,9 +26,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 86879,
-      "forks": 7739,
-      "stars_gained": 14720,
+      "stars": 87147,
+      "forks": 7761,
+      "stars_gained": 14246,
       "categories": [
         "ai",
         "agent"
@@ -42,9 +42,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 144500,
-      "forks": 15515,
-      "stars_gained": 16063,
+      "stars": 145210,
+      "forks": 15561,
+      "stars_gained": 16540,
       "categories": [
         "agent"
       ],
@@ -52,30 +52,30 @@
       "rank": 3
     },
     {
-      "trend_rank": 9,
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 43976,
-      "forks": 2892,
-      "stars_gained": 9706,
+      "trend_rank": 8,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7913,
+      "forks": 780,
+      "stars_gained": 3336,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
       "rank": 4
     },
     {
-      "trend_rank": 11,
+      "trend_rank": 9,
       "full_name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 13246,
-      "forks": 1398,
-      "stars_gained": 4888,
+      "stars": 13733,
+      "forks": 1427,
+      "stars_gained": 5386,
       "categories": [
         "ai",
         "agent"
@@ -84,64 +84,65 @@
       "rank": 5
     },
     {
-      "trend_rank": 12,
-      "full_name": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "stars": 75400,
-      "forks": 6810,
-      "stars_gained": 13189,
+      "trend_rank": 10,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 44184,
+      "forks": 2911,
+      "stars_gained": 9936,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
+      "description_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
       "rank": 6
     },
     {
       "trend_rank": 13,
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 75617,
+      "forks": 6829,
+      "stars_gained": 12567,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/",
+      "rank": 7
+    },
+    {
+      "trend_rank": 15,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18768,
-      "forks": 1663,
-      "stars_gained": 7174,
+      "stars": 18858,
+      "forks": 1651,
+      "stars_gained": 6836,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
-      "rank": 7
+      "rank": 8
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 17,
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 211002,
-      "forks": 24629,
-      "stars_gained": 12610,
+      "stars": 211367,
+      "forks": 24671,
+      "stars_gained": 12468,
       "categories": [
         "agent"
       ],
       "description_zh": "代理技能的公共存储库",
-      "rank": 8
-    },
-    {
-      "trend_rank": 16,
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 342458,
-      "forks": 30334,
-      "stars_gained": 20925,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "有效的代理技能框架和软件开发方法。",
       "rank": 9
     }
   ]

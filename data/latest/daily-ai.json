@@ -1,86 +1,54 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-23T04:27:45+00:00",
+  "fetched_at": "2026-12-24T04:34:59+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 3,
-      "full_name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars": 12226,
-      "forks": 1295,
-      "stars_gained": 568,
+      "trend_rank": 1,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 29640,
+      "forks": 6809,
+      "stars_gained": 14,
       "categories": [
-        "ai"
+        "ai",
+        "agent"
       ],
-      "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+      "description_zh": "",
       "rank": 1
     },
     {
-      "trend_rank": 5,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "trend_rank": 8,
+      "full_name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 54282,
-      "forks": 7781,
-      "stars_gained": 828,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars": 12601,
-      "forks": 1879,
-      "stars_gained": 1025,
+      "stars": 99454,
+      "forks": 26731,
+      "stars_gained": 55,
       "categories": [
         "ai"
       ],
-      "description_zh": "LLM漏洞扫描器",
-      "rank": 3
+      "description_zh": "适用于法学硕士的高吞吐量和内存高效推理和服务引擎",
+      "rank": 2
     },
     {
       "trend_rank": 9,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 60073,
-      "forks": 4656,
-      "stars_gained": 63,
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 215206,
+      "forks": 61971,
+      "stars_gained": 139,
       "categories": [
-        "ai",
-        "agent"
+        "ai"
       ],
-      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
-      "rank": 4
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "stars": 13246,
-      "forks": 1398,
-      "stars_gained": 920,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
-      "rank": 5
+      "description_zh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
+      "rank": 3
     },
     {
       "trend_rank": 14,
@@ -88,45 +56,61 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 167537,
-      "forks": 17521,
-      "stars_gained": 432,
+      "stars": 168763,
+      "forks": 17623,
+      "stars_gained": 1249,
       "categories": [
         "ai"
       ],
       "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-      "rank": 6
+      "rank": 4
     },
     {
-      "trend_rank": 15,
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 13345,
-      "forks": 1011,
-      "stars_gained": 802,
+      "trend_rank": 17,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8835,
+      "forks": 872,
+      "stars_gained": 851,
       "categories": [
         "ai"
       ],
-      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
-      "rank": 7
+      "description_zh": "",
+      "rank": 5
     },
     {
-      "trend_rank": 16,
+      "trend_rank": 19,
       "full_name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 128625,
-      "forks": 16724,
-      "stars_gained": 321,
+      "stars": 129049,
+      "forks": 16772,
+      "stars_gained": 526,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
-      "rank": 8
+      "rank": 6
+    },
+    {
+      "trend_rank": 21,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60470,
+      "forks": 4682,
+      "stars_gained": 414,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+      "rank": 7
     }
   ]
 }

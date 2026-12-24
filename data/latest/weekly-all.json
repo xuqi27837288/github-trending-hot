@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-23T04:27:48+00:00",
+  "fetched_at": "2026-12-24T04:35:02+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 10640,
-      "forks": 658,
-      "stars_gained": 8028,
+      "stars": 11768,
+      "forks": 729,
+      "stars_gained": 9219,
       "categories": [
         "agent"
       ],
@@ -24,9 +24,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12825,
-      "forks": 1496,
-      "stars_gained": 3920,
+      "stars": 12964,
+      "forks": 1508,
+      "stars_gained": 3459,
       "categories": [
         "ai"
       ],
@@ -38,9 +38,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75220,
-      "forks": 7282,
-      "stars_gained": 5211,
+      "stars": 75494,
+      "forks": 7304,
+      "stars_gained": 4733,
       "categories": [
         "ai",
         "agent"
@@ -49,65 +49,41 @@
     },
     {
       "trend_rank": 4,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 22736,
-      "forks": 3857,
-      "stars_gained": 7614,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理"
-    },
-    {
-      "trend_rank": 5,
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12226,
-      "forks": 1295,
-      "stars_gained": 1383,
+      "stars": 12587,
+      "forks": 1322,
+      "stars_gained": 1847,
       "categories": [
         "ai"
       ],
       "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
     },
     {
+      "trend_rank": 5,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13844,
+      "forks": 1034,
+      "stars_gained": 3416,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
+    },
+    {
       "trend_rank": 6,
-      "full_name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars": 3788,
-      "forks": 411,
-      "stars_gained": 2253,
-      "categories": [],
-      "description_zh": "快速、原生的 Microsoft Teams 聊天客户端。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": 33188,
-      "forks": 1095,
-      "stars_gained": 11708,
-      "categories": [],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 8,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7789,
-      "forks": 774,
-      "stars_gained": 2379,
+      "stars": 7913,
+      "forks": 780,
+      "stars_gained": 2498,
       "categories": [
         "ai",
         "agent"
@@ -115,93 +91,95 @@
       "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能"
     },
     {
-      "trend_rank": 9,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": 24478,
-      "forks": 2383,
-      "stars_gained": 7768,
+      "trend_rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 23248,
+      "forks": 3951,
+      "stars_gained": 5794,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 34938,
+      "forks": 1139,
+      "stars_gained": 11651,
       "categories": [],
       "description_zh": ""
     },
     {
-      "trend_rank": 10,
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 13346,
-      "forks": 1011,
-      "stars_gained": 2823,
+      "trend_rank": 9,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8835,
+      "forks": 872,
+      "stars_gained": 2748,
       "categories": [
         "ai"
       ],
-      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
+      "description_zh": ""
     },
     {
-      "trend_rank": 11,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 355578,
-      "forks": 30115,
-      "stars_gained": 7707,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
-    },
-    {
-      "trend_rank": 12,
+      "trend_rank": 10,
       "full_name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 66582,
-      "forks": 11692,
-      "stars_gained": 2160,
+      "stars": 66676,
+      "forks": 11704,
+      "stars_gained": 1937,
       "categories": [],
       "description_zh": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶辅助系统。"
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 11,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43190,
+      "forks": 6802,
+      "stars_gained": 2785,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“Vibe-Trading：您的个人交易代理”"
+    },
+    {
+      "trend_rank": 12,
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 54282,
-      "forks": 7781,
-      "stars_gained": 2515,
+      "stars": 54738,
+      "forks": 7823,
+      "stars_gained": 2983,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+      "description_zh": ""
     },
     {
-      "trend_rank": 14,
-      "full_name": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars": 15804,
-      "forks": 2633,
-      "stars_gained": 2217,
-      "categories": [],
-      "description_zh": "Minecraft 26.3 用 Rust 重写。"
-    },
-    {
-      "trend_rank": 15,
+      "trend_rank": 13,
       "full_name": "0x4m4/hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16452,
-      "forks": 3362,
-      "stars_gained": 1867,
+      "stars": 16584,
+      "forks": 3377,
+      "stars_gained": 2008,
       "categories": [
         "ai",
         "agent"
@@ -209,18 +187,18 @@
       "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。"
     },
     {
-      "trend_rank": 16,
-      "full_name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars": 42556,
-      "forks": 6761,
-      "stars_gained": 2103,
+      "trend_rank": 14,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 356357,
+      "forks": 30179,
+      "stars_gained": 7195,
       "categories": [
         "agent"
       ],
-      "description_zh": "“Vibe-Trading：您的个人交易代理”"
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
     }
   ]
 }
