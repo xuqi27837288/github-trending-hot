@@ -1,116 +1,175 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-24T04:34:59+00:00",
+  "fetched_at": "2026-12-25T04:14:21+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "language": "Python",
-      "stars": 29640,
-      "forks": 6809,
-      "stars_gained": 14,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "",
-      "rank": 1
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "language": "Python",
-      "stars": 99454,
-      "forks": 26731,
-      "stars_gained": 55,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "适用于法学硕士的高吞吐量和内存高效推理和服务引擎",
-      "rank": 2
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "language": "TypeScript",
-      "stars": 215206,
-      "forks": 61971,
-      "stars_gained": 139,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
-      "rank": 3
-    },
-    {
-      "trend_rank": 14,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 168763,
-      "forks": 17623,
-      "stars_gained": 1249,
+      "stars": 170369,
+      "forks": 17747,
+      "stars_gained": 1251,
       "categories": [
         "ai"
       ],
       "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-      "rank": 4
+      "rank": 1
     },
     {
-      "trend_rank": 17,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 8835,
-      "forks": 872,
-      "stars_gained": 851,
+      "trend_rank": 2,
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9539,
+      "forks": 598,
+      "stars_gained": 560,
       "categories": [
         "ai"
       ],
-      "description_zh": "",
-      "rank": 5
+      "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+      "rank": 2
     },
     {
-      "trend_rank": 19,
+      "trend_rank": 5,
       "full_name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 129049,
-      "forks": 16772,
-      "stars_gained": 526,
+      "stars": 129478,
+      "forks": 16824,
+      "stars_gained": 422,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
-      "rank": 6
+      "rank": 3
     },
     {
-      "trend_rank": 21,
+      "trend_rank": 6,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 211388,
+      "forks": 13727,
+      "stars_gained": 3035,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10275,
+      "forks": 958,
+      "stars_gained": 986,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 10,
       "full_name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 60470,
-      "forks": 4682,
-      "stars_gained": 414,
+      "stars": 60921,
+      "forks": 4710,
+      "stars_gained": 444,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65822,
+      "forks": 14385,
+      "stars_gained": 75,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "最快、最精简的AI网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
       "rank": 7
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14248,
+      "forks": 1054,
+      "stars_gained": 373,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 111191,
+      "forks": 18380,
+      "stars_gained": 1051,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+      "rank": 9
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 9912,
+      "forks": 586,
+      "stars_gained": 118,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+      "rank": 10
+    },
+    {
+      "trend_rank": 17,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 17144,
+      "forks": 2475,
+      "stars_gained": 361,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 11
     }
   ]
 }

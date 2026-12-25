@@ -1,34 +1,33 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-24T04:34:59+00:00",
+  "fetched_at": "2026-12-25T04:14:21+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 1,
-      "full_name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "trend_rank": 3,
+      "full_name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": 29640,
-      "forks": 6809,
-      "stars_gained": 14,
+      "stars": 27513,
+      "forks": 2275,
+      "stars_gained": 267,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "",
+      "description_zh": "Google 产品和技术的代理技能",
       "rank": 1
     },
     {
-      "trend_rank": 18,
+      "trend_rank": 4,
       "full_name": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": 11353,
-      "forks": 940,
-      "stars_gained": 2957,
+      "stars": 12448,
+      "forks": 1059,
+      "stars_gained": 1669,
       "categories": [
         "agent"
       ],
@@ -36,14 +35,14 @@
       "rank": 2
     },
     {
-      "trend_rank": 19,
+      "trend_rank": 5,
       "full_name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 129049,
-      "forks": 16772,
-      "stars_gained": 526,
+      "stars": 129478,
+      "forks": 16824,
+      "stars_gained": 422,
       "categories": [
         "ai",
         "agent"
@@ -52,34 +51,34 @@
       "rank": 3
     },
     {
-      "trend_rank": 20,
-      "full_name": "appwrite/appwrite",
-      "url": "https://github.com/appwrite/appwrite",
-      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "language": "TypeScript",
-      "stars": 59264,
-      "forks": 5941,
-      "stars_gained": 34,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "面向代理和开发人员的开源云。包括身份验证、数据库、存储、功能、消息传递、托管、实时、WAF 等",
-      "rank": 4
-    },
-    {
-      "trend_rank": 21,
+      "trend_rank": 10,
       "full_name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 60470,
-      "forks": 4682,
-      "stars_gained": 414,
+      "stars": 60921,
+      "forks": 4710,
+      "stars_gained": 444,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 211967,
+      "forks": 24708,
+      "stars_gained": 414,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能的公共存储库",
       "rank": 5
     }
   ]
