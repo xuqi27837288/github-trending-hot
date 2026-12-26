@@ -1,0 +1,132 @@
+{
+  "period": "weekly",
+  "category": "ai",
+  "fetched_at": "2026-12-26T04:13:03+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 2,
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12819,
+      "forks": 1344,
+      "stars_gained": 2137,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 11732,
+      "forks": 1082,
+      "stars_gained": 4978,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14499,
+      "forks": 1067,
+      "stars_gained": 4169,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75938,
+      "forks": 7339,
+      "stars_gained": 2788,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "rank": 4
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13266,
+      "forks": 1943,
+      "stars_gained": 2675,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "LLM漏洞扫描器",
+      "rank": 5
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55077,
+      "forks": 7884,
+      "stars_gained": 3351,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "",
+      "rank": 6
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8232,
+      "forks": 812,
+      "stars_gained": 1810,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
+      "rank": 7
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16883,
+      "forks": 3417,
+      "stars_gained": 1690,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。",
+      "rank": 8
+    }
+  ]
+}
