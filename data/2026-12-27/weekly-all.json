@@ -1,0 +1,213 @@
+{
+  "period": "weekly",
+  "category": "all",
+  "fetched_at": "2026-12-27T03:53:36+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 10225,
+      "forks": 945,
+      "stars_gained": 7764,
+      "categories": [],
+      "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 13807,
+      "forks": 868,
+      "stars_gained": 8807,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 13083,
+      "forks": 1198,
+      "stars_gained": 6164,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12892,
+      "forks": 1350,
+      "stars_gained": 2021,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14693,
+      "forks": 1079,
+      "stars_gained": 3827,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13382,
+      "forks": 1961,
+      "stars_gained": 2811,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "LLM漏洞扫描器"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 44008,
+      "forks": 6910,
+      "stars_gained": 3586,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“Vibe-Trading：您的个人交易代理”"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55239,
+      "forks": 7910,
+      "stars_gained": 3392,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19782,
+      "forks": 2730,
+      "stars_gained": 2691,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 124323,
+      "forks": 8113,
+      "stars_gained": 2331,
+      "categories": [],
+      "description_zh": "高性能自托管照片和视频管理解决方案。"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76199,
+      "forks": 7359,
+      "stars_gained": 2180,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 38846,
+      "forks": 1261,
+      "stars_gained": 11333,
+      "categories": [],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102482,
+      "forks": 14888,
+      "stars_gained": 2782,
+      "categories": [],
+      "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30546,
+      "forks": 6863,
+      "stars_gained": 1207,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "language": "HTML",
+      "stars": 8202,
+      "forks": 382,
+      "stars_gained": 1165,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": ""
+    }
+  ]
+}

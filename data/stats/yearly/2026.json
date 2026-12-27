@@ -2,12 +2,12 @@
   "key": "2026",
   "label": "2026 年",
   "summary": {
-    "days": 65,
-    "repos": 286,
-    "gained": 649180,
+    "days": 66,
+    "repos": 293,
+    "gained": 658536,
     "categories": {
-      "ai": 122,
-      "agent": 96
+      "ai": 126,
+      "agent": 99
     },
     "top_language": "Python"
   },
@@ -1416,6 +1416,66 @@
       "rank": 17
     },
     {
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "days": 10,
+      "best_rank": 1,
+      "gained": 5336,
+      "stars": 61955,
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-11-14",
+          50770
+        ],
+        [
+          "2026-11-15",
+          51511
+        ],
+        [
+          "2026-11-16",
+          52281
+        ],
+        [
+          "2026-11-17",
+          53128
+        ],
+        [
+          "2026-11-18",
+          53888
+        ],
+        [
+          "2026-12-23",
+          60073
+        ],
+        [
+          "2026-12-24",
+          60470
+        ],
+        [
+          "2026-12-25",
+          60921
+        ],
+        [
+          "2026-12-26",
+          61326
+        ],
+        [
+          "2026-12-27",
+          61955
+        ]
+      ],
+      "rank": 18
+    },
+    {
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "days": 10,
@@ -1472,7 +1532,7 @@
           62474
         ]
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "full_name": "cloudflare/security-audit-skill",
@@ -1525,62 +1585,6 @@
         [
           "2026-12-13",
           86593
-        ]
-      ],
-      "rank": 19
-    },
-    {
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "days": 9,
-      "best_rank": 1,
-      "gained": 4903,
-      "stars": 61326,
-      "language": "Go",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-11-14",
-          50770
-        ],
-        [
-          "2026-11-15",
-          51511
-        ],
-        [
-          "2026-11-16",
-          52281
-        ],
-        [
-          "2026-11-17",
-          53128
-        ],
-        [
-          "2026-11-18",
-          53888
-        ],
-        [
-          "2026-12-23",
-          60073
-        ],
-        [
-          "2026-12-24",
-          60470
-        ],
-        [
-          "2026-12-25",
-          60921
-        ],
-        [
-          "2026-12-26",
-          61326
         ]
       ],
       "rank": 20
@@ -1689,6 +1693,102 @@
       "rank": 22
     },
     {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "days": 8,
+      "best_rank": 3,
+      "gained": 6258,
+      "stars": 26898,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "description_zh": "生成式 UI 的开放标准",
+      "categories": [],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-04",
+          16739
+        ],
+        [
+          "2026-12-05",
+          17388
+        ],
+        [
+          "2026-12-06",
+          18411
+        ],
+        [
+          "2026-12-07",
+          19596
+        ],
+        [
+          "2026-12-08",
+          21067
+        ],
+        [
+          "2026-12-09",
+          21832
+        ],
+        [
+          "2026-12-26",
+          26131
+        ],
+        [
+          "2026-12-27",
+          26898
+        ]
+      ],
+      "rank": 23
+    },
+    {
+      "full_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "days": 7,
+      "best_rank": 1,
+      "gained": 12146,
+      "stars": 37880,
+      "language": "TypeScript",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "description_zh": "完全可定制且可供代理使用的开源设计系统",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-11-08",
+          14661
+        ],
+        [
+          "2026-11-09",
+          17274
+        ],
+        [
+          "2026-11-10",
+          20690
+        ],
+        [
+          "2026-11-11",
+          23302
+        ],
+        [
+          "2026-11-12",
+          25379
+        ],
+        [
+          "2026-11-13",
+          26771
+        ],
+        [
+          "2026-12-27",
+          37880
+        ]
+      ],
+      "rank": 24
+    },
+    {
       "full_name": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "days": 7,
@@ -1731,7 +1831,7 @@
           19997
         ]
       ],
-      "rank": 23
+      "rank": 25
     },
     {
       "full_name": "thedotmack/claude-mem",
@@ -1779,7 +1879,7 @@
           113010
         ]
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "full_name": "mksglu/context-mode",
@@ -1825,94 +1925,6 @@
         [
           "2026-12-16",
           41536
-        ]
-      ],
-      "rank": 25
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "days": 7,
-      "best_rank": 3,
-      "gained": 5320,
-      "stars": 26131,
-      "language": "TypeScript",
-      "description": "The Open Standard for Generative UI",
-      "description_zh": "生成式 UI 的开放标准",
-      "categories": [],
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-12-04",
-          16739
-        ],
-        [
-          "2026-12-05",
-          17388
-        ],
-        [
-          "2026-12-06",
-          18411
-        ],
-        [
-          "2026-12-07",
-          19596
-        ],
-        [
-          "2026-12-08",
-          21067
-        ],
-        [
-          "2026-12-09",
-          21832
-        ],
-        [
-          "2026-12-26",
-          26131
-        ]
-      ],
-      "rank": 26
-    },
-    {
-      "full_name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "days": 6,
-      "best_rank": 1,
-      "gained": 11963,
-      "stars": 26771,
-      "language": "TypeScript",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "description_zh": "完全可定制且可供代理使用的开源设计系统",
-      "categories": [
-        "agent"
-      ],
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-13",
-      "history": [
-        [
-          "2026-11-08",
-          14661
-        ],
-        [
-          "2026-11-09",
-          17274
-        ],
-        [
-          "2026-11-10",
-          20690
-        ],
-        [
-          "2026-11-11",
-          23302
-        ],
-        [
-          "2026-11-12",
-          25379
-        ],
-        [
-          "2026-11-13",
-          26771
         ]
       ],
       "rank": 27
@@ -2405,6 +2417,45 @@
       "rank": 39
     },
     {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "days": 5,
+      "best_rank": 1,
+      "gained": 6193,
+      "stars": 173143,
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-23",
+          167537
+        ],
+        [
+          "2026-12-24",
+          168763
+        ],
+        [
+          "2026-12-25",
+          170369
+        ],
+        [
+          "2026-12-26",
+          171939
+        ],
+        [
+          "2026-12-27",
+          173143
+        ]
+      ],
+      "rank": 40
+    },
+    {
       "full_name": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "days": 5,
@@ -2441,7 +2492,7 @@
           7357
         ]
       ],
-      "rank": 40
+      "rank": 41
     },
     {
       "full_name": "affaan-m/ECC",
@@ -2481,7 +2532,7 @@
           326407
         ]
       ],
-      "rank": 41
+      "rank": 42
     },
     {
       "full_name": "makecindy/cindy",
@@ -2521,7 +2572,7 @@
           8210
         ]
       ],
-      "rank": 42
+      "rank": 43
     },
     {
       "full_name": "Donchitos/Claude-Code-Game-Studios",
@@ -2561,7 +2612,7 @@
           34805
         ]
       ],
-      "rank": 43
+      "rank": 44
     },
     {
       "full_name": "Renhuai123/ziwei-doushu",
@@ -2598,7 +2649,7 @@
           13368
         ]
       ],
-      "rank": 44
+      "rank": 45
     },
     {
       "full_name": "we-promise/sure",
@@ -2635,7 +2686,7 @@
           15383
         ]
       ],
-      "rank": 45
+      "rank": 46
     },
     {
       "full_name": "openai/plugins",
@@ -2674,7 +2725,7 @@
           12050
         ]
       ],
-      "rank": 46
+      "rank": 47
     },
     {
       "full_name": "backnotprop/plannotator",
@@ -2713,7 +2764,7 @@
           13158
         ]
       ],
-      "rank": 47
+      "rank": 48
     },
     {
       "full_name": "ag-ui-protocol/ag-ui",
@@ -2752,7 +2803,7 @@
           23435
         ]
       ],
-      "rank": 48
+      "rank": 49
     },
     {
       "full_name": "Infisical/infisical",
@@ -2792,7 +2843,7 @@
           33247
         ]
       ],
-      "rank": 49
+      "rank": 50
     },
     {
       "full_name": "CopilotKit/OpenBot",
@@ -2832,7 +2883,7 @@
           15339
         ]
       ],
-      "rank": 50
+      "rank": 51
     },
     {
       "full_name": "google/skills",
@@ -2871,7 +2922,7 @@
           27513
         ]
       ],
-      "rank": 51
+      "rank": 52
     },
     {
       "full_name": "bitcoin/bitcoin",
@@ -2908,7 +2959,7 @@
           92165
         ]
       ],
-      "rank": 52
+      "rank": 53
     },
     {
       "full_name": "heygen-com/hyperframes",
@@ -2943,7 +2994,7 @@
           108834
         ]
       ],
-      "rank": 53
+      "rank": 54
     },
     {
       "full_name": "sherlock-project/sherlock",
@@ -2976,7 +3027,7 @@
           109223
         ]
       ],
-      "rank": 54
+      "rank": 55
     },
     {
       "full_name": "vercel-labs/agent-desktop",
@@ -3012,7 +3063,7 @@
           17150
         ]
       ],
-      "rank": 55
+      "rank": 56
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -3045,7 +3096,7 @@
           133459
         ]
       ],
-      "rank": 56
+      "rank": 57
     },
     {
       "full_name": "D4Vinci/Scrapling",
@@ -3078,7 +3129,7 @@
           98199
         ]
       ],
-      "rank": 57
+      "rank": 58
     },
     {
       "full_name": "google/GNM",
@@ -3111,7 +3162,7 @@
           8376
         ]
       ],
-      "rank": 58
+      "rank": 59
     },
     {
       "full_name": "dream-num/univer",
@@ -3147,7 +3198,7 @@
           29218
         ]
       ],
-      "rank": 59
+      "rank": 60
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -3183,42 +3234,42 @@
           211148
         ]
       ],
-      "rank": 60
+      "rank": 61
     },
     {
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
       "days": 4,
-      "best_rank": 1,
-      "gained": 4894,
-      "stars": 171939,
+      "best_rank": 5,
+      "gained": 4721,
+      "stars": 13083,
       "language": "Python",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
       "categories": [
         "ai"
       ],
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
       "history": [
         [
-          "2026-12-23",
-          167537
-        ],
-        [
           "2026-12-24",
-          168763
+          8835
         ],
         [
           "2026-12-25",
-          170369
+          10275
         ],
         [
           "2026-12-26",
-          171939
+          11732
+        ],
+        [
+          "2026-12-27",
+          13083
         ]
       ],
-      "rank": 61
+      "rank": 62
     },
     {
       "full_name": "horizon-rust/horizon",
@@ -3251,7 +3302,7 @@
           14912
         ]
       ],
-      "rank": 62
+      "rank": 63
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -3284,7 +3335,7 @@
           3095
         ]
       ],
-      "rank": 63
+      "rank": 64
     },
     {
       "full_name": "nightly-labs/openbot",
@@ -3320,7 +3371,42 @@
           3959
         ]
       ],
-      "rank": 64
+      "rank": 65
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "days": 4,
+      "best_rank": 1,
+      "gained": 2708,
+      "stars": 19782,
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description_zh": "",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-11-05",
+          12632
+        ],
+        [
+          "2026-12-25",
+          17144
+        ],
+        [
+          "2026-12-26",
+          18328
+        ],
+        [
+          "2026-12-27",
+          19782
+        ]
+      ],
+      "rank": 66
     },
     {
       "full_name": "sickn33/agentic-awesome-skills",
@@ -3356,7 +3442,7 @@
           54282
         ]
       ],
-      "rank": 65
+      "rank": 67
     },
     {
       "full_name": "TauricResearch/TradingAgents",
@@ -3392,7 +3478,7 @@
           125256
         ]
       ],
-      "rank": 66
+      "rank": 68
     },
     {
       "full_name": "tradermonty/claude-trading-skills",
@@ -3427,7 +3513,7 @@
           6510
         ]
       ],
-      "rank": 67
+      "rank": 69
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -3462,7 +3548,7 @@
           93783
         ]
       ],
-      "rank": 68
+      "rank": 70
     },
     {
       "full_name": "unslothai/unsloth",
@@ -3497,7 +3583,7 @@
           82647
         ]
       ],
-      "rank": 69
+      "rank": 71
     },
     {
       "full_name": "max-sixty/worktrunk",
@@ -3533,7 +3619,7 @@
           11593
         ]
       ],
-      "rank": 70
+      "rank": 72
     },
     {
       "full_name": "sveltejs/svelte",
@@ -3566,7 +3652,7 @@
           90262
         ]
       ],
-      "rank": 71
+      "rank": 73
     },
     {
       "full_name": "andrewyng/openworker",
@@ -3599,7 +3685,7 @@
           22355
         ]
       ],
-      "rank": 72
+      "rank": 74
     },
     {
       "full_name": "ZhuLinsen/daily_stock_analysis",
@@ -3634,7 +3720,7 @@
           78282
         ]
       ],
-      "rank": 73
+      "rank": 75
     },
     {
       "full_name": "NVIDIA/NOCA",
@@ -3665,7 +3751,7 @@
           12448
         ]
       ],
-      "rank": 74
+      "rank": 76
     },
     {
       "full_name": "NVIDIA/auto-ontology",
@@ -3697,7 +3783,7 @@
           9212
         ]
       ],
-      "rank": 75
+      "rank": 77
     },
     {
       "full_name": "RinDig/icm-architect",
@@ -3728,7 +3814,7 @@
           10302
         ]
       ],
-      "rank": 76
+      "rank": 78
     },
     {
       "full_name": "Niko1221/Strata",
@@ -3759,7 +3845,7 @@
           57029
         ]
       ],
-      "rank": 77
+      "rank": 79
     },
     {
       "full_name": "elayadesign/ai-design-skills",
@@ -3790,7 +3876,7 @@
           12332
         ]
       ],
-      "rank": 78
+      "rank": 80
     },
     {
       "full_name": "magnitudedev/magnitude",
@@ -3821,38 +3907,7 @@
           15741
         ]
       ],
-      "rank": 79
-    },
-    {
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "days": 3,
-      "best_rank": 7,
-      "gained": 3341,
-      "stars": 11732,
-      "language": "Python",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
-      "categories": [
-        "ai"
-      ],
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-12-24",
-          8835
-        ],
-        [
-          "2026-12-25",
-          10275
-        ],
-        [
-          "2026-12-26",
-          11732
-        ]
-      ],
-      "rank": 80
+      "rank": 81
     },
     {
       "full_name": "langbot-app/LangBot",
@@ -3884,7 +3939,7 @@
           23562
         ]
       ],
-      "rank": 81
+      "rank": 82
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -3916,7 +3971,7 @@
           73663
         ]
       ],
-      "rank": 82
+      "rank": 83
     },
     {
       "full_name": "google-research/paper-orchestra",
@@ -3948,7 +4003,7 @@
           4479
         ]
       ],
-      "rank": 83
+      "rank": 84
     },
     {
       "full_name": "openhackai/OpenHack",
@@ -3977,7 +4032,7 @@
           5128
         ]
       ],
-      "rank": 84
+      "rank": 85
     },
     {
       "full_name": "zed-industries/gpui",
@@ -4006,7 +4061,7 @@
           5722
         ]
       ],
-      "rank": 85
+      "rank": 86
     },
     {
       "full_name": "lightpanda-io/browser",
@@ -4037,7 +4092,7 @@
           40335
         ]
       ],
-      "rank": 86
+      "rank": 87
     },
     {
       "full_name": "floci-io/floci",
@@ -4066,7 +4121,38 @@
           30526
         ]
       ],
-      "rank": 87
+      "rank": 88
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "days": 3,
+      "best_rank": 2,
+      "gained": 2170,
+      "stars": 10844,
+      "language": "JavaScript",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-25",
+          9539
+        ],
+        [
+          "2026-12-26",
+          10273
+        ],
+        [
+          "2026-12-27",
+          10844
+        ]
+      ],
+      "rank": 89
     },
     {
       "full_name": "addyosmani/agent-skills",
@@ -4098,7 +4184,7 @@
           116785
         ]
       ],
-      "rank": 88
+      "rank": 90
     },
     {
       "full_name": "pollen-robotics/microduck",
@@ -4127,7 +4213,7 @@
           12486
         ]
       ],
-      "rank": 89
+      "rank": 91
     },
     {
       "full_name": "homeassistant-ai/ha-mcp",
@@ -4159,7 +4245,7 @@
           7484
         ]
       ],
-      "rank": 90
+      "rank": 92
     },
     {
       "full_name": "google-gemini/gemini-skills",
@@ -4191,7 +4277,7 @@
           7147
         ]
       ],
-      "rank": 91
+      "rank": 93
     },
     {
       "full_name": "openai/codex-security",
@@ -4222,7 +4308,7 @@
           13214
         ]
       ],
-      "rank": 92
+      "rank": 94
     },
     {
       "full_name": "jesdga95/basalt",
@@ -4253,38 +4339,7 @@
           4801
         ]
       ],
-      "rank": 93
-    },
-    {
-      "full_name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "days": 3,
-      "best_rank": 1,
-      "gained": 1432,
-      "stars": 18328,
-      "language": "Python",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "description_zh": "",
-      "categories": [
-        "ai"
-      ],
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-11-05",
-          12632
-        ],
-        [
-          "2026-12-25",
-          17144
-        ],
-        [
-          "2026-12-26",
-          18328
-        ]
-      ],
-      "rank": 94
+      "rank": 95
     },
     {
       "full_name": "ruvnet/RuView",
@@ -4313,7 +4368,7 @@
           110151
         ]
       ],
-      "rank": 95
+      "rank": 96
     },
     {
       "full_name": "commaai/openpilot",
@@ -4342,7 +4397,7 @@
           66234
         ]
       ],
-      "rank": 96
+      "rank": 97
     },
     {
       "full_name": "Alishahryar1/free-claude-code",
@@ -4373,7 +4428,7 @@
           79614
         ]
       ],
-      "rank": 97
+      "rank": 98
     },
     {
       "full_name": "NVIDIA/SkillEvaluator",
@@ -4405,7 +4460,7 @@
           3834
         ]
       ],
-      "rank": 98
+      "rank": 99
     },
     {
       "full_name": "earendil-works/pi",
@@ -4437,7 +4492,7 @@
           129478
         ]
       ],
-      "rank": 99
+      "rank": 100
     },
     {
       "full_name": "HKUDS/Vibe-Trading",
@@ -4468,7 +4523,7 @@
           42554
         ]
       ],
-      "rank": 100
+      "rank": 101
     },
     {
       "full_name": "getarcaneapp/arcane",
@@ -4497,7 +4552,7 @@
           9903
         ]
       ],
-      "rank": 101
+      "rank": 102
     },
     {
       "full_name": "anthropics/claude-quickstarts",
@@ -4528,7 +4583,7 @@
           20570
         ]
       ],
-      "rank": 102
+      "rank": 103
     },
     {
       "full_name": "google-deepmind/mujoco",
@@ -4557,7 +4612,7 @@
           17437
         ]
       ],
-      "rank": 103
+      "rank": 104
     },
     {
       "full_name": "Tencent/LoopForge",
@@ -4589,7 +4644,7 @@
           3433
         ]
       ],
-      "rank": 104
+      "rank": 105
     },
     {
       "full_name": "ranxianglei/billion-context",
@@ -4618,7 +4673,7 @@
           6428
         ]
       ],
-      "rank": 105
+      "rank": 106
     },
     {
       "full_name": "scenario-labs/skills",
@@ -4650,7 +4705,7 @@
           5797
         ]
       ],
-      "rank": 106
+      "rank": 107
     },
     {
       "full_name": "1jehuang/jcode",
@@ -4681,7 +4736,7 @@
           23782
         ]
       ],
-      "rank": 107
+      "rank": 108
     },
     {
       "full_name": "php/php-src",
@@ -4710,7 +4765,7 @@
           41996
         ]
       ],
-      "rank": 108
+      "rank": 109
     },
     {
       "full_name": "HiveForensics-AI/knolo-core",
@@ -4742,7 +4797,7 @@
           1246
         ]
       ],
-      "rank": 109
+      "rank": 110
     },
     {
       "full_name": "aquasecurity/trivy",
@@ -4771,7 +4826,7 @@
           41125
         ]
       ],
-      "rank": 110
+      "rank": 111
     },
     {
       "full_name": "jundot/omlx",
@@ -4802,7 +4857,7 @@
           25088
         ]
       ],
-      "rank": 111
+      "rank": 112
     },
     {
       "full_name": "prometheus/prometheus",
@@ -4831,7 +4886,7 @@
           68480
         ]
       ],
-      "rank": 112
+      "rank": 113
     },
     {
       "full_name": "nodejs/node",
@@ -4860,7 +4915,7 @@
           123791
         ]
       ],
-      "rank": 113
+      "rank": 114
     },
     {
       "full_name": "hindsightai/hindsight",
@@ -4887,7 +4942,7 @@
           70304
         ]
       ],
-      "rank": 114
+      "rank": 115
     },
     {
       "full_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -4912,7 +4967,7 @@
           7392
         ]
       ],
-      "rank": 115
+      "rank": 116
     },
     {
       "full_name": "XiaomingX/ai-money-maker-handbook",
@@ -4939,7 +4994,7 @@
           11833
         ]
       ],
-      "rank": 116
+      "rank": 117
     },
     {
       "full_name": "NVIDIA/OpenShell",
@@ -4967,7 +5022,7 @@
           19519
         ]
       ],
-      "rank": 117
+      "rank": 118
     },
     {
       "full_name": "NVIDIA/garak",
@@ -4994,7 +5049,7 @@
           12601
         ]
       ],
-      "rank": 118
+      "rank": 119
     },
     {
       "full_name": "anomalyco/hex",
@@ -5019,7 +5074,7 @@
           4690
         ]
       ],
-      "rank": 119
+      "rank": 120
     },
     {
       "full_name": "JustVugg/colibri",
@@ -5044,33 +5099,6 @@
         [
           "2026-11-04",
           47343
-        ]
-      ],
-      "rank": 120
-    },
-    {
-      "full_name": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "days": 2,
-      "best_rank": 2,
-      "gained": 1430,
-      "stars": 10273,
-      "language": "JavaScript",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
-      "categories": [
-        "ai"
-      ],
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-12-25",
-          9539
-        ],
-        [
-          "2026-12-26",
-          10273
         ]
       ],
       "rank": 121
@@ -5550,6 +5578,33 @@
       "rank": 139
     },
     {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "days": 2,
+      "best_rank": 2,
+      "gained": 654,
+      "stars": 8143,
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description_zh": "",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-26",
+          7494
+        ],
+        [
+          "2026-12-27",
+          8143
+        ]
+      ],
+      "rank": 140
+    },
+    {
       "full_name": "MiniMax-AI/minimax-code",
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "days": 2,
@@ -5574,7 +5629,7 @@
           3214
         ]
       ],
-      "rank": 140
+      "rank": 141
     },
     {
       "full_name": "hyprwm/Hyprland",
@@ -5599,7 +5654,7 @@
           40031
         ]
       ],
-      "rank": 141
+      "rank": 142
     },
     {
       "full_name": "ArnasDon/wacrm",
@@ -5624,7 +5679,7 @@
           3672
         ]
       ],
-      "rank": 142
+      "rank": 143
     },
     {
       "full_name": "astral-sh/ruff",
@@ -5649,7 +5704,7 @@
           51007
         ]
       ],
-      "rank": 143
+      "rank": 144
     },
     {
       "full_name": "kornia/kornia",
@@ -5676,7 +5731,7 @@
           12188
         ]
       ],
-      "rank": 144
+      "rank": 145
     },
     {
       "full_name": "DeanChensj/jiangshan-map",
@@ -5701,7 +5756,7 @@
           8130
         ]
       ],
-      "rank": 145
+      "rank": 146
     },
     {
       "full_name": "louislam/uptime-kuma",
@@ -5726,7 +5781,7 @@
           94297
         ]
       ],
-      "rank": 146
+      "rank": 147
     },
     {
       "full_name": "Usagi-org/ai-goofish-monitor",
@@ -5753,7 +5808,7 @@
           17787
         ]
       ],
-      "rank": 147
+      "rank": 148
     },
     {
       "full_name": "dsx-ai-factory/nvke",
@@ -5780,7 +5835,7 @@
           908
         ]
       ],
-      "rank": 148
+      "rank": 149
     },
     {
       "full_name": "n8n-io/n8n",
@@ -5807,7 +5862,7 @@
           215206
         ]
       ],
-      "rank": 149
+      "rank": 150
     },
     {
       "full_name": "gofiber/fiber",
@@ -5832,7 +5887,7 @@
           41007
         ]
       ],
-      "rank": 150
+      "rank": 151
     },
     {
       "full_name": "SnailSploit/Claude-Red",
@@ -5859,7 +5914,7 @@
           13050
         ]
       ],
-      "rank": 151
+      "rank": 152
     },
     {
       "full_name": "pydantic/monty",
@@ -5886,7 +5941,7 @@
           10276
         ]
       ],
-      "rank": 152
+      "rank": 153
     },
     {
       "full_name": "weave-os/router",
@@ -5914,7 +5969,7 @@
           6151
         ]
       ],
-      "rank": 153
+      "rank": 154
     },
     {
       "full_name": "ggml-org/llama.cpp",
@@ -5941,7 +5996,7 @@
           137708
         ]
       ],
-      "rank": 154
+      "rank": 155
     },
     {
       "full_name": "BerriAI/litellm",
@@ -5968,7 +6023,7 @@
           66087
         ]
       ],
-      "rank": 155
+      "rank": 156
     },
     {
       "full_name": "NVIDIA/physicsnemo",
@@ -5995,7 +6050,7 @@
           4154
         ]
       ],
-      "rank": 156
+      "rank": 157
     },
     {
       "full_name": "nvm-sh/nvm",
@@ -6020,7 +6075,7 @@
           96176
         ]
       ],
-      "rank": 157
+      "rank": 158
     },
     {
       "full_name": "antirez/ds4",
@@ -6047,7 +6102,7 @@
           25095
         ]
       ],
-      "rank": 158
+      "rank": 159
     },
     {
       "full_name": "ravindu644/Droidspaces-OSS",
@@ -6072,7 +6127,7 @@
           3164
         ]
       ],
-      "rank": 159
+      "rank": 160
     },
     {
       "full_name": "appwrite/appwrite",
@@ -6099,7 +6154,7 @@
           59264
         ]
       ],
-      "rank": 160
+      "rank": 161
     },
     {
       "full_name": "elastic/elasticsearch",
@@ -6124,7 +6179,7 @@
           79340
         ]
       ],
-      "rank": 161
+      "rank": 162
     },
     {
       "full_name": "forcedotcom/sf-skills",
@@ -6152,7 +6207,7 @@
           1442
         ]
       ],
-      "rank": 162
+      "rank": 163
     },
     {
       "full_name": "QwenLM/qwen-code",
@@ -6180,7 +6235,7 @@
           30396
         ]
       ],
-      "rank": 163
+      "rank": 164
     },
     {
       "full_name": "macro-inc/macro",
@@ -6208,7 +6263,7 @@
           5902
         ]
       ],
-      "rank": 164
+      "rank": 165
     },
     {
       "full_name": "expo/skills",
@@ -6236,7 +6291,7 @@
           3914
         ]
       ],
-      "rank": 165
+      "rank": 166
     },
     {
       "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -6261,7 +6316,7 @@
           2145
         ]
       ],
-      "rank": 166
+      "rank": 167
     },
     {
       "full_name": "Universidade-Livre/ciencia-da-computacao",
@@ -6286,7 +6341,7 @@
           21348
         ]
       ],
-      "rank": 167
+      "rank": 168
     },
     {
       "full_name": "ashhart/TensorFold",
@@ -6313,7 +6368,7 @@
           2184
         ]
       ],
-      "rank": 168
+      "rank": 169
     },
     {
       "full_name": "mlflow/mlflow",
@@ -6341,7 +6396,7 @@
           30365
         ]
       ],
-      "rank": 169
+      "rank": 170
     },
     {
       "full_name": "MervinPraison/PraisonAI",
@@ -6369,7 +6424,7 @@
           10147
         ]
       ],
-      "rank": 170
+      "rank": 171
     },
     {
       "full_name": "solidjs/solid",
@@ -6394,7 +6449,7 @@
           37221
         ]
       ],
-      "rank": 171
+      "rank": 172
     },
     {
       "full_name": "vllm-project/vllm-ascend",
@@ -6421,7 +6476,7 @@
           3524
         ]
       ],
-      "rank": 172
+      "rank": 173
     },
     {
       "full_name": "stablyai/orca",
@@ -6444,7 +6499,7 @@
           211388
         ]
       ],
-      "rank": 173
+      "rank": 174
     },
     {
       "full_name": "ccch1mneyyy/dsh-Go",
@@ -6467,7 +6522,7 @@
           78040
         ]
       ],
-      "rank": 174
+      "rank": 175
     },
     {
       "full_name": "lukasz-madon/awesome-remote-job",
@@ -6488,7 +6543,7 @@
           54852
         ]
       ],
-      "rank": 175
+      "rank": 176
     },
     {
       "full_name": "hmjz100/LinkSwift",
@@ -6509,7 +6564,7 @@
           35214
         ]
       ],
-      "rank": 176
+      "rank": 177
     },
     {
       "full_name": "VoltAgent/awesome-design-md",
@@ -6532,7 +6587,7 @@
           135046
         ]
       ],
-      "rank": 177
+      "rank": 178
     },
     {
       "full_name": "BaaRai/ARTEX",
@@ -6556,7 +6611,7 @@
           38588
         ]
       ],
-      "rank": 178
+      "rank": 179
     },
     {
       "full_name": "Graphify-Labs/graphify",
@@ -6579,7 +6634,7 @@
           132319
         ]
       ],
-      "rank": 179
+      "rank": 180
     },
     {
       "full_name": "patchy631/ai-engineering-hub",
@@ -6603,7 +6658,7 @@
           40423
         ]
       ],
-      "rank": 180
+      "rank": 181
     },
     {
       "full_name": "PurpleDoubleD/locally-uncensored",
@@ -6627,7 +6682,7 @@
           6848
         ]
       ],
-      "rank": 181
+      "rank": 182
     },
     {
       "full_name": "Orkas-AI/Orkas",
@@ -6651,7 +6706,52 @@
           6556
         ]
       ],
-      "rank": 182
+      "rank": 183
+    },
+    {
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "days": 1,
+      "best_rank": 13,
+      "gained": 930,
+      "stars": 6377,
+      "language": "JavaScript",
+      "description": "收录某些奇怪的视频。",
+      "description_zh": "",
+      "categories": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          6377
+        ]
+      ],
+      "rank": 184
+    },
+    {
+      "full_name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "days": 1,
+      "best_rank": 10,
+      "gained": 906,
+      "stars": 6544,
+      "language": "Python",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "description_zh": "",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          6544
+        ]
+      ],
+      "rank": 185
     },
     {
       "full_name": "github/spec-kit",
@@ -6672,7 +6772,7 @@
           147425
         ]
       ],
-      "rank": 183
+      "rank": 186
     },
     {
       "full_name": "Panniantong/Agent-Reach",
@@ -6696,7 +6796,7 @@
           103817
         ]
       ],
-      "rank": 184
+      "rank": 187
     },
     {
       "full_name": "tt-a1i/archify",
@@ -6720,7 +6820,7 @@
           105986
         ]
       ],
-      "rank": 185
+      "rank": 188
     },
     {
       "full_name": "supabase/supabase",
@@ -6743,7 +6843,7 @@
           113280
         ]
       ],
-      "rank": 186
+      "rank": 189
     },
     {
       "full_name": "multica-ai/andrej-karpathy-skills",
@@ -6766,7 +6866,7 @@
           224758
         ]
       ],
-      "rank": 187
+      "rank": 190
     },
     {
       "full_name": "harry0703/MoneyPrinterTurbo",
@@ -6789,7 +6889,7 @@
           139184
         ]
       ],
-      "rank": 188
+      "rank": 191
     },
     {
       "full_name": "xtool-org/xtool",
@@ -6810,7 +6910,7 @@
           17215
         ]
       ],
-      "rank": 189
+      "rank": 192
     },
     {
       "full_name": "vorssaint/vorssaint-utils",
@@ -6831,7 +6931,7 @@
           31982
         ]
       ],
-      "rank": 190
+      "rank": 193
     },
     {
       "full_name": "beenuar/AiSOC",
@@ -6855,7 +6955,7 @@
           6321
         ]
       ],
-      "rank": 191
+      "rank": 194
     },
     {
       "full_name": "anthropics/sandbox-runtime",
@@ -6876,7 +6976,7 @@
           8444
         ]
       ],
-      "rank": 192
+      "rank": 195
     },
     {
       "full_name": "paperclipai/paperclip",
@@ -6899,7 +6999,7 @@
           110519
         ]
       ],
-      "rank": 193
+      "rank": 196
     },
     {
       "full_name": "kajisho5/ffmpeg-skill",
@@ -6923,7 +7023,7 @@
           7114
         ]
       ],
-      "rank": 194
+      "rank": 197
     },
     {
       "full_name": "shadcn/improve",
@@ -6944,7 +7044,7 @@
           11089
         ]
       ],
-      "rank": 195
+      "rank": 198
     },
     {
       "full_name": "FareedKhan-dev/kimi-k3-in-c",
@@ -6967,7 +7067,7 @@
           10434
         ]
       ],
-      "rank": 196
+      "rank": 199
     },
     {
       "full_name": "bregman-arie/devops-exercises",
@@ -6988,7 +7088,7 @@
           86062
         ]
       ],
-      "rank": 197
+      "rank": 200
     },
     {
       "full_name": "armanlife/arman-vpn-client",
@@ -7009,7 +7109,7 @@
           2560
         ]
       ],
-      "rank": 198
+      "rank": 201
     },
     {
       "full_name": "cjpais/Handy",
@@ -7030,7 +7130,7 @@
           36702
         ]
       ],
-      "rank": 199
+      "rank": 202
     },
     {
       "full_name": "public-apis/public-apis",
@@ -7051,7 +7151,7 @@
           494811
         ]
       ],
-      "rank": 200
+      "rank": 203
     },
     {
       "full_name": "karpathy/nanochat",
@@ -7072,7 +7172,7 @@
           59994
         ]
       ],
-      "rank": 201
+      "rank": 204
     },
     {
       "full_name": "microsoft/vscode",
@@ -7093,7 +7193,7 @@
           195057
         ]
       ],
-      "rank": 202
+      "rank": 205
     },
     {
       "full_name": "0x4m4/hexstrike-ai",
@@ -7117,7 +7217,7 @@
           15807
         ]
       ],
-      "rank": 203
+      "rank": 206
     },
     {
       "full_name": "Gamer92000/echo-dot-assist",
@@ -7138,7 +7238,7 @@
           3820
         ]
       ],
-      "rank": 204
+      "rank": 207
     },
     {
       "full_name": "The-PR-Agent/pr-agent",
@@ -7161,7 +7261,7 @@
           14865
         ]
       ],
-      "rank": 205
+      "rank": 208
     },
     {
       "full_name": "flectar/mail",
@@ -7182,7 +7282,7 @@
           3374
         ]
       ],
-      "rank": 206
+      "rank": 209
     },
     {
       "full_name": "martin-olivier/airgorah",
@@ -7203,7 +7303,7 @@
           5960
         ]
       ],
-      "rank": 207
+      "rank": 210
     },
     {
       "full_name": "jquery/jquery",
@@ -7224,7 +7324,7 @@
           60037
         ]
       ],
-      "rank": 208
+      "rank": 211
     },
     {
       "full_name": "astral-sh/uv",
@@ -7245,7 +7345,7 @@
           92284
         ]
       ],
-      "rank": 209
+      "rank": 212
     },
     {
       "full_name": "tailscale/tailcat",
@@ -7266,7 +7366,30 @@
           9528
         ]
       ],
-      "rank": 210
+      "rank": 213
+    },
+    {
+      "full_name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "days": 1,
+      "best_rank": 6,
+      "gained": 253,
+      "stars": 11051,
+      "language": "TypeScript",
+      "description": "",
+      "description_zh": "",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          11051
+        ]
+      ],
+      "rank": 214
     },
     {
       "full_name": "alchaincyf/huashu-design",
@@ -7290,7 +7413,7 @@
           27022
         ]
       ],
-      "rank": 211
+      "rank": 215
     },
     {
       "full_name": "react/react",
@@ -7311,7 +7434,7 @@
           252283
         ]
       ],
-      "rank": 212
+      "rank": 216
     },
     {
       "full_name": "JuliusBrussee/caveman",
@@ -7334,7 +7457,7 @@
           120130
         ]
       ],
-      "rank": 213
+      "rank": 217
     },
     {
       "full_name": "jbiaojerry/ebook-treasure-chest",
@@ -7355,7 +7478,7 @@
           22694
         ]
       ],
-      "rank": 214
+      "rank": 218
     },
     {
       "full_name": "microsoft/VibeVoice",
@@ -7378,7 +7501,7 @@
           56105
         ]
       ],
-      "rank": 215
+      "rank": 219
     },
     {
       "full_name": "avelino/awesome-go",
@@ -7399,7 +7522,7 @@
           198360
         ]
       ],
-      "rank": 216
+      "rank": 220
     },
     {
       "full_name": "rohitg00/ai-engineering-from-scratch",
@@ -7422,7 +7545,7 @@
           82665
         ]
       ],
-      "rank": 217
+      "rank": 221
     },
     {
       "full_name": "pookjw/HermesEnabler",
@@ -7443,7 +7566,7 @@
           1607
         ]
       ],
-      "rank": 218
+      "rank": 222
     },
     {
       "full_name": "garrytan/gbrain",
@@ -7466,7 +7589,7 @@
           32275
         ]
       ],
-      "rank": 219
+      "rank": 223
     },
     {
       "full_name": "NVIDIA/SkillSpector",
@@ -7490,7 +7613,28 @@
           22316
         ]
       ],
-      "rank": 220
+      "rank": 224
+    },
+    {
+      "full_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "days": 1,
+      "best_rank": 4,
+      "gained": 207,
+      "stars": 15399,
+      "language": "C++",
+      "description": "Google's Operations Research tools:",
+      "description_zh": "",
+      "categories": [],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          15399
+        ]
+      ],
+      "rank": 225
     },
     {
       "full_name": "AgriciDaniel/claude-seo",
@@ -7514,7 +7658,7 @@
           21015
         ]
       ],
-      "rank": 221
+      "rank": 226
     },
     {
       "full_name": "rust-lang/rust",
@@ -7535,7 +7679,7 @@
           121493
         ]
       ],
-      "rank": 222
+      "rank": 227
     },
     {
       "full_name": "tokio-rs/topcoat",
@@ -7556,7 +7700,7 @@
           6906
         ]
       ],
-      "rank": 223
+      "rank": 228
     },
     {
       "full_name": "mbillow/localthings",
@@ -7577,7 +7721,7 @@
           1085
         ]
       ],
-      "rank": 224
+      "rank": 229
     },
     {
       "full_name": "ConardLi/garden-skills",
@@ -7598,7 +7742,7 @@
           14247
         ]
       ],
-      "rank": 225
+      "rank": 230
     },
     {
       "full_name": "KKKKhazix/khazix-skills",
@@ -7622,7 +7766,7 @@
           23342
         ]
       ],
-      "rank": 226
+      "rank": 231
     },
     {
       "full_name": "jamwithai/production-agentic-rag-course",
@@ -7646,7 +7790,7 @@
           10986
         ]
       ],
-      "rank": 227
+      "rank": 232
     },
     {
       "full_name": "Genymobile/scrcpy",
@@ -7667,7 +7811,7 @@
           157471
         ]
       ],
-      "rank": 228
+      "rank": 233
     },
     {
       "full_name": "HuskerMinion/techo5",
@@ -7688,7 +7832,30 @@
           1802
         ]
       ],
-      "rank": 229
+      "rank": 234
+    },
+    {
+      "full_name": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "days": 1,
+      "best_rank": 15,
+      "gained": 157,
+      "stars": 9342,
+      "language": "TypeScript",
+      "description": "Web UI for the pi coding agent",
+      "description_zh": "",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          9342
+        ]
+      ],
+      "rank": 235
     },
     {
       "full_name": "coollabsio/coolify",
@@ -7709,7 +7876,7 @@
           64486
         ]
       ],
-      "rank": 230
+      "rank": 236
     },
     {
       "full_name": "OpenBMB/VoxCPM",
@@ -7730,7 +7897,7 @@
           40299
         ]
       ],
-      "rank": 231
+      "rank": 237
     },
     {
       "full_name": "mrdoob/three.js",
@@ -7751,7 +7918,7 @@
           122370
         ]
       ],
-      "rank": 232
+      "rank": 238
     },
     {
       "full_name": "xiaolai/the-craft-of-selfteaching",
@@ -7772,30 +7939,7 @@
           18619
         ]
       ],
-      "rank": 233
-    },
-    {
-      "full_name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "days": 1,
-      "best_rank": 14,
-      "gained": 142,
-      "stars": 7494,
-      "language": "Python",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "description_zh": "",
-      "categories": [
-        "agent"
-      ],
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "history": [
-        [
-          "2026-12-26",
-          7494
-        ]
-      ],
-      "rank": 234
+      "rank": 239
     },
     {
       "full_name": "rails/rails",
@@ -7816,7 +7960,7 @@
           59043
         ]
       ],
-      "rank": 235
+      "rank": 240
     },
     {
       "full_name": "angular/angular",
@@ -7837,7 +7981,7 @@
           101399
         ]
       ],
-      "rank": 236
+      "rank": 241
     },
     {
       "full_name": "nushell/nushell",
@@ -7858,7 +8002,7 @@
           41004
         ]
       ],
-      "rank": 237
+      "rank": 242
     },
     {
       "full_name": "ruvnet/ruflo",
@@ -7882,7 +8026,7 @@
           83578
         ]
       ],
-      "rank": 238
+      "rank": 243
     },
     {
       "full_name": "etcd-io/etcd",
@@ -7903,7 +8047,7 @@
           52628
         ]
       ],
-      "rank": 239
+      "rank": 244
     },
     {
       "full_name": "seemoo-lab/openhaystack",
@@ -7924,7 +8068,7 @@
           14995
         ]
       ],
-      "rank": 240
+      "rank": 245
     },
     {
       "full_name": "symfony/symfony",
@@ -7945,7 +8089,7 @@
           31455
         ]
       ],
-      "rank": 241
+      "rank": 246
     },
     {
       "full_name": "Jakubantalik/transitions.dev",
@@ -7968,7 +8112,7 @@
           7552
         ]
       ],
-      "rank": 242
+      "rank": 247
     },
     {
       "full_name": "f/prompts.chat",
@@ -7989,7 +8133,7 @@
           181250
         ]
       ],
-      "rank": 243
+      "rank": 248
     },
     {
       "full_name": "tailwindlabs/tailwindcss",
@@ -8010,7 +8154,7 @@
           98524
         ]
       ],
-      "rank": 244
+      "rank": 249
     },
     {
       "full_name": "THU-MAIC/OpenMAIC",
@@ -8033,7 +8177,7 @@
           42233
         ]
       ],
-      "rank": 245
+      "rank": 250
     },
     {
       "full_name": "Meloong-Git/PCL",
@@ -8054,7 +8198,7 @@
           8547
         ]
       ],
-      "rank": 246
+      "rank": 251
     },
     {
       "full_name": "openai/skills",
@@ -8077,7 +8221,7 @@
           29634
         ]
       ],
-      "rank": 247
+      "rank": 252
     },
     {
       "full_name": "MichaelCade/90DaysOfDevOps",
@@ -8098,7 +8242,7 @@
           30536
         ]
       ],
-      "rank": 248
+      "rank": 253
     },
     {
       "full_name": "block/buzz",
@@ -8119,7 +8263,7 @@
           37331
         ]
       ],
-      "rank": 249
+      "rank": 254
     },
     {
       "full_name": "fastapi/fastapi",
@@ -8140,7 +8284,7 @@
           103422
         ]
       ],
-      "rank": 250
+      "rank": 255
     },
     {
       "full_name": "spotify/portal-ai-plugins",
@@ -8163,7 +8307,7 @@
           3082
         ]
       ],
-      "rank": 251
+      "rank": 256
     },
     {
       "full_name": "ccch1mneyyy/dsh-TUI",
@@ -8184,7 +8328,54 @@
           9709
         ]
       ],
-      "rank": 252
+      "rank": 257
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "days": 1,
+      "best_rank": 14,
+      "gained": 71,
+      "stars": 86446,
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          86446
+        ]
+      ],
+      "rank": 258
+    },
+    {
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "days": 1,
+      "best_rank": 11,
+      "gained": 71,
+      "stars": 7351,
+      "language": "Python",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "description_zh": "",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "history": [
+        [
+          "2026-12-27",
+          7351
+        ]
+      ],
+      "rank": 259
     },
     {
       "full_name": "openai/openai-cookbook",
@@ -8207,7 +8398,7 @@
           77932
         ]
       ],
-      "rank": 253
+      "rank": 260
     },
     {
       "full_name": "unitycatalog/unitycatalog",
@@ -8230,7 +8421,7 @@
           4070
         ]
       ],
-      "rank": 254
+      "rank": 261
     },
     {
       "full_name": "antoniaci/blackbird",
@@ -8251,7 +8442,7 @@
           10554
         ]
       ],
-      "rank": 255
+      "rank": 262
     },
     {
       "full_name": "vllm-project/vllm",
@@ -8274,7 +8465,7 @@
           99454
         ]
       ],
-      "rank": 256
+      "rank": 263
     },
     {
       "full_name": "punkpeye/awesome-mcp-servers",
@@ -8297,7 +8488,7 @@
           98111
         ]
       ],
-      "rank": 257
+      "rank": 264
     },
     {
       "full_name": "TheAlgorithms/Java",
@@ -8318,7 +8509,7 @@
           67108
         ]
       ],
-      "rank": 258
+      "rank": 265
     },
     {
       "full_name": "golang/go",
@@ -8339,7 +8530,7 @@
           138435
         ]
       ],
-      "rank": 259
+      "rank": 266
     },
     {
       "full_name": "google-gemini/gemini-cli",
@@ -8363,7 +8554,7 @@
           108105
         ]
       ],
-      "rank": 260
+      "rank": 267
     },
     {
       "full_name": "ggml-org/ggml",
@@ -8384,7 +8575,7 @@
           15965
         ]
       ],
-      "rank": 261
+      "rank": 268
     },
     {
       "full_name": "vitejs/vite",
@@ -8405,7 +8596,7 @@
           84841
         ]
       ],
-      "rank": 262
+      "rank": 269
     },
     {
       "full_name": "qbittorrent/qBittorrent",
@@ -8426,7 +8617,7 @@
           42478
         ]
       ],
-      "rank": 263
+      "rank": 270
     },
     {
       "full_name": "mpv-player/mpv",
@@ -8447,7 +8638,7 @@
           37908
         ]
       ],
-      "rank": 264
+      "rank": 271
     },
     {
       "full_name": "x119/OpenIHU",
@@ -8468,7 +8659,7 @@
           256
         ]
       ],
-      "rank": 265
+      "rank": 272
     },
     {
       "full_name": "pydantic/pydantic",
@@ -8489,7 +8680,7 @@
           30242
         ]
       ],
-      "rank": 266
+      "rank": 273
     },
     {
       "full_name": "grafana/loki",
@@ -8510,7 +8701,7 @@
           29601
         ]
       ],
-      "rank": 267
+      "rank": 274
     },
     {
       "full_name": "zeux/meshoptimizer",
@@ -8531,7 +8722,7 @@
           9383
         ]
       ],
-      "rank": 268
+      "rank": 275
     },
     {
       "full_name": "openssl/openssl",
@@ -8552,7 +8743,7 @@
           31315
         ]
       ],
-      "rank": 269
+      "rank": 276
     },
     {
       "full_name": "goharbor/harbor",
@@ -8573,7 +8764,7 @@
           30134
         ]
       ],
-      "rank": 270
+      "rank": 277
     },
     {
       "full_name": "helm/helm",
@@ -8594,7 +8785,7 @@
           30804
         ]
       ],
-      "rank": 271
+      "rank": 278
     },
     {
       "full_name": "keycloak/keycloak",
@@ -8615,7 +8806,7 @@
           38642
         ]
       ],
-      "rank": 272
+      "rank": 279
     },
     {
       "full_name": "lz4/lz4",
@@ -8636,7 +8827,7 @@
           12428
         ]
       ],
-      "rank": 273
+      "rank": 280
     },
     {
       "full_name": "twbs/bootstrap",
@@ -8657,7 +8848,7 @@
           175452
         ]
       ],
-      "rank": 274
+      "rank": 281
     },
     {
       "full_name": "prettier/prettier",
@@ -8678,7 +8869,7 @@
           52790
         ]
       ],
-      "rank": 275
+      "rank": 282
     },
     {
       "full_name": "apache/kafka",
@@ -8699,7 +8890,7 @@
           34481
         ]
       ],
-      "rank": 276
+      "rank": 283
     },
     {
       "full_name": "electron/electron",
@@ -8720,7 +8911,7 @@
           124552
         ]
       ],
-      "rank": 277
+      "rank": 284
     },
     {
       "full_name": "figma/mcp-server-guide",
@@ -8743,7 +8934,7 @@
           2429
         ]
       ],
-      "rank": 278
+      "rank": 285
     },
     {
       "full_name": "gohugoio/hugo",
@@ -8764,7 +8955,7 @@
           90935
         ]
       ],
-      "rank": 279
+      "rank": 286
     },
     {
       "full_name": "rancher/rancher",
@@ -8785,7 +8976,7 @@
           26279
         ]
       ],
-      "rank": 280
+      "rank": 287
     },
     {
       "full_name": "aws/agent-toolkit-for-aws",
@@ -8809,7 +9000,7 @@
           3156
         ]
       ],
-      "rank": 281
+      "rank": 288
     },
     {
       "full_name": "fluxcd/flux2",
@@ -8830,7 +9021,7 @@
           8773
         ]
       ],
-      "rank": 282
+      "rank": 289
     },
     {
       "full_name": "mongodb/mongo",
@@ -8851,7 +9042,7 @@
           28804
         ]
       ],
-      "rank": 283
+      "rank": 290
     },
     {
       "full_name": "dmlc/xgboost",
@@ -8872,7 +9063,7 @@
           29192
         ]
       ],
-      "rank": 284
+      "rank": 291
     },
     {
       "full_name": "eslint/eslint",
@@ -8893,7 +9084,7 @@
           27789
         ]
       ],
-      "rank": 285
+      "rank": 292
     },
     {
       "full_name": "evanw/esbuild",
@@ -8914,7 +9105,7 @@
           40346
         ]
       ],
-      "rank": 286
+      "rank": 293
     }
   ]
 }
