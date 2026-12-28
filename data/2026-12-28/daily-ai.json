@@ -1,0 +1,132 @@
+{
+  "period": "daily",
+  "category": "ai",
+  "fetched_at": "2026-12-28T04:19:10+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 21440,
+      "forks": 2860,
+      "stars_gained": 1579,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 127172,
+      "forks": 11513,
+      "stars_gained": 1913,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 8216,
+      "forks": 1162,
+      "stars_gained": 675,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 87428,
+      "forks": 7118,
+      "stars_gained": 963,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 11418,
+      "forks": 704,
+      "stars_gained": 504,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+      "rank": 5
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars": 116433,
+      "forks": 14125,
+      "stars_gained": 204,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "通过大规模弱监督实现鲁棒语音识别",
+      "rank": 6
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 1316,
+      "forks": 242,
+      "stars_gained": 227,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 1916,
+      "forks": 255,
+      "stars_gained": 58,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。",
+      "rank": 8
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "all",
-  "fetched_at": "2026-12-27T03:53:39+00:00",
+  "fetched_at": "2026-12-28T04:19:19+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 54020,
-      "forks": 19378,
-      "stars_gained": 32184,
+      "stars": 55279,
+      "forks": 19777,
+      "stars_gained": 31941,
       "categories": [
         "ai",
         "agent"
@@ -25,9 +25,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 10280,
-      "forks": 1780,
-      "stars_gained": 8035,
+      "stars": 10529,
+      "forks": 1822,
+      "stars_gained": 8194,
       "categories": [
         "ai"
       ],
@@ -35,25 +35,13 @@
     },
     {
       "trend_rank": 3,
-      "full_name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 50024,
-      "forks": 11420,
-      "stars_gained": 6959,
-      "categories": [],
-      "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
-    },
-    {
-      "trend_rank": 4,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 27313,
-      "forks": 2578,
-      "stars_gained": 8146,
+      "stars": 27504,
+      "forks": 2596,
+      "stars_gained": 8307,
       "categories": [
         "ai",
         "agent"
@@ -61,32 +49,44 @@
       "description_zh": ""
     },
     {
-      "trend_rank": 5,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 13279,
-      "forks": 1542,
-      "stars_gained": 4980,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "OpenAI 插件"
+      "trend_rank": 4,
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 50121,
+      "forks": 11460,
+      "stars_gained": 6906,
+      "categories": [],
+      "description_zh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 5,
       "full_name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 215469,
-      "forks": 14054,
-      "stars_gained": 76151,
+      "stars": 217751,
+      "forks": 14208,
+      "stars_gained": 75708,
       "categories": [
         "ai"
       ],
       "description_zh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13362,
+      "forks": 1549,
+      "stars_gained": 5056,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "OpenAI 插件"
     },
     {
       "trend_rank": 7,
@@ -94,9 +94,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 146857,
-      "forks": 15651,
-      "stars_gained": 17967,
+      "stars": 147359,
+      "forks": 15685,
+      "stars_gained": 18300,
       "categories": [
         "agent"
       ],
@@ -108,9 +108,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8326,
-      "forks": 818,
-      "stars_gained": 3548,
+      "stars": 8440,
+      "forks": 830,
+      "stars_gained": 3641,
       "categories": [
         "ai",
         "agent"
@@ -123,9 +123,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 44697,
-      "forks": 2946,
-      "stars_gained": 10371,
+      "stars": 44897,
+      "forks": 2958,
+      "stars_gained": 10519,
       "categories": [
         "ai",
         "agent"
@@ -138,9 +138,9 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 14220,
-      "forks": 1471,
-      "stars_gained": 5835,
+      "stars": 14387,
+      "forks": 1478,
+      "stars_gained": 5889,
       "categories": [
         "ai",
         "agent"
@@ -149,13 +149,27 @@
     },
     {
       "trend_rank": 11,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 82121,
+      "forks": 3413,
+      "stars_gained": 50250,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 12,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87889,
-      "forks": 7807,
-      "stars_gained": 12685,
+      "stars": 88187,
+      "forks": 7839,
+      "stars_gained": 12262,
       "categories": [
         "ai",
         "agent"
@@ -163,52 +177,26 @@
       "description_zh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。"
     },
     {
-      "trend_rank": 12,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 80236,
-      "forks": 3350,
-      "stars_gained": 48794,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": ""
-    },
-    {
       "trend_rank": 13,
-      "full_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 27969,
-      "forks": 3060,
-      "stars_gained": 8366,
-      "categories": [],
-      "description_zh": "光标插件规范和官方插件"
-    },
-    {
-      "trend_rank": 14,
       "full_name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 26898,
-      "forks": 1754,
-      "stars_gained": 10996,
+      "stars": 27449,
+      "forks": 1787,
+      "stars_gained": 11767,
       "categories": [],
       "description_zh": "生成式 UI 的开放标准"
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 14,
       "full_name": "wondelai/skills",
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 4147,
-      "forks": 405,
-      "stars_gained": 1270,
+      "stars": 4326,
+      "forks": 416,
+      "stars_gained": 1411,
       "categories": [
         "ai",
         "agent"
@@ -216,76 +204,98 @@
       "description_zh": "用知名书籍的方法解决业务、设计和代码问题。 67 个代理技能，其中 14 个指导项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。"
     },
     {
-      "trend_rank": 16,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 41101,
-      "forks": 3545,
-      "stars_gained": 17677,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于漏洞挖掘和外部红队工作的Claude Code技能包——88项技能、17个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。"
+      "trend_rank": 15,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 28135,
+      "forks": 3081,
+      "stars_gained": 8280,
+      "categories": [],
+      "description_zh": "光标插件规范和官方插件"
     },
     {
-      "trend_rank": 17,
+      "trend_rank": 16,
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 85365,
-      "forks": 8016,
-      "stars_gained": 5253,
+      "stars": 85479,
+      "forks": 8030,
+      "stars_gained": 5318,
       "categories": [
         "ai"
       ],
-      "description_zh": ""
+      "description_zh": "在本地运行和训练法学硕士和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
     },
     {
-      "trend_rank": 18,
-      "full_name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 25302,
-      "forks": 3107,
-      "stars_gained": 8704,
+      "trend_rank": 17,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76464,
+      "forks": 7377,
+      "stars_gained": 7088,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": ""
+      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
     },
     {
-      "trend_rank": 19,
+      "trend_rank": 18,
       "full_name": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 26371,
-      "forks": 2546,
-      "stars_gained": 2463,
+      "stars": 26436,
+      "forks": 2556,
+      "stars_gained": 2458,
       "categories": [
         "ai"
       ],
       "description_zh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
     },
     {
-      "trend_rank": 20,
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 76199,
-      "forks": 7359,
-      "stars_gained": 6823,
+      "trend_rank": 19,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55506,
+      "forks": 7948,
+      "stars_gained": 5057,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
+      "description_zh": "超过 4,009 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+    },
+    {
+      "trend_rank": 20,
+      "full_name": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "stars": 21113,
+      "forks": 3042,
+      "stars_gained": 2057,
+      "categories": [],
+      "description_zh": "Wan：开放且先进的大规模视频生成模型"
+    },
+    {
+      "trend_rank": 21,
+      "full_name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars": 123086,
+      "forks": 37569,
+      "stars_gained": 3584,
+      "categories": [],
+      "description_zh": "JavaScript 3D 库。"
     }
   ]
 }

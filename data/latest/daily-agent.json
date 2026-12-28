@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "category": "agent",
-  "fetched_at": "2026-12-27T03:53:33+00:00",
+  "fetched_at": "2026-12-28T04:19:10+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
@@ -10,91 +10,92 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 8143,
-      "forks": 774,
-      "stars_gained": 512,
+      "stars": 9359,
+      "forks": 844,
+      "stars_gained": 770,
       "categories": [
         "agent"
       ],
-      "description_zh": "",
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
       "rank": 1
     },
     {
-      "trend_rank": 8,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 61955,
-      "forks": 4799,
-      "stars_gained": 433,
+      "trend_rank": 3,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 127172,
+      "forks": 11513,
+      "stars_gained": 1913,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
       "rank": 2
     },
     {
-      "trend_rank": 10,
-      "full_name": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "language": "Python",
-      "stars": 6544,
-      "forks": 804,
-      "stars_gained": 906,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "",
-      "rank": 3
-    },
-    {
-      "trend_rank": 12,
-      "full_name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 37880,
-      "forks": 2873,
-      "stars_gained": 183,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "完全可定制且可供代理使用的开源设计系统",
-      "rank": 4
-    },
-    {
-      "trend_rank": 14,
+      "trend_rank": 6,
       "full_name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 86446,
-      "forks": 7070,
-      "stars_gained": 71,
+      "stars": 87428,
+      "forks": 7118,
+      "stars_gained": 963,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "",
-      "rank": 5
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 3
     },
     {
-      "trend_rank": 15,
+      "trend_rank": 9,
+      "full_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 1316,
+      "forks": 242,
+      "stars_gained": 227,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 11,
       "full_name": "agegr/pi-web",
       "url": "https://github.com/agegr/pi-web",
       "description": "Web UI for the pi coding agent",
       "language": "TypeScript",
-      "stars": 9342,
-      "forks": 1421,
-      "stars_gained": 157,
+      "stars": 9600,
+      "forks": 1451,
+      "stars_gained": 200,
       "categories": [
         "agent"
       ],
-      "description_zh": "",
+      "description_zh": "pi 编码代理的 Web UI",
+      "rank": 5
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 1916,
+      "forks": 255,
+      "stars_gained": 58,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。",
       "rank": 6
     }
   ]
