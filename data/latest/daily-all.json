@@ -1,171 +1,87 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-28T04:19:10+00:00",
+  "fetched_at": "2026-12-29T05:37:11+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "stars": 21440,
-      "forks": 2860,
-      "stars_gained": 1579,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 2,
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 9359,
-      "forks": 844,
-      "stars_gained": 770,
+      "stars": 11321,
+      "forks": 950,
+      "stars_gained": 1492,
       "categories": [
         "agent"
       ],
       "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
     },
     {
-      "trend_rank": 3,
-      "full_name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "trend_rank": 2,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 127172,
-      "forks": 11513,
-      "stars_gained": 1913,
+      "stars": 22925,
+      "forks": 2987,
+      "stars_gained": 1853,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 4118,
+      "forks": 1780,
+      "stars_gained": 841,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。"
+      "description_zh": ""
     },
     {
       "trend_rank": 4,
-      "full_name": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 8216,
-      "forks": 1162,
-      "stars_gained": 675,
+      "stars": 28674,
+      "forks": 5035,
+      "stars_gained": 1546,
       "categories": [
-        "ai"
+        "agent"
       ],
-      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
+      "description_zh": "红队自主黑客代理"
     },
     {
       "trend_rank": 5,
-      "full_name": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "language": "C++",
-      "stars": 16079,
-      "forks": 2765,
-      "stars_gained": 649,
+      "full_name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": 8804,
+      "forks": 875,
+      "stars_gained": 680,
       "categories": [],
-      "description_zh": "谷歌的运筹学工具："
+      "description_zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。"
     },
     {
       "trend_rank": 6,
-      "full_name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "stars": 87428,
-      "forks": 7118,
-      "stars_gained": 963,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": 11418,
-      "forks": 704,
-      "stars_gained": 504,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本"
-    },
-    {
-      "trend_rank": 8,
-      "full_name": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "language": "Python",
-      "stars": 116433,
-      "forks": 14125,
-      "stars_gained": 204,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "通过大规模弱监督实现鲁棒语音识别"
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "language": "Python",
-      "stars": 1316,
-      "forks": 242,
-      "stars_gained": 227,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。"
-    },
-    {
-      "trend_rank": 10,
-      "full_name": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "language": "JavaScript",
-      "stars": 14953,
-      "forks": 1507,
-      "stars_gained": 1529,
-      "categories": [],
-      "description_zh": "我们正在从头开始重建和开源世界软件。"
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "description": "Web UI for the pi coding agent",
-      "language": "TypeScript",
-      "stars": 9600,
-      "forks": 1451,
-      "stars_gained": 200,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "pi 编码代理的 Web UI"
-    },
-    {
-      "trend_rank": 12,
       "full_name": "lusor-ai/lusor",
       "url": "https://github.com/lusor-ai/lusor",
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
-      "stars": 1916,
-      "forks": 255,
-      "stars_gained": 58,
+      "stars": 2780,
+      "forks": 410,
+      "stars_gained": 920,
       "categories": [
         "ai",
         "agent"
@@ -173,16 +89,75 @@
       "description_zh": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。"
     },
     {
-      "trend_rank": 13,
-      "full_name": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "language": "Python",
-      "stars": 8182,
-      "forks": 842,
-      "stars_gained": 230,
+      "trend_rank": 7,
+      "full_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 16667,
+      "forks": 2800,
+      "stars_gained": 605,
       "categories": [],
-      "description_zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。"
+      "description_zh": "谷歌的运筹学工具："
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 1831,
+      "forks": 293,
+      "stars_gained": 532,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 129017,
+      "forks": 11620,
+      "stars_gained": 2232,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 88573,
+      "forks": 7173,
+      "stars_gained": 1071,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 9091,
+      "forks": 1204,
+      "stars_gained": 910,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
     }
   ]
 }

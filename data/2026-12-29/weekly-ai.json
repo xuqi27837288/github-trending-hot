@@ -1,0 +1,130 @@
+{
+  "period": "weekly",
+  "category": "ai",
+  "fetched_at": "2026-12-29T05:37:15+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 22927,
+      "forks": 2987,
+      "stars_gained": 6163,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 14855,
+      "forks": 1396,
+      "stars_gained": 7825,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 13062,
+      "forks": 1368,
+      "stars_gained": 1672,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 15205,
+      "forks": 1106,
+      "stars_gained": 2923,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30797,
+      "forks": 6877,
+      "stars_gained": 1426,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 175027,
+      "forks": 18121,
+      "stars_gained": 8272,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55808,
+      "forks": 7984,
+      "stars_gained": 2473,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "4,028 多个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13671,
+      "forks": 1989,
+      "stars_gained": 2314,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "LLM漏洞扫描器",
+      "rank": 8
+    }
+  ]
+}

@@ -1,60 +1,62 @@
 {
   "period": "weekly",
   "category": "all",
-  "fetched_at": "2026-12-28T04:19:15+00:00",
+  "fetched_at": "2026-12-29T05:37:15+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "trend_rank": 1,
-      "full_name": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "stars": 10694,
-      "forks": 983,
-      "stars_gained": 6797,
-      "categories": [],
-      "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
-    },
-    {
-      "trend_rank": 2,
-      "full_name": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
-      "stars": 6284,
-      "forks": 945,
-      "stars_gained": 3707,
-      "categories": [],
-      "description_zh": "排名第一的开源渗透测试工具"
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 14564,
-      "forks": 919,
-      "stars_gained": 8024,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
-    },
-    {
-      "trend_rank": 4,
       "full_name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 21440,
-      "forks": 2860,
-      "stars_gained": 4365,
+      "stars": 22927,
+      "forks": 2987,
+      "stars_gained": 6163,
       "categories": [
         "ai"
       ],
       "description_zh": ""
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 11146,
+      "forks": 1027,
+      "stars_gained": 5340,
+      "categories": [],
+      "description_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 14855,
+      "forks": 1396,
+      "stars_gained": 7825,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 15333,
+      "forks": 969,
+      "stars_gained": 6968,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
     },
     {
       "trend_rank": 5,
@@ -62,9 +64,9 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12986,
-      "forks": 1360,
-      "stars_gained": 2004,
+      "stars": 13062,
+      "forks": 1368,
+      "stars_gained": 1672,
       "categories": [
         "ai"
       ],
@@ -72,17 +74,15 @@
     },
     {
       "trend_rank": 6,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 14070,
-      "forks": 1304,
-      "stars_gained": 7331,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6520,
+      "forks": 977,
+      "stars_gained": 2828,
+      "categories": [],
+      "description_zh": "排名第一的开源渗透测试工具"
     },
     {
       "trend_rank": 7,
@@ -90,9 +90,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 14972,
-      "forks": 1093,
-      "stars_gained": 3474,
+      "stars": 15205,
+      "forks": 1106,
+      "stars_gained": 2923,
       "categories": [
         "ai"
       ],
@@ -100,32 +100,29 @@
     },
     {
       "trend_rank": 8,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 55506,
-      "forks": 7948,
-      "stars_gained": 2930,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "超过 4,009 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
-    },
-    {
-      "trend_rank": 9,
       "full_name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 44352,
-      "forks": 6950,
-      "stars_gained": 3217,
+      "stars": 44668,
+      "forks": 6983,
+      "stars_gained": 3228,
       "categories": [
         "agent"
       ],
       "description_zh": "“Vibe-Trading：您的个人交易代理”"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 103026,
+      "forks": 14941,
+      "stars_gained": 2978,
+      "categories": [],
+      "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
     },
     {
       "trend_rank": 10,
@@ -133,9 +130,9 @@
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 30657,
-      "forks": 6870,
-      "stars_gained": 1320,
+      "stars": 30797,
+      "forks": 6877,
+      "stars_gained": 1426,
       "categories": [
         "ai",
         "agent"
@@ -144,67 +141,98 @@
     },
     {
       "trend_rank": 11,
-      "full_name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 102702,
-      "forks": 14919,
-      "stars_gained": 2940,
-      "categories": [],
-      "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
+      "stars": 11326,
+      "forks": 950,
+      "stars_gained": 3153,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
     },
     {
       "trend_rank": 12,
+      "full_name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "language": "HTML",
+      "stars": 8604,
+      "forks": 400,
+      "stars_gained": 1405,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "UI 动作代理、包含 66 个精心设计的过渡的库以及适合您的工作流程的技能。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 175027,
+      "forks": 18121,
+      "stars_gained": 8272,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55808,
+      "forks": 7984,
+      "stars_gained": 2473,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "4,028 多个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+    },
+    {
+      "trend_rank": 15,
       "full_name": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": 13517,
-      "forks": 1973,
-      "stars_gained": 2921,
+      "stars": 13671,
+      "forks": 1989,
+      "stars_gained": 2314,
       "categories": [
         "ai"
       ],
       "description_zh": "LLM漏洞扫描器"
     },
     {
-      "trend_rank": 13,
-      "full_name": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "stars": 124521,
-      "forks": 8119,
-      "stars_gained": 1863,
+      "trend_rank": 16,
+      "full_name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 4419,
+      "forks": 396,
+      "stars_gained": 1556,
       "categories": [],
-      "description_zh": "高性能自托管照片和视频管理解决方案。"
+      "description_zh": "将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州的小型 C 守护进程取代 Alexa。通过音乐助手、蓝牙扬声器和代理进行多房间音乐，无需云。"
     },
     {
-      "trend_rank": 14,
+      "trend_rank": 17,
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 40269,
-      "forks": 1304,
-      "stars_gained": 11111,
+      "stars": 42267,
+      "forks": 1360,
+      "stars_gained": 10904,
       "categories": [],
       "description_zh": ""
-    },
-    {
-      "trend_rank": 15,
-      "full_name": "Jakubantalik/transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-      "language": "HTML",
-      "stars": 8403,
-      "forks": 395,
-      "stars_gained": 1326,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "UI 动作代理、包含 66 个精心设计的过渡的库以及适合您的工作流程的技能。"
     }
   ]
 }
