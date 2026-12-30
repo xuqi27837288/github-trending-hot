@@ -1,0 +1,131 @@
+{
+  "period": "weekly",
+  "category": "agent",
+  "fetched_at": "2026-12-30T04:37:15+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 2,
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 14596,
+      "forks": 1312,
+      "stars_gained": 7007,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 13474,
+      "forks": 1097,
+      "stars_gained": 5225,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 15892,
+      "forks": 1020,
+      "stars_gained": 5743,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30878,
+      "forks": 6871,
+      "stars_gained": 1505,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 130536,
+      "forks": 11714,
+      "stars_gained": 6938,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 44898,
+      "forks": 7000,
+      "stars_gained": 2686,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "“Vibe-Trading：您的个人交易代理”",
+      "rank": 6
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 30708,
+      "forks": 5398,
+      "stars_gained": 7201,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 7
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89117,
+      "forks": 7199,
+      "stars_gained": 3455,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 8
+    }
+  ]
+}

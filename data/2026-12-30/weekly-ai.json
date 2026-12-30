@@ -1,0 +1,131 @@
+{
+  "period": "weekly",
+  "category": "ai",
+  "fetched_at": "2026-12-30T04:37:15+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 24009,
+      "forks": 3099,
+      "stars_gained": 7285,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 15515,
+      "forks": 1449,
+      "stars_gained": 8120,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 175938,
+      "forks": 18198,
+      "stars_gained": 8920,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30878,
+      "forks": 6871,
+      "stars_gained": 1505,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 15373,
+      "forks": 1116,
+      "stars_gained": 2379,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 130536,
+      "forks": 11714,
+      "stars_gained": 6938,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+      "rank": 6
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 9447,
+      "forks": 1216,
+      "stars_gained": 2594,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 18,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89117,
+      "forks": 7199,
+      "stars_gained": 3455,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 8
+    }
+  ]
+}

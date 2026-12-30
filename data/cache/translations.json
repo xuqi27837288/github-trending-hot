@@ -233,6 +233,8 @@
   "Production-grade engineering skills for AI coding agents.": "AI编码代理的生产级工程技能。",
   "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
   "Public repository for Agent Skills": "代理技能的公共存储库",
+  "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
+  "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
   "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
   "Reverse engineer anything with agents, from app behavior down to native binaries.": "使用代理对任何内容进行反向工程，从应用行为到本机二进制文件。",
   "Robust Speech Recognition via Large-Scale Weak Supervision": "通过大规模弱监督实现鲁棒语音识别",
