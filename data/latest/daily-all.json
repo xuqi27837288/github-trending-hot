@@ -1,133 +1,70 @@
 {
   "period": "daily",
   "category": "all",
-  "fetched_at": "2026-12-30T04:37:12+00:00",
+  "fetched_at": "2026-12-31T04:43:07+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
       "trend_rank": 1,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 33054,
+      "forks": 3507,
+      "stars_gained": 2574,
+      "categories": [],
+      "description_zh": "光标插件规范和官方插件"
+    },
+    {
+      "trend_rank": 2,
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 13474,
-      "forks": 1097,
-      "stars_gained": 2086,
+      "stars": 15026,
+      "forks": 1205,
+      "stars_gained": 2326,
       "categories": [
         "agent"
       ],
       "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
     },
     {
-      "trend_rank": 2,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 30708,
-      "forks": 5398,
-      "stars_gained": 2508,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "红队自主黑客代理"
-    },
-    {
       "trend_rank": 3,
-      "full_name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "stars": 24009,
-      "forks": 3099,
-      "stars_gained": 1197,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 4,
-      "full_name": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "stars": 5356,
-      "forks": 2199,
-      "stars_gained": 1877,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": ""
-    },
-    {
-      "trend_rank": 5,
-      "full_name": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "stars": 8105,
-      "forks": 612,
-      "stars_gained": 295,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。"
-    },
-    {
-      "trend_rank": 6,
-      "full_name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "stars": 96792,
-      "forks": 11869,
-      "stars_gained": 280,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。"
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "stars": 130536,
-      "forks": 11714,
-      "stars_gained": 1676,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。"
-    },
-    {
-      "trend_rank": 8,
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 361123,
-      "forks": 30560,
-      "stars_gained": 1134,
+      "stars": 362642,
+      "forks": 30665,
+      "stars_gained": 1689,
       "categories": [
         "agent"
       ],
       "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
     },
     {
-      "trend_rank": 9,
+      "trend_rank": 4,
+      "full_name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "stars": 46864,
+      "forks": 5300,
+      "stars_gained": 495,
+      "categories": [],
+      "description_zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS"
+    },
+    {
+      "trend_rank": 5,
       "full_name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 133188,
-      "forks": 8159,
-      "stars_gained": 561,
+      "stars": 134181,
+      "forks": 8208,
+      "stars_gained": 1065,
       "categories": [
         "ai",
         "agent"
@@ -135,30 +72,158 @@
       "description_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。"
     },
     {
-      "trend_rank": 10,
-      "full_name": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "trend_rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 32332,
+      "forks": 5687,
+      "stars_gained": 2052,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 97305,
+      "forks": 11924,
+      "stars_gained": 635,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "stars": 5794,
+      "forks": 2346,
+      "stars_gained": 1024,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "暂停了。更新：thisnick.me/updates"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "stars": 17857,
-      "forks": 1708,
-      "stars_gained": 692,
-      "categories": [],
-      "description_zh": "我们正在从头开始重建和开源世界软件。"
+      "stars": 70075,
+      "forks": 10494,
+      "stars_gained": 313,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "Claude Code 和 AI 代理的营销技巧。 CRO、文案、SEO、分析和增长工程。"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89929,
+      "forks": 7235,
+      "stars_gained": 403,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
     },
     {
       "trend_rank": 11,
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 226577,
+      "forks": 11812,
+      "stars_gained": 515,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 346234,
+      "forks": 30672,
+      "stars_gained": 541,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "有效的代理技能框架和软件开发方法。"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 6229,
+      "forks": 475,
+      "stars_gained": 1170,
+      "categories": [],
+      "description_zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。"
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 2898,
+      "forks": 436,
+      "stars_gained": 520,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。"
+    },
+    {
+      "trend_rank": 15,
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 277636,
-      "forks": 63851,
-      "stars_gained": 390,
+      "stars": 278335,
+      "forks": 63962,
+      "stars_gained": 776,
       "categories": [
         "agent"
       ],
       "description_zh": "与您共同成长的代理商"
+    },
+    {
+      "trend_rank": 16,
+      "full_name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "stars": 33187,
+      "forks": 6844,
+      "stars_gained": 1164,
+      "categories": [],
+      "description_zh": "我所有越狱的列表"
     }
   ]
 }

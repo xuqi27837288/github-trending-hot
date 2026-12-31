@@ -1,0 +1,188 @@
+{
+  "period": "weekly",
+  "category": "all",
+  "fetched_at": "2026-12-31T04:43:10+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 24649,
+      "forks": 3172,
+      "stars_gained": 8288,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 15026,
+      "forks": 1205,
+      "stars_gained": 7338,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 16207,
+      "forks": 1498,
+      "stars_gained": 7506,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 15020,
+      "forks": 1368,
+      "stars_gained": 4788,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。"
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 176780,
+      "forks": 18263,
+      "stars_gained": 8594,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。"
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 131365,
+      "forks": 11777,
+      "stars_gained": 8092,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。"
+    },
+    {
+      "trend_rank": 7,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89929,
+      "forks": 7235,
+      "stars_gained": 3770,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 9645,
+      "forks": 1233,
+      "stars_gained": 2790,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。"
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 103607,
+      "forks": 14993,
+      "stars_gained": 2399,
+      "categories": [],
+      "description_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars": 13450,
+      "forks": 3401,
+      "stars_gained": 2377,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": ""
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 4719,
+      "forks": 422,
+      "stars_gained": 1662,
+      "categories": [],
+      "description_zh": "将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州的小型 C 守护进程取代 Alexa。通过音乐助手、蓝牙扬声器和代理进行多房间音乐，无需云。"
+    },
+    {
+      "trend_rank": 12,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 32332,
+      "forks": 5687,
+      "stars_gained": 8483,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理"
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 16485,
+      "forks": 1060,
+      "stars_gained": 5078,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
+    }
+  ]
+}
