@@ -1,0 +1,263 @@
+{
+  "key": "2027-Q1",
+  "label": "2027 年 Q1 季度",
+  "summary": {
+    "days": 1,
+    "repos": 11,
+    "gained": 7981,
+    "categories": {
+      "agent": 5,
+      "ai": 4
+    },
+    "top_language": "Python"
+  },
+  "repos": [
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "days": 1,
+      "best_rank": 10,
+      "gained": 1774,
+      "stars": 7990,
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description_zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          7990
+        ]
+      ],
+      "rank": 1
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "days": 1,
+      "best_rank": 2,
+      "gained": 1489,
+      "stars": 363748,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          363748
+        ]
+      ],
+      "rank": 2
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "days": 1,
+      "best_rank": 1,
+      "gained": 1260,
+      "stars": 16098,
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          16098
+        ]
+      ],
+      "rank": 3
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "days": 1,
+      "best_rank": 6,
+      "gained": 1189,
+      "stars": 227501,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "description_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          227501
+        ]
+      ],
+      "rank": 4
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "days": 1,
+      "best_rank": 4,
+      "gained": 968,
+      "stars": 90703,
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          90703
+        ]
+      ],
+      "rank": 5
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "days": 1,
+      "best_rank": 9,
+      "gained": 376,
+      "stars": 88377,
+      "language": "Python",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "description_zh": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          88377
+        ]
+      ],
+      "rank": 6
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "days": 1,
+      "best_rank": 7,
+      "gained": 318,
+      "stars": 9744,
+      "language": "TypeScript",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          9744
+        ]
+      ],
+      "rank": 7
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "days": 1,
+      "best_rank": 11,
+      "gained": 213,
+      "stars": 28112,
+      "language": "Python",
+      "description": "See, listen, and speak while thinking and acting.",
+      "description_zh": "在思考和行动时看、听、说。",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          28112
+        ]
+      ],
+      "rank": 8
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "days": 1,
+      "best_rank": 3,
+      "gained": 207,
+      "stars": 56074,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          56074
+        ]
+      ],
+      "rank": 9
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "days": 1,
+      "best_rank": 5,
+      "gained": 152,
+      "stars": 43066,
+      "language": "Python",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "description_zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          43066
+        ]
+      ],
+      "rank": 10
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "days": 1,
+      "best_rank": 8,
+      "gained": 35,
+      "stars": 8816,
+      "language": "Go",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        [
+          "2027-01-01",
+          8816
+        ]
+      ],
+      "rank": 11
+    }
+  ]
+}

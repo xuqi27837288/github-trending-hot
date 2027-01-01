@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "category": "agent",
-  "fetched_at": "2026-12-31T04:43:14+00:00",
+  "fetched_at": "2027-01-01T04:58:29+00:00",
   "source": "https://github.com/trending?since=monthly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 32332,
-      "forks": 5687,
-      "stars_gained": 24528,
+      "stars": 33311,
+      "forks": 5885,
+      "stars_gained": 26025,
       "categories": [
         "agent"
       ],
@@ -20,14 +20,14 @@
       "rank": 1
     },
     {
-      "trend_rank": 2,
+      "trend_rank": 3,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 16485,
-      "forks": 1060,
-      "stars_gained": 14739,
+      "stars": 17023,
+      "forks": 1103,
+      "stars_gained": 15206,
       "categories": [
         "agent"
       ],
@@ -35,30 +35,29 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 60026,
-      "forks": 21602,
-      "stars_gained": 34314,
+      "trend_rank": 4,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 16098,
+      "forks": 1306,
+      "stars_gained": 9413,
       "categories": [
-        "ai",
         "agent"
       ],
-      "description_zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
       "rank": 3
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 5,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 28149,
-      "forks": 2649,
-      "stars_gained": 8916,
+      "stars": 28320,
+      "forks": 2656,
+      "stars_gained": 9119,
       "categories": [
         "ai",
         "agent"
@@ -67,34 +66,20 @@
       "rank": 4
     },
     {
-      "trend_rank": 9,
-      "full_name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 149457,
-      "forks": 15811,
-      "stars_gained": 20045,
+      "trend_rank": 7,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 61136,
+      "forks": 22055,
+      "stars_gained": 34539,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "description_zh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
       "rank": 5
-    },
-    {
-      "trend_rank": 11,
-      "full_name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "stars": 15026,
-      "forks": 1205,
-      "stars_gained": 8223,
-      "categories": [
-        "agent"
-      ],
-      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
-      "rank": 6
     },
     {
       "trend_rank": 13,
@@ -102,25 +87,40 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8797,
-      "forks": 860,
-      "stars_gained": 3922,
+      "stars": 8903,
+      "forks": 863,
+      "stars_gained": 3932,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "适用于 Gemini API、SDK 和模型/代理交互的技能",
-      "rank": 7
+      "rank": 6
     },
     {
       "trend_rank": 14,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 149965,
+      "forks": 15839,
+      "stars_gained": 20367,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "rank": 7
+    },
+    {
+      "trend_rank": 16,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 45377,
-      "forks": 2983,
-      "stars_gained": 11002,
+      "stars": 45481,
+      "forks": 2990,
+      "stars_gained": 11107,
       "categories": [
         "ai",
         "agent"
@@ -129,46 +129,46 @@
       "rank": 8
     },
     {
-      "trend_rank": 17,
-      "full_name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "stars": 14756,
-      "forks": 1501,
-      "stars_gained": 6176,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
-      "rank": 9
-    },
-    {
       "trend_rank": 18,
       "full_name": "wondelai/skills",
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 4825,
-      "forks": 441,
-      "stars_gained": 1922,
+      "stars": 4972,
+      "forks": 447,
+      "stars_gained": 2060,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "用知名书籍的方法解决业务、设计和代码问题。 67 个代理技能，其中 14 个指导项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。",
+      "rank": 9
+    },
+    {
+      "trend_rank": 19,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 14863,
+      "forks": 1503,
+      "stars_gained": 6148,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
       "rank": 10
     },
     {
-      "trend_rank": 20,
+      "trend_rank": 21,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 77153,
-      "forks": 7408,
-      "stars_gained": 7784,
+      "stars": 77415,
+      "forks": 7428,
+      "stars_gained": 8042,
       "categories": [
         "ai",
         "agent"
@@ -177,19 +177,19 @@
       "rank": 11
     },
     {
-      "trend_rank": 23,
+      "trend_rank": 24,
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 56062,
-      "forks": 8045,
-      "stars_gained": 5614,
+      "stars": 56183,
+      "forks": 8063,
+      "stars_gained": 5710,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "超过 4,039 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "description_zh": "超过 4,077 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
       "rank": 12
     }
   ]

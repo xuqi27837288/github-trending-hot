@@ -1,0 +1,85 @@
+{
+  "period": "daily",
+  "category": "agent",
+  "fetched_at": "2027-01-01T04:58:22+00:00",
+  "source": "https://github.com/trending?since=daily",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 16098,
+      "forks": 1306,
+      "stars_gained": 1260,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 2,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 363748,
+      "forks": 30759,
+      "stars_gained": 1489,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 4,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 90703,
+      "forks": 7279,
+      "stars_gained": 968,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 227501,
+      "forks": 11863,
+      "stars_gained": 1189,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8816,
+      "forks": 601,
+      "stars_gained": 35,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
+      "rank": 5
+    }
+  ]
+}

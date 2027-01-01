@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "agent",
-  "fetched_at": "2026-12-31T04:43:10+00:00",
+  "fetched_at": "2027-01-01T04:58:25+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 15026,
-      "forks": 1205,
-      "stars_gained": 7338,
+      "stars": 16098,
+      "forks": 1306,
+      "stars_gained": 8531,
       "categories": [
         "agent"
       ],
@@ -21,28 +21,29 @@
     },
     {
       "trend_rank": 4,
-      "full_name": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 15020,
-      "forks": 1368,
-      "stars_gained": 4788,
+      "stars": 90703,
+      "forks": 7279,
+      "stars_gained": 4706,
       "categories": [
+        "ai",
         "agent"
       ],
-      "description_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
       "rank": 2
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 5,
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 131365,
-      "forks": 11777,
-      "stars_gained": 8092,
+      "stars": 131838,
+      "forks": 11835,
+      "stars_gained": 8475,
       "categories": [
         "ai",
         "agent"
@@ -51,50 +52,34 @@
       "rank": 3
     },
     {
-      "trend_rank": 7,
-      "full_name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "stars": 89929,
-      "forks": 7235,
-      "stars_gained": 3770,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
-      "rank": 4
-    },
-    {
-      "trend_rank": 12,
+      "trend_rank": 6,
       "full_name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 32332,
-      "forks": 5687,
-      "stars_gained": 8483,
+      "stars": 33311,
+      "forks": 5885,
+      "stars_gained": 9499,
       "categories": [
         "agent"
       ],
       "description_zh": "红队自主黑客代理",
-      "rank": 5
+      "rank": 4
     },
     {
-      "trend_rank": 13,
+      "trend_rank": 14,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 16485,
-      "forks": 1060,
-      "stars_gained": 5078,
+      "stars": 17023,
+      "forks": 1103,
+      "stars_gained": 4689,
       "categories": [
         "agent"
       ],
       "description_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
-      "rank": 6
+      "rank": 5
     }
   ]
 }

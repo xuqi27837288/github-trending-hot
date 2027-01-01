@@ -1,88 +1,70 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2026-12-31T04:43:07+00:00",
+  "fetched_at": "2027-01-01T04:58:22+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 5,
-      "full_name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "stars": 134181,
-      "forks": 8208,
-      "stars_gained": 1065,
+      "trend_rank": 3,
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 56074,
+      "forks": 6621,
+      "stars_gained": 207,
       "categories": [
-        "ai",
-        "agent"
+        "ai"
       ],
-      "description_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
+      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
       "rank": 1
     },
     {
-      "trend_rank": 7,
-      "full_name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "stars": 97305,
-      "forks": 11924,
-      "stars_gained": 635,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
-      "rank": 2
-    },
-    {
-      "trend_rank": 9,
-      "full_name": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "stars": 70075,
-      "forks": 10494,
-      "stars_gained": 313,
-      "categories": [
-        "ai",
-        "agent"
-      ],
-      "description_zh": "Claude Code 和 AI 代理的营销技巧。 CRO、文案、SEO、分析和增长工程。",
-      "rank": 3
-    },
-    {
-      "trend_rank": 10,
+      "trend_rank": 4,
       "full_name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 89929,
-      "forks": 7235,
-      "stars_gained": 403,
+      "stars": 90703,
+      "forks": 7279,
+      "stars_gained": 968,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
-      "rank": 4
+      "rank": 2
     },
     {
-      "trend_rank": 14,
-      "full_name": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "language": "Python",
-      "stars": 2898,
-      "forks": 436,
-      "stars_gained": 520,
+      "trend_rank": 7,
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9744,
+      "forks": 697,
+      "stars_gained": 318,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "rank": 3
+    },
+    {
+      "trend_rank": 8,
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8816,
+      "forks": 601,
+      "stars_gained": 35,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。",
-      "rank": 5
+      "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
+      "rank": 4
     }
   ]
 }

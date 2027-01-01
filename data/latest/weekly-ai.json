@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2026-12-31T04:43:10+00:00",
+  "fetched_at": "2027-01-01T04:58:25+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
@@ -10,9 +10,9 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24649,
-      "forks": 3172,
-      "stars_gained": 8288,
+      "stars": 25020,
+      "forks": 3203,
+      "stars_gained": 8402,
       "categories": [
         "ai"
       ],
@@ -25,9 +25,9 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 16207,
-      "forks": 1498,
-      "stars_gained": 7506,
+      "stars": 17471,
+      "forks": 1617,
+      "stars_gained": 7424,
       "categories": [
         "ai"
       ],
@@ -35,29 +35,30 @@
       "rank": 2
     },
     {
-      "trend_rank": 5,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "trend_rank": 4,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 176780,
-      "forks": 18263,
-      "stars_gained": 8594,
+      "stars": 90703,
+      "forks": 7279,
+      "stars_gained": 4706,
       "categories": [
-        "ai"
+        "ai",
+        "agent"
       ],
-      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
       "rank": 3
     },
     {
-      "trend_rank": 6,
+      "trend_rank": 5,
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 131365,
-      "forks": 11777,
-      "stars_gained": 8092,
+      "stars": 131838,
+      "forks": 11835,
+      "stars_gained": 8475,
       "categories": [
         "ai",
         "agent"
@@ -67,49 +68,78 @@
     },
     {
       "trend_rank": 7,
-      "full_name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 89929,
-      "forks": 7235,
-      "stars_gained": 3770,
+      "stars": 177446,
+      "forks": 18316,
+      "stars_gained": 8164,
       "categories": [
-        "ai",
-        "agent"
+        "ai"
       ],
-      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
       "rank": 5
     },
     {
       "trend_rank": 8,
-      "full_name": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "language": "Python",
-      "stars": 9645,
-      "forks": 1233,
-      "stars_gained": 2790,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
-      "rank": 6
-    },
-    {
-      "trend_rank": 10,
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
-      "stars": 13450,
-      "forks": 3401,
-      "stars_gained": 2377,
+      "stars": 13779,
+      "forks": 3453,
+      "stars_gained": 2643,
       "categories": [
         "ai"
       ],
       "description_zh": "",
+      "rank": 6
+    },
+    {
+      "trend_rank": 9,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 9815,
+      "forks": 1243,
+      "stars_gained": 2947,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
       "rank": 7
+    },
+    {
+      "trend_rank": 10,
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9744,
+      "forks": 697,
+      "stars_gained": 2488,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "rank": 8
+    },
+    {
+      "trend_rank": 13,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 87592,
+      "forks": 3610,
+      "stars_gained": 13294,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "",
+      "rank": 9
     }
   ]
 }
