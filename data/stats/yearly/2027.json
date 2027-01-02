@@ -2,12 +2,12 @@
   "key": "2027",
   "label": "2027 年",
   "summary": {
-    "days": 1,
-    "repos": 11,
-    "gained": 7981,
+    "days": 2,
+    "repos": 19,
+    "gained": 14747,
     "categories": {
-      "agent": 5,
-      "ai": 4
+      "agent": 9,
+      "ai": 8
     },
     "top_language": "Python"
   },
@@ -15,20 +15,24 @@
     {
       "full_name": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "days": 1,
-      "best_rank": 10,
-      "gained": 1774,
-      "stars": 7990,
+      "days": 2,
+      "best_rank": 1,
+      "gained": 3338,
+      "stars": 9866,
       "language": "Rust",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "description_zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。",
       "categories": [],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "history": [
         [
           "2027-01-01",
           7990
+        ],
+        [
+          "2027-01-02",
+          9866
         ]
       ],
       "rank": 1
@@ -36,10 +40,10 @@
     {
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "days": 1,
+      "days": 2,
       "best_rank": 2,
-      "gained": 1489,
-      "stars": 363748,
+      "gained": 2540,
+      "stars": 365054,
       "language": "Shell",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -47,14 +51,150 @@
         "agent"
       ],
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "history": [
         [
           "2027-01-01",
           363748
+        ],
+        [
+          "2027-01-02",
+          365054
         ]
       ],
       "rank": 2
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "days": 2,
+      "best_rank": 3,
+      "gained": 2098,
+      "stars": 228499,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "description_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-01",
+          227501
+        ],
+        [
+          "2027-01-02",
+          228499
+        ]
+      ],
+      "rank": 3
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "days": 2,
+      "best_rank": 5,
+      "gained": 836,
+      "stars": 43877,
+      "language": "Python",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "description_zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-01",
+          43066
+        ],
+        [
+          "2027-01-02",
+          43877
+        ]
+      ],
+      "rank": 4
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "days": 2,
+      "best_rank": 3,
+      "gained": 651,
+      "stars": 56528,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+      "categories": [
+        "ai"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-01",
+          56074
+        ],
+        [
+          "2027-01-02",
+          56528
+        ]
+      ],
+      "rank": 5
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "days": 2,
+      "best_rank": 6,
+      "gained": 575,
+      "stars": 28418,
+      "language": "Python",
+      "description": "See, listen, and speak while thinking and acting.",
+      "description_zh": "在思考和行动时看、听、说。",
+      "categories": [],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-01",
+          28112
+        ],
+        [
+          "2027-01-02",
+          28418
+        ]
+      ],
+      "rank": 6
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "days": 2,
+      "best_rank": 8,
+      "gained": 344,
+      "stars": 9198,
+      "language": "Go",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-01",
+          8816
+        ],
+        [
+          "2027-01-02",
+          9198
+        ]
+      ],
+      "rank": 7
     },
     {
       "full_name": "0x0funky/agent-sprite-forge",
@@ -77,30 +217,7 @@
           16098
         ]
       ],
-      "rank": 3
-    },
-    {
-      "full_name": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "days": 1,
-      "best_rank": 6,
-      "gained": 1189,
-      "stars": 227501,
-      "language": "TypeScript",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "description_zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
-      "categories": [
-        "agent"
-      ],
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "history": [
-        [
-          "2027-01-01",
-          227501
-        ]
-      ],
-      "rank": 4
+      "rank": 8
     },
     {
       "full_name": "opendatalab/MinerU",
@@ -124,7 +241,31 @@
           90703
         ]
       ],
-      "rank": 5
+      "rank": 9
+    },
+    {
+      "full_name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "days": 1,
+      "best_rank": 15,
+      "gained": 397,
+      "stars": 56836,
+      "language": "JavaScript",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "description_zh": "最大的动画、交互式和可定制 React & Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和人工智能代理而构建。",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-02",
+          56836
+        ]
+      ],
+      "rank": 10
     },
     {
       "full_name": "bytedance/deer-flow",
@@ -145,7 +286,7 @@
           88377
         ]
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "full_name": "shinyobjectz/raea",
@@ -168,96 +309,164 @@
           9744
         ]
       ],
-      "rank": 7
+      "rank": 12
     },
     {
-      "full_name": "OpenBMB/MiniCPM-o",
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
       "days": 1,
       "best_rank": 11,
-      "gained": 213,
-      "stars": 28112,
+      "gained": 200,
+      "stars": 86658,
       "language": "Python",
-      "description": "See, listen, and speak while thinking and acting.",
-      "description_zh": "在思考和行动时看、听、说。",
-      "categories": [],
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "history": [
-        [
-          "2027-01-01",
-          28112
-        ]
-      ],
-      "rank": 8
-    },
-    {
-      "full_name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "days": 1,
-      "best_rank": 3,
-      "gained": 207,
-      "stars": 56074,
-      "language": "TypeScript",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "description_zh": "在本地运行和训练法学硕士和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
       "categories": [
         "ai"
       ],
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "history": [
         [
-          "2027-01-01",
-          56074
+          "2027-01-02",
+          86658
         ]
       ],
-      "rank": 9
+      "rank": 13
     },
     {
-      "full_name": "soxoj/maigret",
-      "url": "https://github.com/soxoj/maigret",
+      "full_name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
       "days": 1,
-      "best_rank": 5,
-      "gained": 152,
-      "stars": 43066,
+      "best_rank": 12,
+      "gained": 195,
+      "stars": 14830,
       "language": "Python",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "description_zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
-      "categories": [],
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "description": "Build voice agents with open-source models",
+      "description_zh": "使用开源模型构建语音代理",
+      "categories": [
+        "agent"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "history": [
         [
-          "2027-01-01",
-          43066
+          "2027-01-02",
+          14830
         ]
       ],
-      "rank": 10
+      "rank": 14
     },
     {
-      "full_name": "hatchet-dev/hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
+      "full_name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
       "days": 1,
-      "best_rank": 8,
-      "gained": 35,
-      "stars": 8816,
-      "language": "Go",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
+      "best_rank": 14,
+      "gained": 177,
+      "stars": 5988,
+      "language": "Python",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "description_zh": "用于评估 AI 代理技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估数据集生成以及衡量技能如何影响代理行为的实时代理评估。提供可重用的 CI 模板，将每次检查带到任何存储库。",
       "categories": [
         "ai",
         "agent"
       ],
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "history": [
         [
-          "2027-01-01",
-          8816
+          "2027-01-02",
+          5988
         ]
       ],
-      "rank": 11
+      "rank": 15
+    },
+    {
+      "full_name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "days": 1,
+      "best_rank": 10,
+      "gained": 161,
+      "stars": 73676,
+      "language": "Rust",
+      "description": "Truly independent web browser",
+      "description_zh": "真正独立的网络浏览器",
+      "categories": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-02",
+          73676
+        ]
+      ],
+      "rank": 16
+    },
+    {
+      "full_name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "days": 1,
+      "best_rank": 9,
+      "gained": 144,
+      "stars": 12704,
+      "language": "Go",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "description_zh": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据",
+      "categories": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-02",
+          12704
+        ]
+      ],
+      "rank": 17
+    },
+    {
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "days": 1,
+      "best_rank": 4,
+      "gained": 124,
+      "stars": 7022,
+      "language": "Go",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "description_zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。",
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-02",
+          7022
+        ]
+      ],
+      "rank": 18
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "days": 1,
+      "best_rank": 5,
+      "gained": 45,
+      "stars": 42537,
+      "language": "Rust",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "description_zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
+      "categories": [],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "history": [
+        [
+          "2027-01-02",
+          42537
+        ]
+      ],
+      "rank": 19
     }
   ]
 }

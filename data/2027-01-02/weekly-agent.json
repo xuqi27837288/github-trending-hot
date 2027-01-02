@@ -1,0 +1,71 @@
+{
+  "period": "weekly",
+  "category": "agent",
+  "fetched_at": "2027-01-02T04:31:02+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "items": [
+    {
+      "trend_rank": 1,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "stars": 16790,
+      "forks": 1355,
+      "stars_gained": 9273,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 3,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 91054,
+      "forks": 7313,
+      "stars_gained": 5320,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 5,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 34400,
+      "forks": 6083,
+      "stars_gained": 9949,
+      "categories": [
+        "agent"
+      ],
+      "description_zh": "红队自主黑客代理",
+      "rank": 3
+    },
+    {
+      "trend_rank": 6,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 132282,
+      "forks": 11877,
+      "stars_gained": 8655,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+      "rank": 4
+    }
+  ]
+}

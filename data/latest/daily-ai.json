@@ -1,70 +1,102 @@
 {
   "period": "daily",
   "category": "ai",
-  "fetched_at": "2027-01-01T04:58:22+00:00",
+  "fetched_at": "2027-01-02T04:30:59+00:00",
   "source": "https://github.com/trending?since=daily",
   "items": [
     {
-      "trend_rank": 3,
-      "full_name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars": 56074,
-      "forks": 6621,
-      "stars_gained": 207,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
-      "rank": 1
-    },
-    {
       "trend_rank": 4,
-      "full_name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "stars": 90703,
-      "forks": 7279,
-      "stars_gained": 968,
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 7022,
+      "forks": 635,
+      "stars_gained": 124,
       "categories": [
         "ai",
         "agent"
       ],
-      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
-      "rank": 2
+      "description_zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。",
+      "rank": 1
     },
     {
       "trend_rank": 7,
-      "full_name": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 9744,
-      "forks": 697,
-      "stars_gained": 318,
+      "stars": 56528,
+      "forks": 6658,
+      "stars_gained": 444,
       "categories": [
         "ai"
       ],
-      "description_zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "description_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+      "rank": 2
+    },
+    {
+      "trend_rank": 11,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86658,
+      "forks": 8137,
+      "stars_gained": 200,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "在本地运行和训练法学硕士和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
       "rank": 3
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 13,
       "full_name": "hatchet-dev/hatchet",
       "url": "https://github.com/hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "stars": 8816,
-      "forks": 601,
-      "stars_gained": 35,
+      "stars": 9198,
+      "forks": 624,
+      "stars_gained": 309,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
       "rank": 4
+    },
+    {
+      "trend_rank": 14,
+      "full_name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": 5988,
+      "forks": 528,
+      "stars_gained": 177,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "用于评估 AI 代理技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估数据集生成以及衡量技能如何影响代理行为的实时代理评估。提供可重用的 CI 模板，将每次检查带到任何存储库。",
+      "rank": 5
+    },
+    {
+      "trend_rank": 15,
+      "full_name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars": 56836,
+      "forks": 2968,
+      "stars_gained": 397,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "最大的动画、交互式和可定制 React & Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和人工智能代理而构建。",
+      "rank": 6
     }
   ]
 }

@@ -1,48 +1,49 @@
 {
   "period": "weekly",
   "category": "ai",
-  "fetched_at": "2027-01-01T04:58:25+00:00",
+  "fetched_at": "2027-01-02T04:31:02+00:00",
   "source": "https://github.com/trending?since=weekly",
   "items": [
     {
       "trend_rank": 1,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "stars": 16790,
+      "forks": 1355,
+      "stars_gained": 9273,
+      "categories": [
+        "ai",
+        "agent"
+      ],
+      "description_zh": "制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。",
+      "rank": 1
+    },
+    {
+      "trend_rank": 2,
       "full_name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 25020,
-      "forks": 3203,
-      "stars_gained": 8402,
+      "stars": 25322,
+      "forks": 3241,
+      "stars_gained": 7767,
       "categories": [
         "ai"
       ],
       "description_zh": "",
-      "rank": 1
-    },
-    {
-      "trend_rank": 3,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 17471,
-      "forks": 1617,
-      "stars_gained": 7424,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
       "rank": 2
     },
     {
-      "trend_rank": 4,
+      "trend_rank": 3,
       "full_name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 90703,
-      "forks": 7279,
-      "stars_gained": 4706,
+      "stars": 91054,
+      "forks": 7313,
+      "stars_gained": 5320,
       "categories": [
         "ai",
         "agent"
@@ -51,45 +52,45 @@
       "rank": 3
     },
     {
-      "trend_rank": 5,
+      "trend_rank": 4,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 18503,
+      "forks": 1701,
+      "stars_gained": 7012,
+      "categories": [
+        "ai"
+      ],
+      "description_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+      "rank": 4
+    },
+    {
+      "trend_rank": 6,
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 131838,
-      "forks": 11835,
-      "stars_gained": 8475,
+      "stars": 132282,
+      "forks": 11877,
+      "stars_gained": 8655,
       "categories": [
         "ai",
         "agent"
       ],
       "description_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
-      "rank": 4
-    },
-    {
-      "trend_rank": 7,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 177446,
-      "forks": 18316,
-      "stars_gained": 8164,
-      "categories": [
-        "ai"
-      ],
-      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
       "rank": 5
     },
     {
-      "trend_rank": 8,
+      "trend_rank": 7,
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
-      "stars": 13779,
-      "forks": 3453,
-      "stars_gained": 2643,
+      "stars": 14044,
+      "forks": 3505,
+      "stars_gained": 2851,
       "categories": [
         "ai"
       ],
@@ -97,29 +98,29 @@
       "rank": 6
     },
     {
-      "trend_rank": 9,
-      "full_name": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "trend_rank": 8,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 9815,
-      "forks": 1243,
-      "stars_gained": 2947,
+      "stars": 178070,
+      "forks": 18381,
+      "stars_gained": 6816,
       "categories": [
         "ai"
       ],
-      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
+      "description_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
       "rank": 7
     },
     {
-      "trend_rank": 10,
+      "trend_rank": 9,
       "full_name": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 9744,
-      "forks": 697,
-      "stars_gained": 2488,
+      "stars": 10369,
+      "forks": 736,
+      "stars_gained": 3557,
       "categories": [
         "ai"
       ],
@@ -127,18 +128,18 @@
       "rank": 8
     },
     {
-      "trend_rank": 13,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 87592,
-      "forks": 3610,
-      "stars_gained": 13294,
+      "trend_rank": 10,
+      "full_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 9984,
+      "forks": 1247,
+      "stars_gained": 3072,
       "categories": [
         "ai"
       ],
-      "description_zh": "",
+      "description_zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
       "rank": 9
     }
   ]
